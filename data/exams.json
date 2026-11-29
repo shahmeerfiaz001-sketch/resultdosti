@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-28T10:53:49+00:00",
+ "updated": "2026-11-29T01:05:45+00:00",
  "exams": [
+  {
+   "key": "uppsc-advt-2-2020-2021",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "6f3fe7c8099c",
+    "7547e04632e5"
+   ],
+   "year": 2020,
+   "name": "UPPSC Result of Advt. No. 2/2020-2021, U.p. Chikitsa Shiksha Deptt., Lecturer",
+   "slug": "uppsc-result-of-advt-no-2-2020-2021-u-p-chikitsa-shiksha-deptt-lecturer-3eac1",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-11-30"
+  },
   {
    "key": "uppsc-provisionally-a-e-asst-teacher-trained-graduate-2025",
    "source": "uppsc",
@@ -7597,24 +7615,6 @@
    "slug": "uppsc-reagarding-document-verification-for-advt-no-a-2-e-1-2020-regional-3675f",
    "types": [
     "notice"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "uppsc-advt-2-2020-2021",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "6f3fe7c8099c",
-    "7547e04632e5"
-   ],
-   "year": 2020,
-   "name": "UPPSC Result of Advt. No. 2/2020-2021, U.p. Chikitsa Shiksha Deptt., Lecturer",
-   "slug": "uppsc-result-of-advt-no-2-2020-2021-u-p-chikitsa-shiksha-deptt-lecturer-3eac1",
-   "types": [
-    "result"
    ],
    "latest": "2026-11-04"
   },
