@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:07:47+00:00",
+ "updated": "2026-11-30T17:04:32+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48121,6 +48121,31 @@
    "tier": 1,
    "status": "info",
    "group": "rbi-engagement-bank-s-medical-consultant-contract-2026"
+  },
+  {
+   "id": "e9a32a8b13fa",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261130212307.pdf",
+   "is_doc": true,
+   "type": "admit",
+   "list_date": null,
+   "first_seen": "2026-11-30T17:02:45+00:00",
+   "last_seen": "2026-11-30T17:02:45+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-release-of-admit-cards-for-rashtriya-indian-military-college-e9a32a",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-rashtriya-indian-military-college-entrance-2026"
   }
  ]
 }

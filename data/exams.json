@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:07:47+00:00",
+ "updated": "2026-11-30T17:04:32+00:00",
  "exams": [
   {
    "key": "aiims-programme-be-direct-assistant-professor-aiims-2026",
@@ -19,6 +19,26 @@
     "job"
    ],
    "latest": "2026-12-01"
+  },
+  {
+   "key": "nta-rashtriya-indian-military-college-entrance-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "a09e5f95fbe3",
+    "0abe9ee08dc1",
+    "e9a32a8b13fa"
+   ],
+   "year": 2026,
+   "name": "NTA Correction in Particulars of the Online Application Form of Rashtriya Indian 2026",
+   "slug": "nta-correction-in-particulars-of-the-online-application-form-of-rashtriya-367fa",
+   "types": [
+    "admit",
+    "job"
+   ],
+   "latest": "2026-11-30"
   },
   {
    "key": "dsssb-advt-04-2026",
@@ -3105,24 +3125,6 @@
    "year": 2026,
    "name": "NTA Vacancy Notification for Librarian - Administration 2026",
    "slug": "nta-vacancy-notification-for-librarian-administration-2026-a47c1",
-   "types": [
-    "job"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "nta-rashtriya-indian-military-college-entrance-2026",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "a09e5f95fbe3",
-    "0abe9ee08dc1"
-   ],
-   "year": 2026,
-   "name": "NTA Correction in Particulars of the Online Application Form of Rashtriya Indian 2026",
-   "slug": "nta-correction-in-particulars-of-the-online-application-form-of-rashtriya-367fa",
    "types": [
     "job"
    ],
