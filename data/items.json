@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:14:16+00:00",
+ "updated": "2026-11-30T13:17:31+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -47971,6 +47971,81 @@
    "tier": 1,
    "status": "info",
    "group": "cisf-01-2026"
+  },
+  {
+   "id": "7f4866779f4c",
+   "source": "rbi",
+   "org": "Reserve Bank of India Opportunities",
+   "short": "RBI",
+   "scope": "central",
+   "title": "Recruitment for the Post of Assistant – Panel Year 2025: Display of Roll Number of Finally Selected Candidates for Appointment in the Bank’s Jaipur Office",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5230",
+   "is_doc": false,
+   "type": "result",
+   "list_date": null,
+   "first_seen": "2026-11-30T13:14:53+00:00",
+   "last_seen": "2026-11-30T13:14:53+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://opportunities.rbi.org.in",
+   "slug": "rbi-recruitment-for-the-post-of-assistant-panel-year-2025-display-of-7f4866",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "rbi-assistant-panel-year-display-finally-2025"
+  },
+  {
+   "id": "006d27643fd5",
+   "source": "dsssb",
+   "org": "Delhi Subordinate Services Selection Board",
+   "short": "DSSSB",
+   "scope": "delhi",
+   "title": "Corrigendum In partial modification to the advertisement No. 04/2026 dated 30.09.2026 in respect to various post of Senior Personal Assistant, Personal Assistant etc. againt District & Sessions Courts and Family Courts",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/corrigendum_0_1.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": "2026-11-30",
+   "first_seen": "2026-11-30T13:16:31+00:00",
+   "last_seen": "2026-11-30T13:16:31+00:00",
+   "advt": "04/2026",
+   "link_policy": "deep",
+   "official_home": "https://dsssb.delhi.gov.in",
+   "slug": "dsssb-corrigendum-in-partial-modification-to-the-advertisement-no-04-006d27",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "dsssb-advt-04-2026"
+  },
+  {
+   "id": "5a902ceccd33",
+   "source": "bceceb",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "short": "BCECEB",
+   "scope": "bihar",
+   "title": "Revised Document Verification Schedule for PGMAC-2026 Round-2 (Adv. No. BCECEB(PGMAC)-2026/06",
+   "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGMAC26_06.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": "2026-11-30",
+   "first_seen": "2026-11-30T13:17:24+00:00",
+   "last_seen": "2026-11-30T13:17:24+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://bceceboard.bihar.gov.in",
+   "slug": "revised-document-verification-schedule-for-pgmac-2026-round-2-adv-no-5a902c",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "bceceb-pgmac-round-2026"
   }
  ]
 }

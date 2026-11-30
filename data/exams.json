@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:14:16+00:00",
+ "updated": "2026-11-30T13:17:31+00:00",
  "exams": [
   {
    "key": "aiims-programme-be-direct-assistant-professor-aiims-2026",
@@ -21,6 +21,25 @@
    "latest": "2026-12-01"
   },
   {
+   "key": "dsssb-advt-04-2026",
+   "source": "dsssb",
+   "short": "DSSSB",
+   "org": "Delhi Subordinate Services Selection Board",
+   "scope": "delhi",
+   "items": [
+    "b1082b832153",
+    "006d27643fd5"
+   ],
+   "year": 2026,
+   "name": "DSSSB Vacancy Notice/advertisement No. 04/2026 Combined Examination, 2026 for Senior",
+   "slug": "dsssb-vacancy-notice-advertisement-no-04-2026-combined-examination-2026-for-d2448",
+   "types": [
+    "job",
+    "notice"
+   ],
+   "latest": "2026-11-30"
+  },
+  {
    "key": "uppsc-advt-2-2020-2021",
    "source": "uppsc",
    "short": "UPPSC",
@@ -39,6 +58,24 @@
    "latest": "2026-11-30"
   },
   {
+   "key": "rbi-assistant-panel-year-display-finally-2025",
+   "source": "rbi",
+   "short": "RBI",
+   "org": "Reserve Bank of India Opportunities",
+   "scope": "central",
+   "items": [
+    "aaa94eb5c889",
+    "7f4866779f4c"
+   ],
+   "year": 2025,
+   "name": "RBI Recruitment for the Post of Assistant – Panel Year 2025: Display of Roll Number",
+   "slug": "rbi-recruitment-for-the-post-of-assistant-panel-year-2025-display-of-roll-number-e1022",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-11-30"
+  },
+  {
    "key": "aiims-scheduled-departmental-assessment-mode-ph-d-2026",
    "source": "aiims",
    "short": "AIIMS",
@@ -50,6 +87,23 @@
    "year": 2026,
    "name": "AIIMS Corrigendum No: 50/2026 Revised Scheduled for the Departmental Assessment in",
    "slug": "aiims-corrigendum-no-50-2026-revised-scheduled-for-the-departmental-assessment-0dc7b",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-11-30"
+  },
+  {
+   "key": "bceceb-pgmac-round-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "5a902ceccd33"
+   ],
+   "year": 2026,
+   "name": "BCECEB Revised Document Verification Schedule for PGMAC-2026 Round-2 -2026/06",
+   "slug": "bceceb-revised-document-verification-schedule-for-pgmac-2026-round-2-2026-06-c7d1e",
    "types": [
     "notice"
    ],
@@ -707,23 +761,6 @@
    "slug": "aiims-date-sheet-notification-no-177-2026-of-final-mbbs-professional-46528",
    "types": [
     "notice"
-   ],
-   "latest": "2026-11-23"
-  },
-  {
-   "key": "rbi-assistant-panel-year-display-finally-2025",
-   "source": "rbi",
-   "short": "RBI",
-   "org": "Reserve Bank of India Opportunities",
-   "scope": "central",
-   "items": [
-    "aaa94eb5c889"
-   ],
-   "year": 2025,
-   "name": "RBI Recruitment for the Post of Assistant – Panel Year 2025: Display of Roll Number",
-   "slug": "rbi-recruitment-for-the-post-of-assistant-panel-year-2025-display-of-roll-number-e1022",
-   "types": [
-    "result"
    ],
    "latest": "2026-11-23"
   },
@@ -11849,23 +11886,6 @@
     "notice"
    ],
    "latest": "2026-10-01"
-  },
-  {
-   "key": "dsssb-advt-04-2026",
-   "source": "dsssb",
-   "short": "DSSSB",
-   "org": "Delhi Subordinate Services Selection Board",
-   "scope": "delhi",
-   "items": [
-    "b1082b832153"
-   ],
-   "year": 2026,
-   "name": "DSSSB Vacancy Notice/advertisement No. 04/2026 Combined Examination, 2026 for Senior",
-   "slug": "dsssb-vacancy-notice-advertisement-no-04-2026-combined-examination-2026-for-d2448",
-   "types": [
-    "job"
-   ],
-   "latest": "2026-09-30"
   },
   {
    "key": "bceceb-filling-choice-filling-round-ugmac-2026",

@@ -1,6 +1,34 @@
 {
- "run": "2026-11-30T11:14:16+00:00",
+ "run": "2026-11-30T13:17:31+00:00",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "id": "7f4866779f4c",
+   "type": "result",
+   "title": "Recruitment for the Post of Assistant – Panel Year 2025: Display of Roll Number of Finally Selected Candidates for Appointment in the Bank’s Jaipur Office",
+   "short": "RBI",
+   "url": "https://resultdosti.in/result/rbi-recruitment-for-the-post-of-assistant-panel-year-2025-display-of-7f4866/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "006d27643fd5",
+   "type": "notice",
+   "title": "Corrigendum In partial modification to the advertisement No. 04/2026 dated 30.09.2026 in respect to various post of Senior Personal Assistant, Personal Assistant etc. againt District & Sessions Courts and Family Courts",
+   "short": "DSSSB",
+   "url": "https://resultdosti.in/notice/dsssb-corrigendum-in-partial-modification-to-the-advertisement-no-04-006d27/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "5a902ceccd33",
+   "type": "notice",
+   "title": "Revised Document Verification Schedule for PGMAC-2026 Round-2 (Adv. No. BCECEB(PGMAC)-2026/06",
+   "short": "BCECEB",
+   "url": "https://resultdosti.in/notice/revised-document-verification-schedule-for-pgmac-2026-round-2-adv-no-5a902c/",
+   "last_date": null,
+   "jobposting": false
+  }
+ ],
  "closed": []
 }
