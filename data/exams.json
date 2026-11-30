@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:13:12+00:00",
+ "updated": "2026-11-30T07:37:02+00:00",
  "exams": [
   {
    "key": "aiims-programme-be-direct-assistant-professor-aiims-2026",
@@ -35,6 +35,23 @@
    "slug": "uppsc-result-of-advt-no-2-2020-2021-u-p-chikitsa-shiksha-deptt-lecturer-3eac1",
    "types": [
     "result"
+   ],
+   "latest": "2026-11-30"
+  },
+  {
+   "key": "aiims-scheduled-departmental-assessment-mode-ph-d-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "bfc2ca53aad4"
+   ],
+   "year": 2026,
+   "name": "AIIMS Corrigendum No: 50/2026 Revised Scheduled for the Departmental Assessment in",
+   "slug": "aiims-corrigendum-no-50-2026-revised-scheduled-for-the-departmental-assessment-0dc7b",
+   "types": [
+    "notice"
    ],
    "latest": "2026-11-30"
   },
@@ -204,6 +221,23 @@
    "year": 2023,
    "name": "Patna HC Marks obtained by the officers in the 14th Limited Competitive Examination held 2023",
    "slug": "patna-hc-marks-obtained-by-the-officers-in-the-14th-limited-competitive-1af0a",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-11-27"
+  },
+  {
+   "key": "ssc-multi-tasking-havaldar-2025",
+   "source": "ssc",
+   "short": "SSC",
+   "org": "Staff Selection Commission",
+   "scope": "central",
+   "items": [
+    "ca8d58aceb8c"
+   ],
+   "year": 2025,
+   "name": "SSC Final Vacancy for Multi-Tasking and Havaldar Examination 2025",
+   "slug": "ssc-final-vacancy-for-multi-tasking-and-havaldar-examination-2025-7bddb",
    "types": [
     "job"
    ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:13:12+00:00",
+ "updated": "2026-11-30T07:37:02+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -47799,6 +47799,138 @@
    "tier": 1,
    "status": "info",
    "group": "patnahc-updation-district-judge-direct-bar-2026"
+  },
+  {
+   "id": "ca8d58aceb8c",
+   "source": "ssc",
+   "org": "Staff Selection Commission",
+   "short": "SSC",
+   "scope": "central",
+   "title": "Final Vacancy for Multi-Tasking(Non-Technical) and Havaldar (CBIC and CBN) Examination 2025",
+   "url": "https://ssc.gov.in/home/notice-board?notice=ka1og84ljrqco2e7kvwm0",
+   "is_doc": false,
+   "type": "job",
+   "list_date": "2026-11-27",
+   "first_seen": "2026-11-30T07:33:49+00:00",
+   "last_seen": "2026-11-30T07:33:49+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://ssc.gov.in",
+   "slug": "ssc-final-vacancy-for-multi-tasking-non-technical-and-havaldar-cbic-ca8d58",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ssc-multi-tasking-havaldar-2025"
+  },
+  {
+   "id": "c55e4eb51f33",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "(Apply Online from 30.11.2026 TO 20.12.2026) - ADVERTISEMENT( English )",
+   "url": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
+   "is_doc": false,
+   "type": "job",
+   "list_date": "2026-11-30",
+   "first_seen": "2026-11-30T07:34:00+00:00",
+   "last_seen": "2026-11-30T07:34:00+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-apply-online-from-30-11-2026-to-20-12-2026-advertisement-english-c55e4e",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info"
+  },
+  {
+   "id": "e195e0a6116d",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "(Apply Online from 30.11.2026 TO 20.12.2026) - APPLY ONLINE (30.11.2026 TO",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "is_doc": false,
+   "type": "job",
+   "list_date": "2026-11-30",
+   "first_seen": "2026-11-30T07:34:00+00:00",
+   "last_seen": "2026-11-30T07:34:00+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-apply-online-from-30-11-2026-to-20-12-2026-apply-online-30-11-e195e0",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info"
+  },
+  {
+   "id": "db6cde66742b",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Correction in the Particulars of the Online Application Form for NIFTEE-2027 reg.",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261130122913.PDF",
+   "is_doc": true,
+   "type": "job",
+   "list_date": null,
+   "first_seen": "2026-11-30T07:34:12+00:00",
+   "last_seen": "2026-11-30T07:34:12+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-correction-in-the-particulars-of-the-online-application-form-for-db6cde",
+   "details": {
+    "fields": {},
+    "pdf_quality": {
+     "chars": 0,
+     "latin": 0.0,
+     "devanagari": 0.0,
+     "legacy_suspect": false,
+     "scanned_suspect": true,
+     "ocr": true
+    },
+    "parsed_at": "2026-11-30T07:37:02+00:00",
+    "pdf_error": null,
+    "attempts": 1
+   },
+   "tier": 1,
+   "status": "info"
+  },
+  {
+   "id": "bfc2ca53aad4",
+   "source": "aiims",
+   "org": "AIIMS Examinations",
+   "short": "AIIMS",
+   "scope": "central",
+   "title": "Corrigendum No: 50/2026 Revised Scheduled for the Departmental Assessment in online mode for the Ph.D. Programme January 2027 Session",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1796021916086-418425608.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261130%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T073033Z&X-Amz-Expires=604800&X-Amz-Signature=2582ae5bc2e1d43cdbf25d964c054425127b77abc8e9cf69b0d91aadff7d5e1b&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-11-30T07:35:00+00:00",
+   "last_seen": "2026-11-30T07:35:00+00:00",
+   "advt": null,
+   "link_policy": "home_only",
+   "official_home": "https://aiimsexams.ac.in/landingpage/notice",
+   "slug": "aiims-corrigendum-no-50-2026-revised-scheduled-for-the-departmental-bfc2ca",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "aiims-scheduled-departmental-assessment-mode-ph-d-2026"
   }
  ]
 }
