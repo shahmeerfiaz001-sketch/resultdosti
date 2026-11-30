@@ -1,6 +1,25 @@
 {
- "updated": "2026-11-29T01:05:45+00:00",
+ "updated": "2026-11-30T01:13:12+00:00",
  "exams": [
+  {
+   "key": "aiims-programme-be-direct-assistant-professor-aiims-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "01bb9df1541c",
+    "0499763551a7",
+    "a555d4bdb1dc"
+   ],
+   "year": 2026,
+   "name": "AIIMS Programme of Interview to be held from 01/12/2026 to 05/12/2026 for the direct",
+   "slug": "aiims-programme-of-interview-to-be-held-from-01-12-2026-to-05-12-2026-for-the-17621",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-01"
+  },
   {
    "key": "uppsc-advt-2-2020-2021",
    "source": "uppsc",
@@ -372,25 +391,6 @@
     "job"
    ],
    "latest": "2026-11-26"
-  },
-  {
-   "key": "aiims-programme-be-direct-assistant-professor-aiims-2026",
-   "source": "aiims",
-   "short": "AIIMS",
-   "org": "AIIMS Examinations",
-   "scope": "central",
-   "items": [
-    "01bb9df1541c",
-    "0499763551a7",
-    "a555d4bdb1dc"
-   ],
-   "year": 2026,
-   "name": "AIIMS Programme of Interview to be held from 01/12/2026 to 05/12/2026 for the direct",
-   "slug": "aiims-programme-of-interview-to-be-held-from-01-12-2026-to-05-12-2026-for-the-17621",
-   "types": [
-    "job"
-   ],
-   "latest": "2026-11-25"
   },
   {
    "key": "btsc-3919-hold-2025",
