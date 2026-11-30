@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:37:02+00:00",
+ "updated": "2026-11-30T11:14:16+00:00",
  "exams": [
   {
    "key": "aiims-programme-be-direct-assistant-professor-aiims-2026",
@@ -11146,6 +11146,23 @@
    "year": 2026,
    "name": "CISF केऔसुब में प्रतिनियुक्ति के आधार पर लेखाकर के 02 रिक्त पद 2026",
    "slug": "cisf-02-2026-84602",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-11-01"
+  },
+  {
+   "key": "cisf-01-2026",
+   "source": "cisf",
+   "short": "CISF",
+   "org": "CISF Recruitment",
+   "scope": "central",
+   "items": [
+    "d29d5dab9ce5"
+   ],
+   "year": 2026,
+   "name": "CISF केऔसुब में लेखा अधिकारी के 01 पद को संयुक्त विधि के माध्यम से भरने हेतु 2026",
+   "slug": "cisf-01-2026-8da3e",
    "types": [
     "job"
    ],

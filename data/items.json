@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:37:02+00:00",
+ "updated": "2026-11-30T11:14:16+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -47931,6 +47931,46 @@
    "tier": 1,
    "status": "info",
    "group": "aiims-scheduled-departmental-assessment-mode-ph-d-2026"
+  },
+  {
+   "id": "d29d5dab9ce5",
+   "source": "cisf",
+   "org": "CISF Recruitment",
+   "short": "CISF",
+   "scope": "central",
+   "title": "केऔसुब में लेखा अधिकारी के 01 पद को संयुक्त विधि (पदोन्नति/प्रतिनियुक्ति) के माध्यम से भरने हेतु",
+   "url": "https://cisf.mha.gov.in/cisf_dbim_hindi/assets/pdfs/2026/11/1549_accntnt_hindi.pdf",
+   "is_doc": true,
+   "type": "job",
+   "list_date": "2026-11-01",
+   "first_seen": "2026-11-30T11:12:43+00:00",
+   "last_seen": "2026-11-30T11:12:43+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://cisf.mha.gov.in",
+   "slug": "cisf-01-d29d5d",
+   "details": {
+    "fields": {
+     "posts": {
+      "value": 1,
+      "confidence": "valid"
+     }
+    },
+    "pdf_quality": {
+     "chars": 0,
+     "latin": 0.0,
+     "devanagari": 0.0,
+     "legacy_suspect": false,
+     "scanned_suspect": true,
+     "ocr": true
+    },
+    "parsed_at": "2026-11-30T11:14:16+00:00",
+    "pdf_error": null,
+    "attempts": 1
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "cisf-01-2026"
   }
  ]
 }
