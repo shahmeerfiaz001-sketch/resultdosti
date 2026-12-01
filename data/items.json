@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:42:17+00:00",
+ "updated": "2026-12-01T14:08:17+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48195,6 +48195,31 @@
    "tier": 1,
    "status": "info",
    "group": "sbi-gm-chief-ai-officer-2026"
+  },
+  {
+   "id": "cb4f984e9789",
+   "source": "aiims",
+   "org": "AIIMS Examinations",
+   "short": "AIIMS",
+   "scope": "central",
+   "title": "Revised List of eligible/Provisionally eligible/Not eligible/Not shortlisted candidates for the post of Assistant Professor of AIIMS-CAPFIMS",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/Screening_Report_Without_Category_Notice_No._21_2026_1796126212643_2026-12-01.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261201%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T140701Z&X-Amz-Expires=604800&X-Amz-Signature=78f43beb7e2c668405abf2b03ab067bbc94252938da4beed0210a5ec4b04e9ed&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "is_doc": true,
+   "type": "result",
+   "list_date": "2026-12-01",
+   "first_seen": "2026-12-01T14:07:09+00:00",
+   "last_seen": "2026-12-01T14:07:09+00:00",
+   "advt": null,
+   "link_policy": "home_only",
+   "official_home": "https://aiimsexams.ac.in/landingpage/notice",
+   "slug": "revised-list-of-eligible-provisionally-eligible-not-eligible-not-cb4f98",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "aiims-eligible-provisionally-eligible-not-eligible-2026"
   }
  ]
 }

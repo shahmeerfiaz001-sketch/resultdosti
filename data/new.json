@@ -1,22 +1,13 @@
 {
- "run": "2026-12-01T10:42:17+00:00",
+ "run": "2026-12-01T14:08:17+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "40055f867d46",
-   "type": "job",
-   "title": "(Apply Online from 30.11.2026 TO 20.12.2026) - ADVERTISEMENT( Hindi / English )",
-   "short": "SBI",
-   "url": "https://resultdosti.in/job/sbi-apply-online-from-30-11-2026-to-20-12-2026-advertisement-hindi-40055f/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "2d42326aff77",
-   "type": "notice",
-   "title": "Gm & Chief Ai Officer – Interview Schedule",
-   "short": "SBI",
-   "url": "https://resultdosti.in/notice/sbi-gm-and-chief-ai-officer-interview-schedule-2d4232/",
+   "id": "cb4f984e9789",
+   "type": "result",
+   "title": "Revised List of eligible/Provisionally eligible/Not eligible/Not shortlisted candidates for the post of Assistant Professor of AIIMS-CAPFIMS",
+   "short": "AIIMS",
+   "url": "https://resultdosti.in/result/revised-list-of-eligible-provisionally-eligible-not-eligible-not-cb4f98/",
    "last_date": null,
    "jobposting": false
   }

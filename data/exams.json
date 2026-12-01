@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:42:17+00:00",
+ "updated": "2026-12-01T14:08:17+00:00",
  "exams": [
   {
    "key": "rbi-engagement-part-time-bank-s-medical-consultant-2026",
@@ -20,6 +20,28 @@
    "types": [
     "job",
     "notice"
+   ],
+   "latest": "2026-12-01"
+  },
+  {
+   "key": "aiims-eligible-provisionally-eligible-not-eligible-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "33ed97f3ea3b",
+    "8b674a90a088",
+    "1c1244566a06",
+    "8263bcbd74a8",
+    "cb4f984e9789"
+   ],
+   "year": 2026,
+   "name": "AIIMS List of eligible/Provisionally eligible/Not eligible candidates for the post of 2026",
+   "slug": "aiims-list-of-eligible-provisionally-eligible-not-eligible-candidates-for-the-b680d",
+   "types": [
+    "job",
+    "result"
    ],
    "latest": "2026-12-01"
   },
@@ -788,27 +810,6 @@
    "slug": "ssc-information-regarding-the-city-of-examination-and-admission-certificate-for-55560",
    "types": [
     "admit"
-   ],
-   "latest": "2026-11-23"
-  },
-  {
-   "key": "aiims-eligible-provisionally-eligible-not-eligible-2026",
-   "source": "aiims",
-   "short": "AIIMS",
-   "org": "AIIMS Examinations",
-   "scope": "central",
-   "items": [
-    "33ed97f3ea3b",
-    "8b674a90a088",
-    "1c1244566a06",
-    "8263bcbd74a8"
-   ],
-   "year": 2026,
-   "name": "AIIMS List of eligible/Provisionally eligible/Not eligible candidates for the post of 2026",
-   "slug": "aiims-list-of-eligible-provisionally-eligible-not-eligible-candidates-for-the-b680d",
-   "types": [
-    "job",
-    "result"
    ],
    "latest": "2026-11-23"
   },
