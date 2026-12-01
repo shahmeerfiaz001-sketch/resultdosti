@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-01T14:08:17+00:00",
+ "updated": "2026-12-01T16:13:29+00:00",
  "exams": [
+  {
+   "key": "nta-display-study-webs-active-learning-young-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "838c63fb2d90",
+    "956091b9d4dd"
+   ],
+   "year": 2026,
+   "name": "NTA Display of Admit Cards of Study Webs of Active Learning for Young Aspiring 2026",
+   "slug": "nta-display-of-admit-cards-of-study-webs-of-active-learning-for-young-aspiring-4edd7",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-01"
+  },
   {
    "key": "rbi-engagement-part-time-bank-s-medical-consultant-2026",
    "source": "rbi",
@@ -3840,23 +3858,6 @@
    "types": [
     "admit",
     "answer"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "nta-display-study-webs-active-learning-young-2026",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "838c63fb2d90"
-   ],
-   "year": 2026,
-   "name": "NTA Display of Admit Cards of Study Webs of Active Learning for Young Aspiring 2026",
-   "slug": "nta-display-of-admit-cards-of-study-webs-of-active-learning-for-young-aspiring-4edd7",
-   "types": [
-    "admit"
    ],
    "latest": "2026-11-04"
   },

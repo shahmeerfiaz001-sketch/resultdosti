@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:08:17+00:00",
+ "updated": "2026-12-01T16:13:29+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48220,6 +48220,31 @@
    "tier": 1,
    "status": "info",
    "group": "aiims-eligible-provisionally-eligible-not-eligible-2026"
+  },
+  {
+   "id": "956091b9d4dd",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Display of Admit Cards of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exams-reg.",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261201202246.pdf",
+   "is_doc": true,
+   "type": "admit",
+   "list_date": null,
+   "first_seen": "2026-12-01T16:10:57+00:00",
+   "last_seen": "2026-12-01T16:10:57+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-display-of-admit-cards-of-study-webs-of-active-learning-for-young-956091",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-display-study-webs-active-learning-young-2026"
   }
  ]
 }
