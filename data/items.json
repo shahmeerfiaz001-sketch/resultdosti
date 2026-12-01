@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:16:43+00:00",
+ "updated": "2026-12-01T10:42:17+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48146,6 +48146,55 @@
    "tier": 1,
    "status": "info",
    "group": "rbi-engagement-part-time-bank-s-medical-consultant-2026"
+  },
+  {
+   "id": "40055f867d46",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "(Apply Online from 30.11.2026 TO 20.12.2026) - ADVERTISEMENT( Hindi / English )",
+   "url": "https://sbi.bank.in/documents/77530/57941334/01122026_SBI+-+CRPD-SCO-2026-27_32+-+Hindi.pdf/e230c462-5474-b42d-c889-24925a105b9c?t=1796104744849",
+   "is_doc": false,
+   "type": "job",
+   "list_date": "2026-11-30",
+   "first_seen": "2026-12-01T10:40:06+00:00",
+   "last_seen": "2026-12-01T10:40:06+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-apply-online-from-30-11-2026-to-20-12-2026-advertisement-hindi-40055f",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info"
+  },
+  {
+   "id": "2d42326aff77",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "Gm & Chief Ai Officer – Interview Schedule",
+   "url": "https://sbi.bank.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-01T10:40:06+00:00",
+   "last_seen": "2026-12-01T10:40:06+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-gm-and-chief-ai-officer-interview-schedule-2d4232",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "sbi-gm-chief-ai-officer-2026"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:16:43+00:00",
+ "updated": "2026-12-01T10:42:17+00:00",
  "exams": [
   {
    "key": "rbi-engagement-part-time-bank-s-medical-consultant-2026",
@@ -39,6 +39,23 @@
    "slug": "aiims-programme-of-interview-to-be-held-from-01-12-2026-to-05-12-2026-for-the-17621",
    "types": [
     "job"
+   ],
+   "latest": "2026-12-01"
+  },
+  {
+   "key": "sbi-gm-chief-ai-officer-2026",
+   "source": "sbi",
+   "short": "SBI",
+   "org": "State Bank of India Careers",
+   "scope": "central",
+   "items": [
+    "2d42326aff77"
+   ],
+   "year": 2026,
+   "name": "SBI Gm & Chief Ai Officer – Interview Schedule 2026",
+   "slug": "sbi-gm-and-chief-ai-officer-interview-schedule-2026-77f29",
+   "types": [
+    "notice"
    ],
    "latest": "2026-12-01"
   },
