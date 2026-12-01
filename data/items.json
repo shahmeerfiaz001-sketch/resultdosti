@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:08:15+00:00",
+ "updated": "2026-12-01T06:16:43+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48121,6 +48121,31 @@
    "tier": 1,
    "status": "info",
    "group": "nta-rashtriya-indian-military-college-entrance-2026"
+  },
+  {
+   "id": "d5cf758c0d26",
+   "source": "rbi",
+   "org": "Reserve Bank of India Opportunities",
+   "short": "RBI",
+   "scope": "central",
+   "title": "Engagement of Part-time Bank’s Medical Consultant on Contract Basis with Fixed Hourly Remuneration at Reserve Bank of India, Aizawl",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5234",
+   "is_doc": false,
+   "type": "job",
+   "list_date": null,
+   "first_seen": "2026-12-01T06:14:30+00:00",
+   "last_seen": "2026-12-01T06:14:30+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://opportunities.rbi.org.in",
+   "slug": "rbi-engagement-of-part-time-bank-s-medical-consultant-on-contract-d5cf75",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "rbi-engagement-part-time-bank-s-medical-consultant-2026"
   }
  ]
 }
