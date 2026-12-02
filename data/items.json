@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:24:53+00:00",
+ "updated": "2026-12-02T12:13:55+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48270,6 +48270,150 @@
    "tier": 1,
    "status": "info",
    "group": "ssc-annual-departmental-typing-stenographer-skill-2026"
+  },
+  {
+   "id": "73034b717c41",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Correction in the particulars of the online Application Form of SHRESHTA (NETS)-2027",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261202151527.pdf",
+   "is_doc": true,
+   "type": "job",
+   "list_date": null,
+   "first_seen": "2026-12-02T12:11:39+00:00",
+   "last_seen": "2026-12-02T12:11:39+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-correction-in-the-particulars-of-the-online-application-form-of-73034b",
+   "details": {
+    "fields": {},
+    "pdf_quality": {
+     "chars": 0,
+     "latin": 0.0,
+     "devanagari": 0.0,
+     "legacy_suspect": false,
+     "scanned_suspect": true,
+     "ocr": true
+    },
+    "parsed_at": "2026-12-02T12:13:55+00:00",
+    "pdf_error": null,
+    "attempts": 1
+   },
+   "tier": 1,
+   "status": "info"
+  },
+  {
+   "id": "1efc7fb2a92d",
+   "source": "aiims",
+   "org": "AIIMS Examinations",
+   "short": "AIIMS",
+   "scope": "central",
+   "title": "Notice No. 180/2026: Schedule of Skill Test for Group Code 37,41 & 53 of CRE-5",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1796211252075-258943283.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261202%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T121139Z&X-Amz-Expires=604800&X-Amz-Signature=9654112936f237e58c0cadd44c29f9218bf712cbdec7368cf2aa7137c959d4ac&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-02T12:12:28+00:00",
+   "last_seen": "2026-12-02T12:12:28+00:00",
+   "advt": "180/2026",
+   "link_policy": "home_only",
+   "official_home": "https://aiimsexams.ac.in/landingpage/notice",
+   "slug": "aiims-notice-no-180-2026-schedule-of-skill-test-for-group-code-37-41-1efc7f",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "aiims-advt-180-2026"
+  },
+  {
+   "id": "dab1b071e8f8",
+   "source": "uppsc",
+   "org": "Uttar Pradesh Public Service Commission",
+   "short": "UPPSC",
+   "scope": "up",
+   "title": "Notice Regarding Advt. NO:A-1/E-1/2026, Combined State / Upper Subordinate Services (PCS) (GEN./SPL.) (Pre.) EXAM.-2026",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RsnWHAqahrS4",
+   "is_doc": false,
+   "type": "job",
+   "list_date": null,
+   "first_seen": "2026-12-02T12:12:41+00:00",
+   "last_seen": "2026-12-02T12:12:41+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://uppsc.up.nic.in",
+   "slug": "uppsc-notice-regarding-advt-no-a-1-e-1-2026-combined-state-upper-dab1b0",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "uppsc-a-e-combined-state-upper-subordinate-services-2026"
+  },
+  {
+   "id": "f8ff68cee696",
+   "source": "btsc",
+   "org": "Bihar Technical Service Commission",
+   "short": "BTSC",
+   "scope": "bihar",
+   "title": "विज्ञापन सं.– 23/2025 (Staff Nurse) के अन्तर्गत नियुक्ति के प्रसंग मे HOLD पर रखे गये अभ्यर्थियों में से अनुशंसित अभ्यर्थी की सूची (Notice No-3979)",
+   "url": "https://btsc.bihar.gov.in/sites/default/files/circulars/3979.pdf",
+   "is_doc": true,
+   "type": "job",
+   "list_date": "2026-12-02",
+   "first_seen": "2026-12-02T12:13:17+00:00",
+   "last_seen": "2026-12-02T12:13:17+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://btsc.bihar.gov.in",
+   "slug": "btsc-23-2025-staff-nurse-hold-notice-no-3979-f8ff68",
+   "details": {
+    "fields": {},
+    "pdf_quality": {
+     "chars": 0,
+     "latin": 0.0,
+     "devanagari": 0.0,
+     "legacy_suspect": false,
+     "scanned_suspect": true,
+     "ocr": true
+    },
+    "parsed_at": "2026-12-02T12:13:48+00:00",
+    "pdf_error": null,
+    "attempts": 1
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "btsc-hold-2025"
+  },
+  {
+   "id": "4a782f0197a9",
+   "source": "patnahc",
+   "org": "Patna High Court",
+   "short": "Patna HC",
+   "scope": "bihar",
+   "title": "Corrigendum relating to the grant of ACP to 330 Judicial Officers of 30th batch of Bihar Judicial Service in the cadre of Civil Judge (Junior Division).",
+   "url": "https://patnahighcourt.gov.in/getfile/MTEzMTM=-1k5DXJSzYnI=",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-02T12:13:36+00:00",
+   "last_seen": "2026-12-02T12:13:36+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://patnahighcourt.gov.in",
+   "slug": "patna-hc-corrigendum-relating-to-the-grant-of-acp-to-330-judicial-4a782f",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "patnahc-relating-grant-acp-330-judicial-officers-30th-2026"
   }
  ]
 }

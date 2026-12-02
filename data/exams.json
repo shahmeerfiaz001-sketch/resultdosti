@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:24:53+00:00",
+ "updated": "2026-12-02T12:13:55+00:00",
  "exams": [
   {
    "key": "ssc-annual-departmental-typing-stenographer-skill-2026",
@@ -13,6 +13,74 @@
    "year": 2026,
    "name": "SSC Annual Departmental Typing Test and Stenographer Skill Test Examination 2026 is",
    "slug": "ssc-annual-departmental-typing-test-and-stenographer-skill-test-examination-c1b28",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-02"
+  },
+  {
+   "key": "aiims-advt-180-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "1efc7fb2a92d"
+   ],
+   "year": 2026,
+   "name": "AIIMS No. 180/2026: Schedule of Skill Test for Group Code 37,41 & 53 of CRE-5",
+   "slug": "aiims-no-180-2026-schedule-of-skill-test-for-group-code-37-41-and-53-of-cre-5-4008c",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-02"
+  },
+  {
+   "key": "uppsc-a-e-combined-state-upper-subordinate-services-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "dab1b071e8f8"
+   ],
+   "year": 2026,
+   "name": "UPPSC Advt. NO:A-1/E-1/2026, Combined State / Upper Subordinate Services EXAM.-2026",
+   "slug": "uppsc-advt-no-a-1-e-1-2026-combined-state-upper-subordinate-services-exam-2026-373da",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-02"
+  },
+  {
+   "key": "btsc-hold-2025",
+   "source": "btsc",
+   "short": "BTSC",
+   "org": "Bihar Technical Service Commission",
+   "scope": "bihar",
+   "items": [
+    "f8ff68cee696"
+   ],
+   "year": 2025,
+   "name": "BTSC विज्ञापन सं.– 23/2025 के अन्तर्गत नियुक्ति के प्रसंग मे HOLD पर रखे गये",
+   "slug": "btsc-23-2025-hold-9289c",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-02"
+  },
+  {
+   "key": "patnahc-relating-grant-acp-330-judicial-officers-30th-2026",
+   "source": "patnahc",
+   "short": "Patna HC",
+   "org": "Patna High Court",
+   "scope": "bihar",
+   "items": [
+    "4a782f0197a9"
+   ],
+   "year": 2026,
+   "name": "Patna HC Corrigendum relating to the grant of ACP to 330 Judicial Officers of 30th batch 2026",
+   "slug": "patna-hc-corrigendum-relating-to-the-grant-of-acp-to-330-judicial-officers-of-9fd30",
    "types": [
     "notice"
    ],
