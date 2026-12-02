@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:13:55+00:00",
+ "updated": "2026-12-02T16:19:40+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48414,6 +48414,106 @@
    "tier": 1,
    "status": "info",
    "group": "patnahc-relating-grant-acp-330-judicial-officers-30th-2026"
+  },
+  {
+   "id": "b9086a876bda",
+   "source": "ibps",
+   "org": "Institute of Banking Personnel Selection",
+   "short": "IBPS",
+   "scope": "central",
+   "title": "Interview Call Letter for CRP-PO/MTs-XVI",
+   "url": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+   "is_doc": false,
+   "type": "admit",
+   "list_date": "2026-12-02",
+   "first_seen": "2026-12-02T16:17:23+00:00",
+   "last_seen": "2026-12-02T16:17:23+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://www.ibps.in",
+   "slug": "ibps-interview-call-letter-for-crp-po-mts-xvi-b9086a",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ibps-crp-po-mts-xvi-2026"
+  },
+  {
+   "id": "10260ba720f0",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "(Apply Online from 20.11.2026 TO 10.12.2026) - ADVERTISEMENT Hindi / English",
+   "url": "https://sbi.bank.in/documents/77530/57941334/SBI+-+CRPD-SCO-2026-27_31+-+Hindi.pdf/625a40ac-38e7-fab5-c5a5-d5e0650e432b?t=1796217802457",
+   "is_doc": false,
+   "type": "job",
+   "list_date": "2026-11-20",
+   "first_seen": "2026-12-02T16:17:32+00:00",
+   "last_seen": "2026-12-02T16:17:32+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-apply-online-from-20-11-2026-to-10-12-2026-advertisement-hindi-10260b",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "sbi-hindi-english-2026"
+  },
+  {
+   "id": "2d76c2dcb243",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Extension of Last Date for Submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027-reg.",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261202191413.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-02T16:17:45+00:00",
+   "last_seen": "2026-12-02T16:17:45+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-extension-of-last-date-for-submission-of-online-application-form-2d76c2",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-common-entrance-army-cadet-college-january-2027"
+  },
+  {
+   "id": "497c594059d1",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AISSEE)–2027-reg.",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-02T16:17:45+00:00",
+   "last_seen": "2026-12-02T16:17:45+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-extension-of-registration-dates-for-the-all-india-sainik-schools-497c59",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-registration-all-india-sainik-schools-entrance-2027"
   }
  ]
 }

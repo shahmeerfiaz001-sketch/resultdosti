@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-02T12:13:55+00:00",
+ "updated": "2026-12-02T16:19:40+00:00",
  "exams": [
+  {
+   "key": "ibps-crp-po-mts-xvi-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "53f6e4bcaec5",
+    "b9086a876bda"
+   ],
+   "year": 2026,
+   "name": "IBPS Result Status of Online Main Examination for CRP-PO/MTs-XVI 2026",
+   "slug": "ibps-result-status-of-online-main-examination-for-crp-po-mts-xvi-2026-4c5de",
+   "types": [
+    "admit",
+    "result"
+   ],
+   "latest": "2026-12-02"
+  },
   {
    "key": "ssc-annual-departmental-typing-stenographer-skill-2026",
    "source": "ssc",
@@ -81,6 +100,40 @@
    "year": 2026,
    "name": "Patna HC Corrigendum relating to the grant of ACP to 330 Judicial Officers of 30th batch 2026",
    "slug": "patna-hc-corrigendum-relating-to-the-grant-of-acp-to-330-judicial-officers-of-9fd30",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-02"
+  },
+  {
+   "key": "nta-common-entrance-army-cadet-college-january-2027",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "2d76c2dcb243"
+   ],
+   "year": 2027,
+   "name": "NTA Extension of Last Date for Submission of Online Application Form for Common 2027",
+   "slug": "nta-extension-of-last-date-for-submission-of-online-application-form-for-common-1e714",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-02"
+  },
+  {
+   "key": "nta-registration-all-india-sainik-schools-entrance-2027",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "497c594059d1"
+   ],
+   "year": 2027,
+   "name": "NTA Extension of Registration Dates for the All India Sainik Schools Entrance 2027",
+   "slug": "nta-extension-of-registration-dates-for-the-all-india-sainik-schools-entrance-e9d37",
    "types": [
     "notice"
    ],
@@ -1114,6 +1167,30 @@
    "latest": "2026-11-20"
   },
   {
+   "key": "sbi-hindi-english-2026",
+   "source": "sbi",
+   "short": "SBI",
+   "org": "State Bank of India Careers",
+   "scope": "central",
+   "items": [
+    "8dc365da69d9",
+    "69dc9e7a8538",
+    "b0e873c2a7d6",
+    "c447ae3d8478",
+    "8a78ad70d911",
+    "62ee61def58a",
+    "10260ba720f0"
+   ],
+   "year": 2026,
+   "name": "SBI ADVERTISEMENT Hindi/ English 2026",
+   "slug": "sbi-advertisement-hindi-english-2026-ca904",
+   "types": [
+    "job",
+    "notice"
+   ],
+   "latest": "2026-11-20"
+  },
+  {
    "key": "uppsc-a-e-assistant-teacher-trained-graduate-2025",
    "source": "uppsc",
    "short": "UPPSC",
@@ -1166,23 +1243,6 @@
    "latest": "2026-11-20"
   },
   {
-   "key": "ibps-crp-po-mts-xvi-2026",
-   "source": "ibps",
-   "short": "IBPS",
-   "org": "Institute of Banking Personnel Selection",
-   "scope": "central",
-   "items": [
-    "53f6e4bcaec5"
-   ],
-   "year": 2026,
-   "name": "IBPS Result Status of Online Main Examination for CRP-PO/MTs-XVI 2026",
-   "slug": "ibps-result-status-of-online-main-examination-for-crp-po-mts-xvi-2026-4c5de",
-   "types": [
-    "result"
-   ],
-   "latest": "2026-11-20"
-  },
-  {
    "key": "rbi-assistant-py-display-finally-appointment-bank-s-2025",
    "source": "rbi",
    "short": "RBI",
@@ -1215,29 +1275,6 @@
     "notice"
    ],
    "latest": "2026-11-20"
-  },
-  {
-   "key": "sbi-hindi-english-2026",
-   "source": "sbi",
-   "short": "SBI",
-   "org": "State Bank of India Careers",
-   "scope": "central",
-   "items": [
-    "8dc365da69d9",
-    "69dc9e7a8538",
-    "b0e873c2a7d6",
-    "c447ae3d8478",
-    "8a78ad70d911",
-    "62ee61def58a"
-   ],
-   "year": 2026,
-   "name": "SBI ADVERTISEMENT Hindi/ English 2026",
-   "slug": "sbi-advertisement-hindi-english-2026-ca904",
-   "types": [
-    "job",
-    "notice"
-   ],
-   "latest": "2026-11-19"
   },
   {
    "key": "nta-public-subject-ugc-net-december-2026",

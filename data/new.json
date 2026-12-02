@@ -1,49 +1,31 @@
 {
- "run": "2026-12-02T12:13:55+00:00",
+ "run": "2026-12-02T16:19:40+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "73034b717c41",
-   "type": "job",
-   "title": "Correction in the particulars of the online Application Form of SHRESHTA (NETS)-2027",
+   "id": "b9086a876bda",
+   "type": "admit",
+   "title": "Interview Call Letter for CRP-PO/MTs-XVI",
+   "short": "IBPS",
+   "url": "https://resultdosti.in/admit-card/ibps-interview-call-letter-for-crp-po-mts-xvi-b9086a/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "2d76c2dcb243",
+   "type": "notice",
+   "title": "Extension of Last Date for Submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027-reg.",
    "short": "NTA",
-   "url": "https://resultdosti.in/job/nta-correction-in-the-particulars-of-the-online-application-form-of-73034b/",
+   "url": "https://resultdosti.in/notice/nta-extension-of-last-date-for-submission-of-online-application-form-2d76c2/",
    "last_date": null,
    "jobposting": false
   },
   {
-   "id": "1efc7fb2a92d",
+   "id": "497c594059d1",
    "type": "notice",
-   "title": "Notice No. 180/2026: Schedule of Skill Test for Group Code 37,41 & 53 of CRE-5",
-   "short": "AIIMS",
-   "url": "https://resultdosti.in/notice/aiims-notice-no-180-2026-schedule-of-skill-test-for-group-code-37-41-1efc7f/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "dab1b071e8f8",
-   "type": "job",
-   "title": "Notice Regarding Advt. NO:A-1/E-1/2026, Combined State / Upper Subordinate Services (PCS) (GEN./SPL.) (Pre.) EXAM.-2026",
-   "short": "UPPSC",
-   "url": "https://resultdosti.in/job/uppsc-notice-regarding-advt-no-a-1-e-1-2026-combined-state-upper-dab1b0/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "f8ff68cee696",
-   "type": "job",
-   "title": "विज्ञापन सं.– 23/2025 (Staff Nurse) के अन्तर्गत नियुक्ति के प्रसंग मे HOLD पर रखे गये अभ्यर्थियों में से अनुशंसित अभ्यर्थी की सूची (Notice No-3979)",
-   "short": "BTSC",
-   "url": "https://resultdosti.in/job/btsc-23-2025-staff-nurse-hold-notice-no-3979-f8ff68/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "4a782f0197a9",
-   "type": "notice",
-   "title": "Corrigendum relating to the grant of ACP to 330 Judicial Officers of 30th batch of Bihar Judicial Service in the cadre of Civil Judge (Junior Division).",
-   "short": "Patna HC",
-   "url": "https://resultdosti.in/notice/patna-hc-corrigendum-relating-to-the-grant-of-acp-to-330-judicial-4a782f/",
+   "title": "Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AISSEE)–2027-reg.",
+   "short": "NTA",
+   "url": "https://resultdosti.in/notice/nta-extension-of-registration-dates-for-the-all-india-sainik-schools-497c59/",
    "last_date": null,
    "jobposting": false
   }
