@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:19:40+00:00",
+ "updated": "2026-12-02T19:58:08+00:00",
  "exams": [
   {
    "key": "ibps-crp-po-mts-xvi-2026",
@@ -234,6 +234,23 @@
    "slug": "sbi-gm-and-chief-ai-officer-interview-schedule-2026-77f29",
    "types": [
     "notice"
+   ],
+   "latest": "2026-12-01"
+  },
+  {
+   "key": "ibps-psb-lateral-specialist-officers-registration-01-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "7bbc5d1ed5b4"
+   ],
+   "year": 2026,
+   "name": "IBPS PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
+   "slug": "ibps-psb-lateral-recruitment-of-specialist-officers-registration-from-01-dec-de440",
+   "types": [
+    "job"
    ],
    "latest": "2026-12-01"
   },

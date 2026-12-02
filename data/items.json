@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:19:40+00:00",
+ "updated": "2026-12-02T19:58:08+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48514,6 +48514,31 @@
    "tier": 1,
    "status": "info",
    "group": "nta-registration-all-india-sainik-schools-entrance-2027"
+  },
+  {
+   "id": "7bbc5d1ed5b4",
+   "source": "ibps",
+   "org": "Institute of Banking Personnel Selection",
+   "short": "IBPS",
+   "scope": "central",
+   "title": "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/psbltoct26/",
+   "is_doc": false,
+   "type": "job",
+   "list_date": "2026-12-01",
+   "first_seen": "2026-12-02T19:55:48+00:00",
+   "last_seen": "2026-12-02T19:55:48+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://www.ibps.in",
+   "slug": "ibps-psb-lateral-recruitment-of-specialist-officers-registration-from-7bbc5d",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ibps-psb-lateral-specialist-officers-registration-01-2026"
   }
  ]
 }
