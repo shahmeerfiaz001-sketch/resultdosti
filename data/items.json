@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:13:29+00:00",
+ "updated": "2026-12-02T08:24:53+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48245,6 +48245,31 @@
    "tier": 1,
    "status": "info",
    "group": "nta-display-study-webs-active-learning-young-2026"
+  },
+  {
+   "id": "6ffd08844361",
+   "source": "ssc",
+   "org": "Staff Selection Commission",
+   "short": "SSC",
+   "scope": "central",
+   "title": "Annual Departmental Typing Test (English/Hindi) and Stenographer Skill Test (English/Hindi) (80/100/ 120 WPM) Examination 2026 is to be held in the 1st week of March-2027-reg",
+   "url": "https://ssc.gov.in/home/notice-board?notice=i7px8qppgfnhih0zf4jdq",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": "2026-12-02",
+   "first_seen": "2026-12-02T08:22:29+00:00",
+   "last_seen": "2026-12-02T08:22:29+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://ssc.gov.in",
+   "slug": "ssc-annual-departmental-typing-test-english-hindi-and-stenographer-6ffd08",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ssc-annual-departmental-typing-stenographer-skill-2026"
   }
  ]
 }

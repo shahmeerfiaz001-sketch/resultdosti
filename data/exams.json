@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-01T16:13:29+00:00",
+ "updated": "2026-12-02T08:24:53+00:00",
  "exams": [
+  {
+   "key": "ssc-annual-departmental-typing-stenographer-skill-2026",
+   "source": "ssc",
+   "short": "SSC",
+   "org": "Staff Selection Commission",
+   "scope": "central",
+   "items": [
+    "6ffd08844361"
+   ],
+   "year": 2026,
+   "name": "SSC Annual Departmental Typing Test and Stenographer Skill Test Examination 2026 is",
+   "slug": "ssc-annual-departmental-typing-test-and-stenographer-skill-test-examination-c1b28",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-02"
+  },
   {
    "key": "nta-display-study-webs-active-learning-young-2026",
    "source": "nta",
