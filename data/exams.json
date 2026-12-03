@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:45:01+00:00",
+ "updated": "2026-12-03T14:11:19+00:00",
  "exams": [
   {
    "key": "aiims-seat-allocation-inicet-january-session-2027",
@@ -15,6 +15,40 @@
    "slug": "aiims-schedule-online-seat-allocation-inicet-january-2027-session-be063",
    "types": [
     "notice"
+   ],
+   "latest": "2026-12-03"
+  },
+  {
+   "key": "ibps-by-provisionally-shortlisted-crp-po-mts-xvi-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "6e42f067962c"
+   ],
+   "year": 2026,
+   "name": "IBPS Link for uploading Documents by the Provisionally Shortlisted Candidates for 2026",
+   "slug": "ibps-link-for-uploading-documents-by-the-provisionally-shortlisted-candidates-457c5",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-03"
+  },
+  {
+   "key": "rbi-attendants-reserve-bank-india-py-display-2025",
+   "source": "rbi",
+   "short": "RBI",
+   "org": "Reserve Bank of India Opportunities",
+   "scope": "central",
+   "items": [
+    "f5648a695289"
+   ],
+   "year": 2025,
+   "name": "RBI Recruitment of Office Attendants in Reserve Bank of India - PY 2025: Display of",
+   "slug": "rbi-recruitment-of-office-attendants-in-reserve-bank-of-india-py-2025-display-of-53ffd",
+   "types": [
+    "result"
    ],
    "latest": "2026-12-03"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:45:01+00:00",
+ "updated": "2026-12-03T14:11:19+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48564,6 +48564,56 @@
    "tier": 1,
    "status": "info",
    "group": "aiims-seat-allocation-inicet-january-session-2027"
+  },
+  {
+   "id": "6e42f067962c",
+   "source": "ibps",
+   "org": "Institute of Banking Personnel Selection",
+   "short": "IBPS",
+   "scope": "central",
+   "title": "Link for uploading Documents by the Provisionally Shortlisted Candidates for Interview of CRP-PO/MTs-XVI",
+   "url": "https://ibpsreg.ibps.in/crppoxvijun26/docupload26",
+   "is_doc": false,
+   "type": "result",
+   "list_date": "2026-12-03",
+   "first_seen": "2026-12-03T14:08:58+00:00",
+   "last_seen": "2026-12-03T14:08:58+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://www.ibps.in",
+   "slug": "ibps-link-for-uploading-documents-by-the-provisionally-shortlisted-6e42f0",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ibps-by-provisionally-shortlisted-crp-po-mts-xvi-2026"
+  },
+  {
+   "id": "f5648a695289",
+   "source": "rbi",
+   "org": "Reserve Bank of India Opportunities",
+   "short": "RBI",
+   "scope": "central",
+   "title": "Recruitment of Office Attendants in Reserve Bank of India - PY 2025: Display of Roll Numbers of Finally Selected Candidates for Appointment in the Bank’s Bengaluru Office",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5239",
+   "is_doc": false,
+   "type": "result",
+   "list_date": null,
+   "first_seen": "2026-12-03T14:09:15+00:00",
+   "last_seen": "2026-12-03T14:09:15+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://opportunities.rbi.org.in",
+   "slug": "rbi-recruitment-of-office-attendants-in-reserve-bank-of-india-py-2025-f5648a",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "rbi-attendants-reserve-bank-india-py-display-2025"
   }
  ]
 }
