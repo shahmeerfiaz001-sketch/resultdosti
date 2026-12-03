@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-02T19:58:08+00:00",
+ "updated": "2026-12-03T10:45:01+00:00",
  "exams": [
+  {
+   "key": "aiims-seat-allocation-inicet-january-session-2027",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "e6da113e7660"
+   ],
+   "year": 2027,
+   "name": "AIIMS Schedule online seat allocation INICET January 2027 session",
+   "slug": "aiims-schedule-online-seat-allocation-inicet-january-2027-session-be063",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-03"
+  },
   {
    "key": "ibps-crp-po-mts-xvi-2026",
    "source": "ibps",

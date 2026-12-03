@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:58:08+00:00",
+ "updated": "2026-12-03T10:45:01+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48539,6 +48539,31 @@
    "tier": 1,
    "status": "info",
    "group": "ibps-psb-lateral-specialist-officers-registration-01-2026"
+  },
+  {
+   "id": "e6da113e7660",
+   "source": "aiims",
+   "org": "AIIMS Examinations",
+   "short": "AIIMS",
+   "scope": "central",
+   "title": "Schedule online seat allocation INICET January 2027 session",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1796279429551-900017826.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261203%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T104255Z&X-Amz-Expires=604800&X-Amz-Signature=d9fc4d6b084f52b8cf97f01316317746d8fd69d170169bbd0627febaa3db199f&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-03T10:43:41+00:00",
+   "last_seen": "2026-12-03T10:43:41+00:00",
+   "advt": null,
+   "link_policy": "home_only",
+   "official_home": "https://aiimsexams.ac.in/landingpage/notice",
+   "slug": "aiims-schedule-online-seat-allocation-inicet-january-2027-session-e6da11",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "aiims-seat-allocation-inicet-january-session-2027"
   }
  ]
 }
