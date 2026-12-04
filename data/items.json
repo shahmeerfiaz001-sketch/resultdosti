@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:02:29+00:00",
+ "updated": "2026-12-04T20:43:47+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48673,6 +48673,156 @@
    "tier": 1,
    "status": "info",
    "group": "upprpb-notice-2026"
+  },
+  {
+   "id": "83221e81e408",
+   "source": "ssc",
+   "org": "Staff Selection Commission",
+   "short": "SSC",
+   "scope": "central",
+   "title": "Sub Inspector in Delhi Police and CAPFs Examination 2025 (Paper-II): Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
+   "url": "https://ssc.gov.in/home/notice-board?notice=3y05f9ekri4734l7ll64m",
+   "is_doc": false,
+   "type": "answer",
+   "list_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:41:18+00:00",
+   "last_seen": "2026-12-04T20:41:18+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://ssc.gov.in",
+   "slug": "ssc-sub-inspector-in-delhi-police-and-capfs-examination-2025-paper-ii-83221e",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ssc-sub-inspector-delhi-police-capfs-along-response-2025"
+  },
+  {
+   "id": "9626a5bf7d29",
+   "source": "ssc",
+   "org": "Staff Selection Commission",
+   "short": "SSC",
+   "scope": "central",
+   "title": "Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+   "url": "https://ssc.gov.in/home/notice-board?notice=xnxhrivdagiofzwictihz",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": "2026-12-04",
+   "first_seen": "2026-12-04T20:41:18+00:00",
+   "last_seen": "2026-12-04T20:41:18+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://ssc.gov.in",
+   "slug": "ssc-corrigendum-to-the-notice-of-grade-c-stenographers-limited-9626a5",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ssc-grade-c-stenographers-limited-departmental-2026"
+  },
+  {
+   "id": "9fcba1cfacd4",
+   "source": "ssc",
+   "org": "Staff Selection Commission",
+   "short": "SSC",
+   "scope": "central",
+   "title": "Important Notice - Scheduling of CAG - SAS/RA/I/CPD-I, II and III Examination-2 of 2026",
+   "url": "https://ssc.gov.in/home/notice-board?notice=oq7h0jzdnhomfj32ifbb4",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": "2026-12-03",
+   "first_seen": "2026-12-04T20:41:18+00:00",
+   "last_seen": "2026-12-04T20:41:18+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://ssc.gov.in",
+   "slug": "ssc-important-notice-scheduling-of-cag-sas-ra-i-cpd-i-ii-and-iii-9fcba1",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ssc-scheduling-cag-sas-ra-cpd-2026"
+  },
+  {
+   "id": "b24c1a570214",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "Investment Specialist (Is) – Interview Schedule",
+   "url": "https://sbi.bank.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IS.pdf/bf6e5670-0e8b-0bac-074d-c59346695fd4?t=1796391920091",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-04T20:41:28+00:00",
+   "last_seen": "2026-12-04T20:41:28+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-investment-specialist-is-interview-schedule-b24c1a",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "sbi-investment-specialist-2026"
+  },
+  {
+   "id": "f4e16ca7ebc4",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "Investment Officer (Io) – Interview Schedule",
+   "url": "https://sbi.bank.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_IO.pdf/a5c03069-98f4-1af1-10aa-f616e1cbffb5?t=1796391943934",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-04T20:41:28+00:00",
+   "last_seen": "2026-12-04T20:41:28+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-investment-officer-io-interview-schedule-f4e16c",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "sbi-investment-officer-2026"
+  },
+  {
+   "id": "823934f22683",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "Regional Head (Rh) – Interview Schedule",
+   "url": "https://sbi.bank.in/documents/77530/57941334/04122026_SCO_23_INT_SCH_RH.pdf/9b3d472f-1885-0cd4-fd32-7005da82729d?t=1796391966381",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-04T20:41:28+00:00",
+   "last_seen": "2026-12-04T20:41:28+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-regional-head-rh-interview-schedule-823934",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "sbi-regional-head-2026"
   }
  ]
 }

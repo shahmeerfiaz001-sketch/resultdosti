@@ -1,13 +1,58 @@
 {
- "run": "2026-12-04T11:02:29+00:00",
+ "run": "2026-12-04T20:43:47+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "12d24eb309d0",
-   "type": "job",
-   "title": "उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
-   "short": "UPPRPB",
-   "url": "https://resultdosti.in/job/upprpb-2026-12d24e/",
+   "id": "83221e81e408",
+   "type": "answer",
+   "title": "Sub Inspector in Delhi Police and CAPFs Examination 2025 (Paper-II): Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) and inviting challenges thereon",
+   "short": "SSC",
+   "url": "https://resultdosti.in/answer-key/ssc-sub-inspector-in-delhi-police-and-capfs-examination-2025-paper-ii-83221e/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "9626a5bf7d29",
+   "type": "notice",
+   "title": "Corrigendum to the Notice of Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+   "short": "SSC",
+   "url": "https://resultdosti.in/notice/ssc-corrigendum-to-the-notice-of-grade-c-stenographers-limited-9626a5/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "9fcba1cfacd4",
+   "type": "notice",
+   "title": "Important Notice - Scheduling of CAG - SAS/RA/I/CPD-I, II and III Examination-2 of 2026",
+   "short": "SSC",
+   "url": "https://resultdosti.in/notice/ssc-important-notice-scheduling-of-cag-sas-ra-i-cpd-i-ii-and-iii-9fcba1/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "b24c1a570214",
+   "type": "notice",
+   "title": "Investment Specialist (Is) – Interview Schedule",
+   "short": "SBI",
+   "url": "https://resultdosti.in/notice/sbi-investment-specialist-is-interview-schedule-b24c1a/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "f4e16ca7ebc4",
+   "type": "notice",
+   "title": "Investment Officer (Io) – Interview Schedule",
+   "short": "SBI",
+   "url": "https://resultdosti.in/notice/sbi-investment-officer-io-interview-schedule-f4e16c/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "823934f22683",
+   "type": "notice",
+   "title": "Regional Head (Rh) – Interview Schedule",
+   "short": "SBI",
+   "url": "https://resultdosti.in/notice/sbi-regional-head-rh-interview-schedule-823934/",
    "last_date": null,
    "jobposting": false
   }

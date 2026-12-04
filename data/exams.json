@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:02:29+00:00",
+ "updated": "2026-12-04T20:43:47+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
@@ -29,6 +29,25 @@
    "latest": "2026-12-05"
   },
   {
+   "key": "sbi-regional-head-2026",
+   "source": "sbi",
+   "short": "SBI",
+   "org": "State Bank of India Careers",
+   "scope": "central",
+   "items": [
+    "7e3c65d1ef50",
+    "823934f22683"
+   ],
+   "year": 2026,
+   "name": "SBI Final Result – Regional Head 2026",
+   "slug": "sbi-final-result-regional-head-2026-391f6",
+   "types": [
+    "notice",
+    "result"
+   ],
+   "latest": "2026-12-04"
+  },
+  {
    "key": "upprpb-notice-2026",
    "source": "upprpb",
    "short": "UPPRPB",
@@ -45,6 +64,75 @@
    "types": [
     "admit",
     "job",
+    "notice"
+   ],
+   "latest": "2026-12-04"
+  },
+  {
+   "key": "ssc-grade-c-stenographers-limited-departmental-2026",
+   "source": "ssc",
+   "short": "SSC",
+   "org": "Staff Selection Commission",
+   "scope": "central",
+   "items": [
+    "720baeef62d6",
+    "9626a5bf7d29"
+   ],
+   "year": 2026,
+   "name": "SSC Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+   "slug": "ssc-grade-c-stenographers-limited-departmental-competitive-examination-2026-ff5ca",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-04"
+  },
+  {
+   "key": "ssc-sub-inspector-delhi-police-capfs-along-response-2025",
+   "source": "ssc",
+   "short": "SSC",
+   "org": "Staff Selection Commission",
+   "scope": "central",
+   "items": [
+    "83221e81e408"
+   ],
+   "year": 2025,
+   "name": "SSC Sub Inspector in Delhi Police and CAPFs Examination 2025 : Uploading of",
+   "slug": "ssc-sub-inspector-in-delhi-police-and-capfs-examination-2025-uploading-of-61f9e",
+   "types": [
+    "answer"
+   ],
+   "latest": "2026-12-04"
+  },
+  {
+   "key": "sbi-investment-specialist-2026",
+   "source": "sbi",
+   "short": "SBI",
+   "org": "State Bank of India Careers",
+   "scope": "central",
+   "items": [
+    "b24c1a570214"
+   ],
+   "year": 2026,
+   "name": "SBI Investment Specialist – Interview Schedule 2026",
+   "slug": "sbi-investment-specialist-interview-schedule-2026-1e233",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-04"
+  },
+  {
+   "key": "sbi-investment-officer-2026",
+   "source": "sbi",
+   "short": "SBI",
+   "org": "State Bank of India Careers",
+   "scope": "central",
+   "items": [
+    "f4e16ca7ebc4"
+   ],
+   "year": 2026,
+   "name": "SBI Investment Officer – Interview Schedule 2026",
+   "slug": "sbi-investment-officer-interview-schedule-2026-ba7ba",
+   "types": [
     "notice"
    ],
    "latest": "2026-12-04"
@@ -97,6 +185,23 @@
    "slug": "rbi-recruitment-of-office-attendants-in-reserve-bank-of-india-py-2025-display-of-53ffd",
    "types": [
     "result"
+   ],
+   "latest": "2026-12-03"
+  },
+  {
+   "key": "ssc-scheduling-cag-sas-ra-cpd-2026",
+   "source": "ssc",
+   "short": "SSC",
+   "org": "Staff Selection Commission",
+   "scope": "central",
+   "items": [
+    "9fcba1cfacd4"
+   ],
+   "year": 2026,
+   "name": "SSC Scheduling of CAG - SAS/RA/I/CPD-I, II and III Examination-2 of 2026",
+   "slug": "ssc-scheduling-of-cag-sas-ra-i-cpd-i-ii-and-iii-examination-2-of-2026-18334",
+   "types": [
+    "notice"
    ],
    "latest": "2026-12-03"
   },
@@ -1608,23 +1713,6 @@
    "latest": "2026-11-17"
   },
   {
-   "key": "ssc-grade-c-stenographers-limited-departmental-2026",
-   "source": "ssc",
-   "short": "SSC",
-   "org": "Staff Selection Commission",
-   "scope": "central",
-   "items": [
-    "720baeef62d6"
-   ],
-   "year": 2026,
-   "name": "SSC Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
-   "slug": "ssc-grade-c-stenographers-limited-departmental-competitive-examination-2026-ff5ca",
-   "types": [
-    "notice"
-   ],
-   "latest": "2026-11-17"
-  },
-  {
    "key": "bceceb-registration-cum-choice-filling-stray-round-2026",
    "source": "bceceb",
    "short": "BCECEB",
@@ -3045,23 +3133,6 @@
    "year": 2026,
    "name": "SBI Final Result - Relationship Manager Team Lead 2026",
    "slug": "sbi-final-result-relationship-manager-team-lead-2026-07ca1",
-   "types": [
-    "result"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "sbi-regional-head-2026",
-   "source": "sbi",
-   "short": "SBI",
-   "org": "State Bank of India Careers",
-   "scope": "central",
-   "items": [
-    "7e3c65d1ef50"
-   ],
-   "year": 2026,
-   "name": "SBI Final Result – Regional Head 2026",
-   "slug": "sbi-final-result-regional-head-2026-391f6",
    "types": [
     "result"
    ],
