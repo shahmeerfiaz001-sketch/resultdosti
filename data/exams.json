@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-03T14:11:19+00:00",
+ "updated": "2026-12-04T11:02:29+00:00",
  "exams": [
+  {
+   "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "b4f944a6a189",
+    "7e00cef99008",
+    "ff0b8d11cfce",
+    "bc07c667f32f",
+    "25bcb7190a00",
+    "74283e66a0e1",
+    "74e15a870aae",
+    "b2efe3e74b6f",
+    "c7b2efc4c0e2",
+    "300da65d66b8",
+    "7d001f983ca7"
+   ],
+   "year": 2026,
+   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. /professor",
+   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-professor-c7b96",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-05"
+  },
+  {
+   "key": "upprpb-notice-2026",
+   "source": "upprpb",
+   "short": "UPPRPB",
+   "org": "UP Police Recruitment and Promotion Board",
+   "scope": "up",
+   "items": [
+    "e7aab83aa245",
+    "f03a4b87b7e2",
+    "12d24eb309d0"
+   ],
+   "year": 2026,
+   "name": "UPPRPB उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का",
+   "slug": "upprpb-2026-5bdc6",
+   "types": [
+    "admit",
+    "job",
+    "notice"
+   ],
+   "latest": "2026-12-04"
+  },
   {
    "key": "aiims-seat-allocation-inicet-january-session-2027",
    "source": "aiims",
@@ -528,33 +576,6 @@
    "slug": "nta-inviting-online-application-form-for-the-joint-entrance-examination-2027-7de29",
    "types": [
     "job"
-   ],
-   "latest": "2026-11-27"
-  },
-  {
-   "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "b4f944a6a189",
-    "7e00cef99008",
-    "ff0b8d11cfce",
-    "bc07c667f32f",
-    "25bcb7190a00",
-    "74283e66a0e1",
-    "74e15a870aae",
-    "b2efe3e74b6f",
-    "c7b2efc4c0e2",
-    "300da65d66b8",
-    "7d001f983ca7"
-   ],
-   "year": 2026,
-   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. /professor",
-   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-professor-c7b96",
-   "types": [
-    "result"
    ],
    "latest": "2026-11-27"
   },
@@ -11236,25 +11257,6 @@
     "job"
    ],
    "latest": "2026-11-04"
-  },
-  {
-   "key": "upprpb-notice-2026",
-   "source": "upprpb",
-   "short": "UPPRPB",
-   "org": "UP Police Recruitment and Promotion Board",
-   "scope": "up",
-   "items": [
-    "e7aab83aa245",
-    "f03a4b87b7e2"
-   ],
-   "year": 2026,
-   "name": "UPPRPB उपनिरीक्षक सशस्त्र पुलिस / प्लाटून कमाण्डर एवं उपनिरीक्षक घुडसवार पुलिस के पद 2026",
-   "slug": "upprpb-2026-5bdc6",
-   "types": [
-    "admit",
-    "notice"
-   ],
-   "latest": "2026-11-03"
   },
   {
    "key": "bceceb-filling-choice-filling-special-stray-round-ugmac-2026",
