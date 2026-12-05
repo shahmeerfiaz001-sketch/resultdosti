@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:14:04+00:00",
+ "updated": "2026-12-05T21:53:06+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -49082,6 +49082,30 @@
    "tier": 1,
    "status": "info",
    "group": "bceceb-round-counselling-pgmac-homeopath-2026"
+  },
+  {
+   "id": "554688699ebd",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "(Interview Schedule Announced) - Advertisement( Hindi / English )",
+   "url": "https://sbi.bank.in/documents/77530/57941334/07102026_SBI+-+CRPD-SCO-2026-27_22+-+Hindi+%281%29+%281%29.pdf/0413cacb-b3e1-8823-8581-e2ac6155f00e?t=1791378137016",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-05T21:50:47+00:00",
+   "last_seen": "2026-12-05T21:50:47+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-interview-schedule-announced-advertisement-hindi-english-554688",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info"
   }
  ]
 }
