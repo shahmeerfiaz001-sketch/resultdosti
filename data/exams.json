@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:43:47+00:00",
+ "updated": "2026-12-05T03:34:10+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
@@ -26,7 +26,76 @@
    "types": [
     "result"
    ],
-   "latest": "2026-12-05"
+   "latest": "2026-12-06"
+  },
+  {
+   "key": "uppsc-downloadadmitcard-hm-translate-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "42e5db37fc69"
+   ],
+   "year": 2026,
+   "name": "UPPSC {{'DownloadAdmitCard_HM' | translate }} 2026",
+   "slug": "uppsc-downloadadmitcard-hm-translate-2026-a2e80",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-06"
+  },
+  {
+   "key": "nta-advisory-reporting-time-lunch-break-other-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "c17cdfc29666"
+   ],
+   "year": 2026,
+   "name": "NTA Important Advisory to Candidates Regarding Examination Schedule, Reporting 2026",
+   "slug": "nta-important-advisory-to-candidates-regarding-examination-schedule-reporting-238f7",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-06"
+  },
+  {
+   "key": "uppsc-district-information-a-e-combined-state-upper-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "ce783e1cc80b",
+    "c53df84ebda2"
+   ],
+   "year": 2026,
+   "name": "UPPSC District Information Slip / Admit Card for Advt. NO:A-1/E-1/2026, Combined",
+   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-a-1-e-1-2026-combined-8a70c",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-06"
+  },
+  {
+   "key": "uppsc-a-e-combined-state-upper-subordinate-services-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "dab1b071e8f8"
+   ],
+   "year": 2026,
+   "name": "UPPSC Advt. NO:A-1/E-1/2026, Combined State / Upper Subordinate Services EXAM.-2026",
+   "slug": "uppsc-advt-no-a-1-e-1-2026-combined-state-upper-subordinate-services-exam-2026-373da",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-06"
   },
   {
    "key": "sbi-regional-head-2026",
@@ -255,23 +324,6 @@
    "slug": "aiims-no-180-2026-schedule-of-skill-test-for-group-code-37-41-and-53-of-cre-5-4008c",
    "types": [
     "notice"
-   ],
-   "latest": "2026-12-02"
-  },
-  {
-   "key": "uppsc-a-e-combined-state-upper-subordinate-services-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "dab1b071e8f8"
-   ],
-   "year": 2026,
-   "name": "UPPSC Advt. NO:A-1/E-1/2026, Combined State / Upper Subordinate Services EXAM.-2026",
-   "slug": "uppsc-advt-no-a-1-e-1-2026-combined-state-upper-subordinate-services-exam-2026-373da",
-   "types": [
-    "job"
    ],
    "latest": "2026-12-02"
   },
@@ -901,24 +953,6 @@
    "latest": "2026-11-26"
   },
   {
-   "key": "uppsc-district-information-a-e-combined-state-upper-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "ce783e1cc80b",
-    "c53df84ebda2"
-   ],
-   "year": 2026,
-   "name": "UPPSC District Information Slip / Admit Card for Advt. NO:A-1/E-1/2026, Combined",
-   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-a-1-e-1-2026-combined-8a70c",
-   "types": [
-    "admit"
-   ],
-   "latest": "2026-11-26"
-  },
-  {
    "key": "ibps-bmc-promotion-senior-inspector-qualified-2026",
    "source": "ibps",
    "short": "IBPS",
@@ -1017,23 +1051,6 @@
    "slug": "bpsc-results-research-officer-competitive-examination-2026-a0e09",
    "types": [
     "result"
-   ],
-   "latest": "2026-11-25"
-  },
-  {
-   "key": "nta-advisory-reporting-time-lunch-break-other-2026",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "c17cdfc29666"
-   ],
-   "year": 2026,
-   "name": "NTA Important Advisory to Candidates Regarding Examination Schedule, Reporting 2026",
-   "slug": "nta-important-advisory-to-candidates-regarding-examination-schedule-reporting-238f7",
-   "types": [
-    "notice"
    ],
    "latest": "2026-11-25"
   },
@@ -8226,23 +8243,6 @@
    "slug": "uppsc-presently-there-is-no-important-news-please-visit-the-website-regularly-f96d6",
    "types": [
     "notice"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "uppsc-downloadadmitcard-hm-translate-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "42e5db37fc69"
-   ],
-   "year": 2026,
-   "name": "UPPSC {{'DownloadAdmitCard_HM' | translate }} 2026",
-   "slug": "uppsc-downloadadmitcard-hm-translate-2026-a2e80",
-   "types": [
-    "admit"
    ],
    "latest": "2026-11-04"
   },
