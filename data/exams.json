@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:34:10+00:00",
+ "updated": "2026-12-05T13:14:04+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
@@ -96,6 +96,98 @@
     "job"
    ],
    "latest": "2026-12-06"
+  },
+  {
+   "key": "bceceb-round-counselling-pgmac-unani-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "abab9dc840bb",
+    "ded2e6d71831",
+    "a3a6807e0602"
+   ],
+   "year": 2026,
+   "name": "BCECEB Schedule for Round-2 Counselling of PGMAC[UNANI]-2026 -2026/09",
+   "slug": "bceceb-schedule-for-round-2-counselling-of-pgmac-unani-2026-2026-09-0203c",
+   "types": [
+    "admission"
+   ],
+   "latest": "2026-12-05"
+  },
+  {
+   "key": "bceceb-round-counselling-pgmac-homeopath-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "bb378342d348",
+    "a2e863f18f6d",
+    "d301624165b4"
+   ],
+   "year": 2026,
+   "name": "BCECEB Schedule for Round-2 Counselling of PGMAC[HOMEOPATH]-2026 -2026/08",
+   "slug": "bceceb-schedule-for-round-2-counselling-of-pgmac-homeopath-2026-2026-08-f5254",
+   "types": [
+    "admission"
+   ],
+   "latest": "2026-12-05"
+  },
+  {
+   "key": "nta-course-code-imb26-mg250-swayam-july-semester-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "6f586d617c47"
+   ],
+   "year": 2026,
+   "name": "NTA Regarding the Examination Date for Course Code IMB26_MG250-SWAYAM July 2026",
+   "slug": "nta-regarding-the-examination-date-for-course-code-imb26-mg250-swayam-july-2026-27a41",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-05"
+  },
+  {
+   "key": "aiims-advt-181-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "c00fb10f8765",
+    "7ff8a4391d76"
+   ],
+   "year": 2027,
+   "name": "AIIMS List of the candidates, who have been found provisionally not eligible for 2027",
+   "slug": "aiims-list-of-the-candidates-who-have-been-found-provisionally-not-eligible-for-66431",
+   "types": [
+    "admission",
+    "notice"
+   ],
+   "latest": "2026-12-05"
+  },
+  {
+   "key": "bceceb-round-counselling-pgmac-ayurveda-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "fe4b809cb6fe",
+    "0daa697178bf"
+   ],
+   "year": 2026,
+   "name": "BCECEB Schedule of Round-3 Counselling of PGMAC[AYURVEDA]-2026 -2026/13",
+   "slug": "bceceb-schedule-of-round-3-counselling-of-pgmac-ayurveda-2026-2026-13-c7147",
+   "types": [
+    "admission"
+   ],
+   "latest": "2026-12-05"
   },
   {
    "key": "sbi-regional-head-2026",
@@ -1123,40 +1215,6 @@
    "types": [
     "job",
     "notice"
-   ],
-   "latest": "2026-11-24"
-  },
-  {
-   "key": "bceceb-round-counselling-pgmac-unani-2026",
-   "source": "bceceb",
-   "short": "BCECEB",
-   "org": "Bihar Combined Entrance Competitive Examination Board",
-   "scope": "bihar",
-   "items": [
-    "abab9dc840bb"
-   ],
-   "year": 2026,
-   "name": "BCECEB Schedule for Round-2 Counselling of PGMAC[UNANI]-2026 -2026/09",
-   "slug": "bceceb-schedule-for-round-2-counselling-of-pgmac-unani-2026-2026-09-0203c",
-   "types": [
-    "admission"
-   ],
-   "latest": "2026-11-24"
-  },
-  {
-   "key": "bceceb-round-counselling-pgmac-homeopath-2026",
-   "source": "bceceb",
-   "short": "BCECEB",
-   "org": "Bihar Combined Entrance Competitive Examination Board",
-   "scope": "bihar",
-   "items": [
-    "bb378342d348"
-   ],
-   "year": 2026,
-   "name": "BCECEB Schedule for Round-2 Counselling of PGMAC[HOMEOPATH]-2026 -2026/08",
-   "slug": "bceceb-schedule-for-round-2-counselling-of-pgmac-homeopath-2026-2026-08-f5254",
-   "types": [
-    "admission"
    ],
    "latest": "2026-11-24"
   },
