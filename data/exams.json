@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:11:50+00:00",
+ "updated": "2026-12-06T21:47:51+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
@@ -117,6 +117,23 @@
    "year": 2026,
    "name": "UPPSC Advt. NO:A-1/E-1/2026, Combined State / Upper Subordinate Services EXAM.-2026",
    "slug": "uppsc-advt-no-a-1-e-1-2026-combined-state-upper-subordinate-services-exam-2026-373da",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-06"
+  },
+  {
+   "key": "uppsc-d-e-assistant-architect-s-16-dec-d-e-food-2024",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "ac0b72da2661"
+   ],
+   "year": 2024,
+   "name": "UPPSC Advt. No. D-2/E-1/2024, Assistant Architect, S-06/01 EXAM-2024 16 Dec 2026",
+   "slug": "uppsc-advt-no-d-2-e-1-2024-assistant-architect-s-06-01-exam-2024-16-dec-2026-7ecd5",
    "types": [
     "job"
    ],
@@ -9131,37 +9148,6 @@
    "latest": "2026-11-04"
   },
   {
-   "key": "shsbihar-advt-02-2025",
-   "source": "shsbihar",
-   "short": "SHS Bihar",
-   "org": "State Health Society Bihar",
-   "scope": "bihar",
-   "items": [
-    "c62dbe8f2331",
-    "e95bd4e024bd",
-    "a9b467666189",
-    "d4517ebc547f",
-    "671c629dff6f",
-    "fc0f806152b2",
-    "3bf7457af067",
-    "318d5ca01f49",
-    "4656ed8c77a4",
-    "8ce640f58d1a",
-    "5f1082693e4f",
-    "e5eb97c89ce1"
-   ],
-   "year": 2025,
-   "name": "SHS Bihar Applications invited for the post of recruitment of Community Health Officer at 2025",
-   "slug": "shs-bihar-applications-invited-for-the-post-of-recruitment-of-community-health-7a687",
-   "types": [
-    "answer",
-    "job",
-    "notice",
-    "syllabus"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
    "key": "shsbihar-https-cdn3-digialm-com-eforms-configuredhtml-2026",
    "source": "shsbihar",
    "short": "SHS Bihar",
@@ -9175,6 +9161,34 @@
    "slug": "shs-bihar-hall-ticket-link-https-cdn3-digialm-com-eforms-configuredhtml-2026-7f2dc",
    "types": [
     "admit"
+   ],
+   "latest": "2026-11-04"
+  },
+  {
+   "key": "shsbihar-advt-02-2025",
+   "source": "shsbihar",
+   "short": "SHS Bihar",
+   "org": "State Health Society Bihar",
+   "scope": "bihar",
+   "items": [
+    "e95bd4e024bd",
+    "a9b467666189",
+    "d4517ebc547f",
+    "671c629dff6f",
+    "fc0f806152b2",
+    "3bf7457af067",
+    "318d5ca01f49",
+    "4656ed8c77a4",
+    "e5eb97c89ce1"
+   ],
+   "year": 2025,
+   "name": "SHS Bihar Office Order Regarding Surety Bond for CHO Selected Under Advt. No. 02/2025",
+   "slug": "shs-bihar-office-order-regarding-surety-bond-for-cho-selected-under-advt-no-02-7a687",
+   "types": [
+    "answer",
+    "job",
+    "notice",
+    "syllabus"
    ],
    "latest": "2026-11-04"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:11:50+00:00",
+ "updated": "2026-12-06T21:47:51+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -28378,31 +28378,6 @@
    "group": "shsbihar-tor-all-specialist-doctor-2025"
   },
   {
-   "id": "c62dbe8f2331",
-   "source": "shsbihar",
-   "org": "State Health Society Bihar",
-   "short": "SHS Bihar",
-   "scope": "bihar",
-   "title": "Applications invited for the post of recruitment of Community Health Officer (on contractual basis) at Health & Wellness Centre (Health Sub Centre) under National Health Mission against Advt. No. 02/2025",
-   "url": "https://shs.bihar.gov.in/shs/advertisement/1744707319.pdf",
-   "is_doc": true,
-   "type": "job",
-   "list_date": "2025-04-15",
-   "first_seen": "2026-11-04T17:38:00+00:00",
-   "last_seen": "2026-12-06T03:11:38+00:00",
-   "advt": "02/2025",
-   "link_policy": "deep",
-   "official_home": "https://shs.bihar.gov.in",
-   "slug": "shs-bihar-applications-invited-for-the-post-of-recruitment-of-c62dbe",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "shsbihar-advt-02-2025"
-  },
-  {
    "id": "3ad332763d0e",
    "source": "shsbihar",
    "org": "State Health Society Bihar",
@@ -28704,56 +28679,6 @@
    "link_policy": "deep",
    "official_home": "https://shs.bihar.gov.in",
    "slug": "shs-bihar-applications-invited-for-the-post-of-recruitment-of-4656ed",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "shsbihar-advt-02-2025"
-  },
-  {
-   "id": "8ce640f58d1a",
-   "source": "shsbihar",
-   "org": "State Health Society Bihar",
-   "short": "SHS Bihar",
-   "scope": "bihar",
-   "title": "Applications invited for the post of recruitment of Community Health Oflicer (on contractual basis) at Health & Wellness Centre (Health Sub Centre) under National Health Mission against Advt. No. 02/2025 - Advertisement",
-   "url": "https://shs.bihar.gov.in/shs/advertisement/1744707494.pdf",
-   "is_doc": true,
-   "type": "job",
-   "list_date": "2025-04-15",
-   "first_seen": "2026-11-04T17:38:00+00:00",
-   "last_seen": "2026-12-06T03:11:38+00:00",
-   "advt": "02/2025",
-   "link_policy": "deep",
-   "official_home": "https://shs.bihar.gov.in",
-   "slug": "shs-bihar-applications-invited-for-the-post-of-recruitment-of-8ce640",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "shsbihar-advt-02-2025"
-  },
-  {
-   "id": "5f1082693e4f",
-   "source": "shsbihar",
-   "org": "State Health Society Bihar",
-   "short": "SHS Bihar",
-   "scope": "bihar",
-   "title": "Applications invited for the post of recruitment of Community Health Oflicer (on contractual basis) at Health & Wellness Centre (Health Sub Centre) under National Health Mission against Advt. No. 02/2025 - Annexure -1",
-   "url": "https://shs.bihar.gov.in/shs/advertisement/1744707446.pdf",
-   "is_doc": true,
-   "type": "job",
-   "list_date": "2025-04-15",
-   "first_seen": "2026-11-04T17:38:00+00:00",
-   "last_seen": "2026-12-06T03:11:38+00:00",
-   "advt": "02/2025",
-   "link_policy": "deep",
-   "official_home": "https://shs.bihar.gov.in",
-   "slug": "shs-bihar-applications-invited-for-the-post-of-recruitment-of-5f1082",
    "details": {
     "fields": {},
     "parsed_at": null
@@ -42710,7 +42635,7 @@
    "type": "admit",
    "list_date": "2026-11-09",
    "first_seen": "2026-11-09T10:55:18+00:00",
-   "last_seen": "2026-12-03T02:15:32+00:00",
+   "last_seen": "2026-12-06T21:45:34+00:00",
    "advt": null,
    "link_policy": "deep",
    "official_home": "https://www.ibps.in",
@@ -49106,6 +49031,31 @@
    },
    "tier": 1,
    "status": "info"
+  },
+  {
+   "id": "ac0b72da2661",
+   "source": "uppsc",
+   "org": "Uttar Pradesh Public Service Commission",
+   "short": "UPPSC",
+   "scope": "up",
+   "title": "Notice Regarding Advt. No. D-2/E-1/2024, Assistant Architect, S-06/01 (Public Works Department Uttar Pradesh)(screening) EXAM-2024 16 Dec 2026 Notice Regarding Advt. No. D-6/E-1/2025, Food Safety and Drug Administration Uttar Pradesh / Inspector of Drugs, S-06",
+   "url": "https://uppsc.up.nic.in/FooterPages/Press-Release",
+   "is_doc": false,
+   "type": "job",
+   "list_date": null,
+   "first_seen": "2026-12-06T21:46:46+00:00",
+   "last_seen": "2026-12-06T21:46:46+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://uppsc.up.nic.in",
+   "slug": "uppsc-notice-regarding-advt-no-d-2-e-1-2024-assistant-architect-s-06-ac0b72",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "uppsc-d-e-assistant-architect-s-16-dec-d-e-food-2024"
   }
  ]
 }

@@ -1,6 +1,16 @@
 {
- "run": "2026-12-06T03:11:50+00:00",
+ "run": "2026-12-06T21:47:51+00:00",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "id": "ac0b72da2661",
+   "type": "job",
+   "title": "Notice Regarding Advt. No. D-2/E-1/2024, Assistant Architect, S-06/01 (Public Works Department Uttar Pradesh)(screening) EXAM-2024 16 Dec 2026 Notice Regarding Advt. No. D-6/E-1/2025, Food Safety and Drug Administration Uttar Pradesh / Inspector of Drugs, S-06",
+   "short": "UPPSC",
+   "url": "https://resultdosti.in/job/uppsc-notice-regarding-advt-no-d-2-e-1-2024-assistant-architect-s-06-ac0b72/",
+   "last_date": null,
+   "jobposting": false
+  }
+ ],
  "closed": []
 }
