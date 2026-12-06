@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-05T21:53:06+00:00",
+ "updated": "2026-12-06T03:11:50+00:00",
  "exams": [
+  {
+   "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "bc761dde702f",
+    "e624da6b4e79",
+    "a2a9b3e5ee89",
+    "06e02c5b8f3f",
+    "7c28caa8daf3",
+    "4def4d5e25af",
+    "4ab55bf9394b",
+    "b051a3b1430d",
+    "1c6486deaa44"
+   ],
+   "year": 2026,
+   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. , Assistant",
+   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-assistant-9eb6b",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-07"
+  },
   {
    "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
    "source": "uppsc",
@@ -927,31 +952,6 @@
    "year": 2025,
    "name": "RBI Recruitment for the Post of Assistant - Panel Year 2025 in Reserve Bank of",
    "slug": "rbi-recruitment-for-the-post-of-assistant-panel-year-2025-in-reserve-bank-of-6fe0b",
-   "types": [
-    "result"
-   ],
-   "latest": "2026-11-26"
-  },
-  {
-   "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "bc761dde702f",
-    "e624da6b4e79",
-    "a2a9b3e5ee89",
-    "06e02c5b8f3f",
-    "7c28caa8daf3",
-    "4def4d5e25af",
-    "4ab55bf9394b",
-    "b051a3b1430d",
-    "1c6486deaa44"
-   ],
-   "year": 2026,
-   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. , Assistant",
-   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-assistant-9eb6b",
    "types": [
     "result"
    ],
