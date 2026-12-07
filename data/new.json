@@ -1,13 +1,22 @@
 {
- "run": "2026-12-06T21:47:51+00:00",
+ "run": "2026-12-07T15:03:22+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "ac0b72da2661",
-   "type": "job",
-   "title": "Notice Regarding Advt. No. D-2/E-1/2024, Assistant Architect, S-06/01 (Public Works Department Uttar Pradesh)(screening) EXAM-2024 16 Dec 2026 Notice Regarding Advt. No. D-6/E-1/2025, Food Safety and Drug Administration Uttar Pradesh / Inspector of Drugs, S-06",
-   "short": "UPPSC",
-   "url": "https://resultdosti.in/job/uppsc-notice-regarding-advt-no-d-2-e-1-2024-assistant-architect-s-06-ac0b72/",
+   "id": "f80a189277ec",
+   "type": "notice",
+   "title": "Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art & Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
+   "short": "BPSC",
+   "url": "https://resultdosti.in/notice/bpsc-important-notice-for-the-post-of-exploration-and-excavation-f80a18/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "442b582e36af",
+   "type": "notice",
+   "title": "Important Notice: 146 Disabled (VI, DD & OH) Candidates successful in Integrated 71st Combined Main (Written) Competitive Examination have to appear for Disability Test at IGIMS, Patna as per Schedule mentioned in Notice.",
+   "short": "BPSC",
+   "url": "https://resultdosti.in/notice/bpsc-important-notice-146-disabled-vi-dd-and-oh-candidates-successful-442b58/",
    "last_date": null,
    "jobposting": false
   }

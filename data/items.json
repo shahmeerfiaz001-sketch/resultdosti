@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:47:51+00:00",
+ "updated": "2026-12-07T15:03:22+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -49056,6 +49056,56 @@
    "tier": 1,
    "status": "info",
    "group": "uppsc-d-e-assistant-architect-s-16-dec-d-e-food-2024"
+  },
+  {
+   "id": "f80a189277ec",
+   "source": "bpsc",
+   "org": "Bihar Public Service Commission",
+   "short": "BPSC",
+   "scope": "bihar",
+   "title": "Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art & Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
+   "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-07T15:02:49+00:00",
+   "last_seen": "2026-12-07T15:02:49+00:00",
+   "advt": "27/2026",
+   "link_policy": "deep",
+   "official_home": "https://bpsc.bihar.gov.in",
+   "slug": "bpsc-important-notice-for-the-post-of-exploration-and-excavation-f80a18",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "bpsc-advt-27-2026"
+  },
+  {
+   "id": "442b582e36af",
+   "source": "bpsc",
+   "org": "Bihar Public Service Commission",
+   "short": "BPSC",
+   "scope": "bihar",
+   "title": "Important Notice: 146 Disabled (VI, DD & OH) Candidates successful in Integrated 71st Combined Main (Written) Competitive Examination have to appear for Disability Test at IGIMS, Patna as per Schedule mentioned in Notice.",
+   "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Disability-Test-of-Disabled-VI-DD-OH-Candidates_BPSC-20261207-jb7oeg.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-07T15:02:49+00:00",
+   "last_seen": "2026-12-07T15:02:49+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://bpsc.bihar.gov.in",
+   "slug": "bpsc-important-notice-146-disabled-vi-dd-and-oh-candidates-successful-442b58",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "bpsc-146-disabled-successful-integrated-71st-2026"
   }
  ]
 }
