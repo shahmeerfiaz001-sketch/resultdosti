@@ -1,6 +1,166 @@
 {
- "updated": "2026-12-07T15:03:22+00:00",
+ "updated": "2026-12-08T18:10:53+00:00",
  "exams": [
+  {
+   "key": "ibps-crp-spl-xvi-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "ff5e82bbc2dc",
+    "4d06250f1b38"
+   ],
+   "year": 2026,
+   "name": "IBPS Result Status of Online Preliminary Examination for CRP-SPL-XVI 2026",
+   "slug": "ibps-result-status-of-online-preliminary-examination-for-crp-spl-xvi-2026-5b0bd",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-08"
+  },
+  {
+   "key": "nta-ugc-net-december-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "df2c17cf988f",
+    "9d91cd7dd325"
+   ],
+   "year": 2026,
+   "name": "NTA Extension of Last Date for Submission of Online Application Form for UGC-NET 2026",
+   "slug": "nta-extension-of-last-date-for-submission-of-online-application-form-for-ugc-62453",
+   "types": [
+    "admit",
+    "notice"
+   ],
+   "latest": "2026-12-08"
+  },
+  {
+   "key": "bceceb-filling-choice-filling-special-stray-round-ugmac-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "ecd45254e972",
+    "e5a2408af63c"
+   ],
+   "year": 2026,
+   "name": "BCECEB filling online application form and choice filling for Special Stray Vacancy 2026",
+   "slug": "bceceb-filling-online-application-form-and-choice-filling-for-special-stray-042bf",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-08"
+  },
+  {
+   "key": "bceceb-filling-choice-special-filling-stray-round-ugmac-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "cbedf1c23f46",
+    "a3c812e4e293"
+   ],
+   "year": 2026,
+   "name": "BCECEB filling online application form and choice Special filling for Stray Vacancy 2026",
+   "slug": "bceceb-filling-online-application-form-and-choice-special-filling-for-stray-de227",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-08"
+  },
+  {
+   "key": "nta-common-entrance-army-cadet-college-january-2027",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "2d76c2dcb243",
+    "3a67e225572b"
+   ],
+   "year": 2027,
+   "name": "NTA Correction in Particulars of the Online Application Form of Common Entrance 2027",
+   "slug": "nta-correction-in-particulars-of-the-online-application-form-of-common-entrance-1e714",
+   "types": [
+    "job",
+    "notice"
+   ],
+   "latest": "2026-12-08"
+  },
+  {
+   "key": "nta-rashtriya-military-schools-common-entrance-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "a4c9c49cdcdb"
+   ],
+   "year": 2026,
+   "name": "NTA Release of Admit Cards for Rashtriya Military Schools Common Entrance Test -2026",
+   "slug": "nta-release-of-admit-cards-for-rashtriya-military-schools-common-entrance-test-d91b6",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-08"
+  },
+  {
+   "key": "uppsc-district-information-d-e-chikitsa-adhikari-2025",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "e7ed9f0eabe6"
+   ],
+   "year": 2025,
+   "name": "UPPSC District Information Slip / Admit Card for Advt. NO:D-6/E-1/2025,CHIKITSA",
+   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2025-chikitsa-c8fef",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-08"
+  },
+  {
+   "key": "uppsc-district-information-d-e-assistant-architect-2024",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "47ded929f81d"
+   ],
+   "year": 2024,
+   "name": "UPPSC District Information Slip / Admit Card for Advt. NO:D-2/E-1/2024,ASSISTANT",
+   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-2-e-1-2024-assistant-c2901",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-08"
+  },
+  {
+   "key": "uppsc-district-information-d-e-inspector-drugs-2025",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "c74157e44f82"
+   ],
+   "year": 2025,
+   "name": "UPPSC District Information Slip / Admit Card for Advt. NO:D-6/E-1/2025,INSPECTOR of",
+   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2025-inspector-of-b04da",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-08"
+  },
   {
    "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
    "source": "uppsc",
@@ -266,6 +426,57 @@
    "latest": "2026-12-05"
   },
   {
+   "key": "ibps-rcf-posts-registration-05-dec-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "d3a4b070c744"
+   ],
+   "year": 2026,
+   "name": "IBPS RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+   "slug": "ibps-rcf-recruitment-of-various-posts-registration-from-05-dec-2026-cc8af",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-05"
+  },
+  {
+   "key": "ibps-ippb-cyber-security-experts-registration-05-dec-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "b2bf08c5c71e"
+   ],
+   "year": 2026,
+   "name": "IBPS IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+   "slug": "ibps-ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026-ec946",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-05"
+  },
+  {
+   "key": "ibps-dpa-aee-atm-registration-05-dec-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "d009ab7fd40e"
+   ],
+   "year": 2026,
+   "name": "IBPS DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+   "slug": "ibps-dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026-fb791",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-05"
+  },
+  {
    "key": "sbi-regional-head-2026",
    "source": "sbi",
    "short": "SBI",
@@ -371,6 +582,23 @@
    "slug": "sbi-investment-officer-interview-schedule-2026-ba7ba",
    "types": [
     "notice"
+   ],
+   "latest": "2026-12-04"
+  },
+  {
+   "key": "ibps-rbi-officers-registration-04-dec-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "dae2c70b1332"
+   ],
+   "year": 2026,
+   "name": "IBPS RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+   "slug": "ibps-rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026-c057a",
+   "types": [
+    "job"
    ],
    "latest": "2026-12-04"
   },
@@ -524,23 +752,6 @@
    "year": 2026,
    "name": "Patna HC Corrigendum relating to the grant of ACP to 330 Judicial Officers of 30th batch 2026",
    "slug": "patna-hc-corrigendum-relating-to-the-grant-of-acp-to-330-judicial-officers-of-9fd30",
-   "types": [
-    "notice"
-   ],
-   "latest": "2026-12-02"
-  },
-  {
-   "key": "nta-common-entrance-army-cadet-college-january-2027",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "2d76c2dcb243"
-   ],
-   "year": 2027,
-   "name": "NTA Extension of Last Date for Submission of Online Application Form for Common 2027",
-   "slug": "nta-extension-of-last-date-for-submission-of-online-application-form-for-common-1e714",
    "types": [
     "notice"
    ],
@@ -3486,23 +3697,6 @@
    "slug": "nta-clarification-regarding-submission-of-a-fresh-online-application-form-for-5fec3",
    "types": [
     "job"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "nta-ugc-net-december-2026",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "df2c17cf988f"
-   ],
-   "year": 2026,
-   "name": "NTA Extension of Last Date for Submission of Online Application Form for UGC-NET 2026",
-   "slug": "nta-extension-of-last-date-for-submission-of-online-application-form-for-ugc-62453",
-   "types": [
-    "notice"
    ],
    "latest": "2026-11-04"
   },
@@ -11436,40 +11630,6 @@
    "latest": "2026-11-04"
   },
   {
-   "key": "bceceb-filling-choice-filling-special-stray-round-ugmac-2026",
-   "source": "bceceb",
-   "short": "BCECEB",
-   "org": "Bihar Combined Entrance Competitive Examination Board",
-   "scope": "bihar",
-   "items": [
-    "ecd45254e972"
-   ],
-   "year": 2026,
-   "name": "BCECEB filling online application form and choice filling for Special Stray Vacancy 2026",
-   "slug": "bceceb-filling-online-application-form-and-choice-filling-for-special-stray-042bf",
-   "types": [
-    "job"
-   ],
-   "latest": "2026-11-03"
-  },
-  {
-   "key": "bceceb-filling-choice-special-filling-stray-round-ugmac-2026",
-   "source": "bceceb",
-   "short": "BCECEB",
-   "org": "Bihar Combined Entrance Competitive Examination Board",
-   "scope": "bihar",
-   "items": [
-    "cbedf1c23f46"
-   ],
-   "year": 2026,
-   "name": "BCECEB filling online application form and choice Special filling for Stray Vacancy 2026",
-   "slug": "bceceb-filling-online-application-form-and-choice-special-filling-for-stray-de227",
-   "types": [
-    "job"
-   ],
-   "latest": "2026-11-03"
-  },
-  {
    "key": "ssc-constable-central-armed-police-forces-ssf-2026",
    "source": "ssc",
    "short": "SSC",
@@ -11902,23 +12062,6 @@
     "notice"
    ],
    "latest": "2026-10-17"
-  },
-  {
-   "key": "ibps-crp-spl-xvi-2026",
-   "source": "ibps",
-   "short": "IBPS",
-   "org": "Institute of Banking Personnel Selection",
-   "scope": "central",
-   "items": [
-    "ff5e82bbc2dc"
-   ],
-   "year": 2026,
-   "name": "IBPS Result Status of Online Preliminary Examination for CRP-SPL-XVI 2026",
-   "slug": "ibps-result-status-of-online-preliminary-examination-for-crp-spl-xvi-2026-5b0bd",
-   "types": [
-    "result"
-   ],
-   "latest": "2026-10-15"
   },
   {
    "key": "dsssb-advt-02-2026",
