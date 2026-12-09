@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-08T18:10:53+00:00",
+ "updated": "2026-12-09T17:55:34+00:00",
  "exams": [
+  {
+   "key": "ssc-junior-engineer-along-response-sheet-2026",
+   "source": "ssc",
+   "short": "SSC",
+   "org": "Staff Selection Commission",
+   "scope": "central",
+   "items": [
+    "eb412803a5df",
+    "e13ebd303aad"
+   ],
+   "year": 2026,
+   "name": "SSC Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along",
+   "slug": "ssc-junior-engineer-examination-2026-uploading-of-tentative-answer-keys-along-9bc42",
+   "types": [
+    "answer"
+   ],
+   "latest": "2026-12-09"
+  },
+  {
+   "key": "aiims-who-have-been-found-provisionally-not-eligible-2027",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "ff419275c88f"
+   ],
+   "year": 2027,
+   "name": "AIIMS Revised list of the candidates, who have been found provisionally not eligible 2027",
+   "slug": "aiims-revised-list-of-the-candidates-who-have-been-found-provisionally-not-33e74",
+   "types": [
+    "admission"
+   ],
+   "latest": "2026-12-09"
+  },
   {
    "key": "ibps-crp-spl-xvi-2026",
    "source": "ibps",
@@ -1838,23 +1873,6 @@
    "slug": "aiims-re-schedule-notice-for-the-date-of-departmental-assessment-in-online-mode-fa18f",
    "types": [
     "notice"
-   ],
-   "latest": "2026-11-19"
-  },
-  {
-   "key": "ssc-junior-engineer-along-response-sheet-2026",
-   "source": "ssc",
-   "short": "SSC",
-   "org": "Staff Selection Commission",
-   "scope": "central",
-   "items": [
-    "eb412803a5df"
-   ],
-   "year": 2026,
-   "name": "SSC Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along",
-   "slug": "ssc-junior-engineer-examination-2026-uploading-of-tentative-answer-keys-along-9bc42",
-   "types": [
-    "answer"
    ],
    "latest": "2026-11-19"
   },

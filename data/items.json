@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:10:53+00:00",
+ "updated": "2026-12-09T17:55:34+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -49462,6 +49462,56 @@
    "tier": 1,
    "status": "info",
    "group": "bceceb-filling-choice-special-filling-stray-round-ugmac-2026"
+  },
+  {
+   "id": "e13ebd303aad",
+   "source": "ssc",
+   "org": "Staff Selection Commission",
+   "short": "SSC",
+   "scope": "central",
+   "title": "Junior Engineer Examination, 2026: Uploading of Tentative Answer Keys along with Candidates’ Response Sheet(s) of Paper-I (Telecommunication)",
+   "url": "https://ssc.gov.in/home/notice-board?notice=lwakzde8cc3my8uoounkp",
+   "is_doc": false,
+   "type": "answer",
+   "list_date": "2026-12-09",
+   "first_seen": "2026-12-09T17:52:35+00:00",
+   "last_seen": "2026-12-09T17:52:35+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://ssc.gov.in",
+   "slug": "ssc-junior-engineer-examination-2026-uploading-of-tentative-answer-e13ebd",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ssc-junior-engineer-along-response-sheet-2026"
+  },
+  {
+   "id": "ff419275c88f",
+   "source": "aiims",
+   "org": "AIIMS Examinations",
+   "short": "AIIMS",
+   "scope": "central",
+   "title": "Revised list of the candidates, who have been found provisionally not eligible for admission to DM/M.Ch. Courses for the January 2027 Session, due to not uploaded/uploaded invalid postgraduate/tenure completion certificate",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1796820358509-931181099.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261209%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261209T175158Z&X-Amz-Expires=604800&X-Amz-Signature=69d97dc0df8a38f49819a2bc65dd980cbff7a5173f9e9e323b89af5aab996f71&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "is_doc": true,
+   "type": "admission",
+   "list_date": null,
+   "first_seen": "2026-12-09T17:53:43+00:00",
+   "last_seen": "2026-12-09T17:53:43+00:00",
+   "advt": null,
+   "link_policy": "home_only",
+   "official_home": "https://aiimsexams.ac.in/landingpage/notice",
+   "slug": "aiims-revised-list-of-the-candidates-who-have-been-found-ff4192",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "aiims-who-have-been-found-provisionally-not-eligible-2027"
   }
  ]
 }
