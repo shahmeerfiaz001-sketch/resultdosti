@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-09T17:55:34+00:00",
+ "updated": "2026-12-10T07:34:14+00:00",
  "exams": [
+  {
+   "key": "upprpb-0-0-2026",
+   "source": "upprpb",
+   "short": "UPPRPB",
+   "org": "UP Police Recruitment and Promotion Board",
+   "scope": "up",
+   "items": [
+    "3985ccb07a68",
+    "e9ddf8a7f708"
+   ],
+   "year": 2026,
+   "name": "UPPRPB उ0प्र0 पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के",
+   "slug": "upprpb-0-0-2026-29bff",
+   "types": [
+    "job",
+    "notice"
+   ],
+   "latest": "2026-12-10"
+  },
   {
    "key": "ssc-junior-engineer-along-response-sheet-2026",
    "source": "ssc",
@@ -1822,23 +1841,6 @@
    "slug": "rbi-recruitment-for-the-post-of-assistant-py-2025-display-of-roll-number-of-f7ffa",
    "types": [
     "result"
-   ],
-   "latest": "2026-11-20"
-  },
-  {
-   "key": "upprpb-0-0-2026",
-   "source": "upprpb",
-   "short": "UPPRPB",
-   "org": "UP Police Recruitment and Promotion Board",
-   "scope": "up",
-   "items": [
-    "3985ccb07a68"
-   ],
-   "year": 2026,
-   "name": "UPPRPB आरक्षी नागरिक पुलिस, आरक्षी सशस्त्र पुलिस एवं आरक्षी पी0ए0सी0 से आरक्षी चालक के 2026",
-   "slug": "upprpb-0-0-0-2026-29bff",
-   "types": [
-    "notice"
    ],
    "latest": "2026-11-20"
   },
@@ -15807,7 +15809,6 @@
    "org": "State Health Society Bihar",
    "scope": "bihar",
    "items": [
-    "839ab20a9aa2",
     "a521d94e5d65",
     "6e8b8858cd4b",
     "6307b6a6fcde",
@@ -15832,9 +15833,9 @@
     "805275b8b4ee",
     "88b76df62247"
    ],
-   "year": 2025,
-   "name": "SHS Bihar 'walk-in-recruitment ' for Specialist Doctors Against Advt. No. - 03/2025",
-   "slug": "shs-bihar-walk-in-recruitment-for-specialist-doctors-against-advt-no-03-2025-a38cb",
+   "year": 2026,
+   "name": "SHS Bihar Candidature Posting Order No. 7092 dated 12.01.2026 for Specialist Doctor",
+   "slug": "shs-bihar-candidature-posting-order-no-7092-dated-12-01-2026-for-specialist-a38cb",
    "types": [
     "job",
     "notice"
