@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:28:02+00:00",
+ "updated": "2026-12-11T18:01:20+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
@@ -27,6 +27,25 @@
    "latest": "2026-12-12"
   },
   {
+   "key": "sbi-relationship-manager-team-lead-2026",
+   "source": "sbi",
+   "short": "SBI",
+   "org": "State Bank of India Careers",
+   "scope": "central",
+   "items": [
+    "f2e6f14e5f93",
+    "a4bc64ebc952"
+   ],
+   "year": 2026,
+   "name": "SBI Final Result - Relationship Manager Team Lead 2026",
+   "slug": "sbi-final-result-relationship-manager-team-lead-2026-07ca1",
+   "types": [
+    "notice",
+    "result"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
    "key": "nta-all-india-sainik-schools-entrance-2027",
    "source": "nta",
    "short": "NTA",
@@ -41,6 +60,87 @@
    "slug": "nta-inviting-online-application-for-all-india-sainik-schools-entrance-8255a",
    "types": [
     "job"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
+   "key": "nta-joint-csir-ugc-net-december-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "5011d05f7b32",
+    "18f1454bdeb9",
+    "16a3e1f3df69"
+   ],
+   "year": 2026,
+   "name": "NTA Inviting Online Application for Joint CSIR UGC-NET December 2026",
+   "slug": "nta-inviting-online-application-for-joint-csir-ugc-net-december-2026-dca06",
+   "types": [
+    "admit",
+    "job"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
+   "key": "rbi-assistant-panel-year-reserve-bank-india-display-2025",
+   "source": "rbi",
+   "short": "RBI",
+   "org": "Reserve Bank of India Opportunities",
+   "scope": "central",
+   "items": [
+    "2abeb8283486",
+    "e7f64c90613c",
+    "cf06faa4bbbb"
+   ],
+   "year": 2025,
+   "name": "RBI Recruitment for the Post of Assistant - Panel Year 2025 in Reserve Bank of",
+   "slug": "rbi-recruitment-for-the-post-of-assistant-panel-year-2025-in-reserve-bank-of-6fe0b",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
+   "key": "ibps-crp-rrbs-xv-officer-scale-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "27b317f18815",
+    "018a2c545baa"
+   ],
+   "year": 2026,
+   "name": "IBPS Online Preliminary Exam Call Letter for CRP-RRBs-XV- Officer Scale I 2026",
+   "slug": "ibps-online-preliminary-exam-call-letter-for-crp-rrbs-xv-officer-scale-i-2026-9d9ac",
+   "types": [
+    "admit",
+    "result"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
+   "key": "bceceb-choice-filling-ugmac-ayush-stray-round-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "1d70065e92fe",
+    "bedb420d3648",
+    "98ac80934eb0",
+    "66d46b372f56",
+    "daf02091b8eb",
+    "e1d9c39d2756"
+   ],
+   "year": 2026,
+   "name": "BCECEB Online Application and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy",
+   "slug": "bceceb-online-application-and-choice-filling-for-ugmac-ayush-2026-stray-vacancy-99d4d",
+   "types": [
+    "job",
+    "notice"
    ],
    "latest": "2026-12-11"
   },
@@ -92,6 +192,58 @@
    "slug": "up-board-2027-bb7b3",
    "types": [
     "notice"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
+   "key": "aiims-institute-allocation-ini-ss-january-session-2027",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "c40bb903a574"
+   ],
+   "year": 2027,
+   "name": "AIIMS Schedule Online Institute Allocation for the INI-SS January 2027 Session",
+   "slug": "aiims-schedule-online-institute-allocation-for-the-ini-ss-january-2027-session-179cd",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
+   "key": "uppsc-district-information-d-e-chikitsa-adhikari-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "e9d941e74c45",
+    "4eea6ee6328b"
+   ],
+   "year": 2026,
+   "name": "UPPSC District Information SLIP/ADMIT Card for Advt. NO:-D-6/E-1/2026, Chikitsa",
+   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2026-chikitsa-028e5",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
+   "key": "uppsc-district-information-d-e-medical-officer-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "5a3bdafa5952"
+   ],
+   "year": 2026,
+   "name": "UPPSC District Information SLIP/ADMIT Card for Advt. NO:-D-6/E-1/2026, Medical",
+   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2026-medical-3c9cd",
+   "types": [
+    "admit"
    ],
    "latest": "2026-12-11"
   },
@@ -1325,24 +1477,6 @@
    "latest": "2026-11-26"
   },
   {
-   "key": "rbi-assistant-panel-year-reserve-bank-india-display-2025",
-   "source": "rbi",
-   "short": "RBI",
-   "org": "Reserve Bank of India Opportunities",
-   "scope": "central",
-   "items": [
-    "2abeb8283486",
-    "e7f64c90613c"
-   ],
-   "year": 2025,
-   "name": "RBI Recruitment for the Post of Assistant - Panel Year 2025 in Reserve Bank of",
-   "slug": "rbi-recruitment-for-the-post-of-assistant-panel-year-2025-in-reserve-bank-of-6fe0b",
-   "types": [
-    "result"
-   ],
-   "latest": "2026-11-26"
-  },
-  {
    "key": "upmsp-notice-2027",
    "source": "upmsp",
    "short": "UP Board",
@@ -1581,27 +1715,6 @@
     "notice"
    ],
    "latest": "2026-11-25"
-  },
-  {
-   "key": "bceceb-choice-filling-ugmac-ayush-stray-round-2026",
-   "source": "bceceb",
-   "short": "BCECEB",
-   "org": "Bihar Combined Entrance Competitive Examination Board",
-   "scope": "bihar",
-   "items": [
-    "1d70065e92fe",
-    "bedb420d3648",
-    "98ac80934eb0",
-    "66d46b372f56"
-   ],
-   "year": 2026,
-   "name": "BCECEB Online Application and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy",
-   "slug": "bceceb-online-application-and-choice-filling-for-ugmac-ayush-2026-stray-vacancy-99d4d",
-   "types": [
-    "job",
-    "notice"
-   ],
-   "latest": "2026-11-24"
   },
   {
    "key": "ssc-information-admission-certificate-combined-2026",
@@ -2472,24 +2585,6 @@
    "latest": "2026-11-12"
   },
   {
-   "key": "nta-joint-csir-ugc-net-december-2026",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "5011d05f7b32",
-    "18f1454bdeb9"
-   ],
-   "year": 2026,
-   "name": "NTA Inviting Online Application for Joint CSIR UGC-NET December 2026",
-   "slug": "nta-inviting-online-application-for-joint-csir-ugc-net-december-2026-dca06",
-   "types": [
-    "job"
-   ],
-   "latest": "2026-11-10"
-  },
-  {
    "key": "uppsc-a-e-combined-state-upper-subordinate-services-2025",
    "source": "uppsc",
    "short": "UPPSC",
@@ -2506,23 +2601,6 @@
     "job"
    ],
    "latest": "2026-11-10"
-  },
-  {
-   "key": "ibps-crp-rrbs-xv-officer-scale-2026",
-   "source": "ibps",
-   "short": "IBPS",
-   "org": "Institute of Banking Personnel Selection",
-   "scope": "central",
-   "items": [
-    "27b317f18815"
-   ],
-   "year": 2026,
-   "name": "IBPS Online Preliminary Exam Call Letter for CRP-RRBs-XV- Officer Scale I 2026",
-   "slug": "ibps-online-preliminary-exam-call-letter-for-crp-rrbs-xv-officer-scale-i-2026-9d9ac",
-   "types": [
-    "admit"
-   ],
-   "latest": "2026-11-09"
   },
   {
    "key": "ibps-bpcl-special-drive-persons-benchmark-2026",
@@ -3542,23 +3620,6 @@
    "year": 2026,
    "name": "SBI Final Result - Central Research Team 2026",
    "slug": "sbi-final-result-central-research-team-2026-29a33",
-   "types": [
-    "result"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "sbi-relationship-manager-team-lead-2026",
-   "source": "sbi",
-   "short": "SBI",
-   "org": "State Bank of India Careers",
-   "scope": "central",
-   "items": [
-    "f2e6f14e5f93"
-   ],
-   "year": 2026,
-   "name": "SBI Final Result - Relationship Manager Team Lead 2026",
-   "slug": "sbi-final-result-relationship-manager-team-lead-2026-07ca1",
    "types": [
     "result"
    ],

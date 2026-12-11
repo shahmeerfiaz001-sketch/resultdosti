@@ -1,76 +1,94 @@
 {
- "run": "2026-12-11T01:28:02+00:00",
+ "run": "2026-12-11T18:01:20+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "450828a3a4c3",
-   "type": "job",
-   "title": "(Apply Online from 10.12.2026 TO 31.12.2026) - ADVERTISEMENT English",
-   "short": "SBI",
-   "url": "https://resultdosti.in/job/sbi-apply-online-from-10-12-2026-to-31-12-2026-advertisement-english-450828/",
+   "id": "018a2c545baa",
+   "type": "result",
+   "title": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
+   "short": "IBPS",
+   "url": "https://resultdosti.in/result/ibps-result-status-of-online-preliminary-examination-for-crp-rrbs-xv-018a2c/",
    "last_date": null,
    "jobposting": false
   },
   {
-   "id": "3247533bae2a",
-   "type": "job",
-   "title": "(Apply Online from 10.12.2026 TO 31.12.2026) - APPLY ONLINE (10.12.2026 TO",
+   "id": "a4bc64ebc952",
+   "type": "notice",
+   "title": "Relationship Manager-team Lead – Interview Schedule",
    "short": "SBI",
-   "url": "https://resultdosti.in/job/sbi-apply-online-from-10-12-2026-to-31-12-2026-apply-online-10-12-324753/",
+   "url": "https://resultdosti.in/notice/sbi-relationship-manager-team-lead-interview-schedule-a4bc64/",
    "last_date": null,
    "jobposting": false
   },
   {
-   "id": "fb478691c2b7",
+   "id": "cf06faa4bbbb",
+   "type": "result",
+   "title": "Corrigendum - Recruitment for the Post of Assistant - Panel Year 2025 in Reserve Bank of India Display of Roll Numbers of Provisionally Shortlisted Candidates",
+   "short": "RBI",
+   "url": "https://resultdosti.in/result/rbi-corrigendum-recruitment-for-the-post-of-assistant-panel-year-2025-cf06fa/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "16a3e1f3df69",
    "type": "admit",
-   "title": "Call Letter for Interview",
-   "short": "SBI",
-   "url": "https://resultdosti.in/admit-card/sbi-call-letter-for-interview-fb4786/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "bd80bbd63631",
-   "type": "job",
-   "title": "Correction in the particulars of the Online Application Form of All India Sainik Schools Entrance Examination(AISSEE)-2027",
+   "title": "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination",
    "short": "NTA",
-   "url": "https://resultdosti.in/job/nta-correction-in-the-particulars-of-the-online-application-form-of-bd80bb/",
+   "url": "https://resultdosti.in/admit-card/nta-release-of-admit-card-for-joint-csir-ugc-net-december-2026-16a3e1/",
    "last_date": null,
    "jobposting": false
   },
   {
-   "id": "26291f93c295",
-   "type": "job",
-   "title": "Vacancy notice for filling up the posts of Medical Superintendent on deputation basis at AIIMS Delhi",
-   "short": "AIIMS",
-   "url": "https://resultdosti.in/job/vacancy-notice-for-filling-up-the-posts-of-medical-superintendent-on-26291f/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "27d829cac9c3",
+   "id": "c40bb903a574",
    "type": "notice",
-   "title": "Corrigendum No.52/2026: Common Recruitment Examination-5(CRE-5)",
+   "title": "Schedule Online Institute Allocation for the INI-SS January 2027 Session",
    "short": "AIIMS",
-   "url": "https://resultdosti.in/notice/aiims-corrigendum-no-52-2026-common-recruitment-examination-5-cre-5-27d829/",
+   "url": "https://resultdosti.in/notice/aiims-schedule-online-institute-allocation-for-the-ini-ss-january-c40bb9/",
    "last_date": null,
    "jobposting": false
   },
   {
-   "id": "bcd53d57e31a",
+   "id": "e9d941e74c45",
    "type": "admit",
-   "title": "Notice Regarding District Information SLIP/ADMIT Card for Advt. No: D-6/E-1/2025,MEDICAL Officer Community Health (Ayurvedic and Unani, S-09/06",
+   "title": "Notice Regarding District Information SLIP/ADMIT Card for Advt. NO:-D-6/E-1/2026, Chikitsa Adhikari (Ayurved) (Screening) Exam- 2025, DATED:-20/12/2026...",
    "short": "UPPSC",
-   "url": "https://resultdosti.in/admit-card/uppsc-notice-regarding-district-information-slip-admit-card-for-advt-bcd53d/",
+   "url": "https://resultdosti.in/admit-card/uppsc-notice-regarding-district-information-slip-admit-card-for-advt-e9d941/",
    "last_date": null,
    "jobposting": false
   },
   {
-   "id": "ccc9d4d457bd",
+   "id": "4eea6ee6328b",
+   "type": "admit",
+   "title": "Notice Regarding District Information SLIP/ADMIT Card for Advt. NO:-D-6/E-1/2026, Chikitsa Adhikari (Ayurved) (Screening) Exam- 2025, DATED:-20/12/20.....",
+   "short": "UPPSC",
+   "url": "https://resultdosti.in/admit-card/uppsc-notice-regarding-district-information-slip-admit-card-for-advt-4eea6e/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "5a3bdafa5952",
+   "type": "admit",
+   "title": "Notice Regarding District Information SLIP/ADMIT Card for Advt. NO:-D-6/E-1/2026, Medical Officer Community Health (Ayurvedic and Unani) (Screening) .....",
+   "short": "UPPSC",
+   "url": "https://resultdosti.in/admit-card/uppsc-notice-regarding-district-information-slip-admit-card-for-advt-5a3bda/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "daf02091b8eb",
    "type": "notice",
-   "title": "प्रधानाचार्य / केन्द्र व्यवस्थापक, परीक्षा वर्ष 2027 मे बनाए गए परीक्षा केंद्रों द्वारा स्थापित CCTV/DVR से संबंधित महत्वपूर्ण सूचना Upload किए जाने हेतु यहां क्लिक करे ।",
-   "short": "UP Board",
-   "url": "https://resultdosti.in/notice/up-board-2027-cctv-dvr-upload-ccc9d4/",
+   "title": "Important Notice for Online Application Form and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy Round-III(Adv. No. BCECEB[UGMAC(Ayush)]-2026/14",
+   "short": "BCECEB",
+   "url": "https://resultdosti.in/notice/important-notice-for-online-application-form-and-choice-filling-for-daf020/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "e1d9c39d2756",
+   "type": "job",
+   "title": "Details for Online Application Form and Choice Filling for UGMAC[AYUSH]-2026 Stray Vacancy Round-III(Adv. No. BCECEB[UGMAC(Ayush)]-2026/13",
+   "short": "BCECEB",
+   "url": "https://resultdosti.in/job/details-for-online-application-form-and-choice-filling-for-ugmac-e1d9c3/",
    "last_date": null,
    "jobposting": false
   }
