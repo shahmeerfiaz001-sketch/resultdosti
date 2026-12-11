@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-10T07:34:14+00:00",
+ "updated": "2026-12-11T01:28:02+00:00",
  "exams": [
+  {
+   "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "bc761dde702f",
+    "e624da6b4e79",
+    "a2a9b3e5ee89",
+    "06e02c5b8f3f",
+    "7c28caa8daf3",
+    "4def4d5e25af",
+    "4ab55bf9394b",
+    "b051a3b1430d",
+    "1c6486deaa44"
+   ],
+   "year": 2026,
+   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. , Assistant",
+   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-assistant-9eb6b",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-12"
+  },
+  {
+   "key": "nta-all-india-sainik-schools-entrance-2027",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "5aa8ce55709a",
+    "bd80bbd63631"
+   ],
+   "year": 2027,
+   "name": "NTA Inviting Online Application for All India Sainik Schools Entrance Examination 2027",
+   "slug": "nta-inviting-online-application-for-all-india-sainik-schools-entrance-8255a",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
+   "key": "aiims-filling-up-medical-superintendent-deputation-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "26291f93c295"
+   ],
+   "year": 2026,
+   "name": "AIIMS Vacancy notice for filling up the posts of Medical Superintendent on deputation 2026",
+   "slug": "aiims-vacancy-notice-for-filling-up-the-posts-of-medical-superintendent-on-8ac99",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
+   "key": "uppsc-district-information-d-e-medical-officer-2025",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "bcd53d57e31a"
+   ],
+   "year": 2025,
+   "name": "UPPSC District Information SLIP/ADMIT Card for Advt. No: D-6/E-1/2025,MEDICAL Officer",
+   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2025-medical-3026e",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-11"
+  },
+  {
+   "key": "upmsp-cctv-dvr-2027",
+   "source": "upmsp",
+   "short": "UP Board",
+   "org": "UP Madhyamik Shiksha Parishad",
+   "scope": "up",
+   "items": [
+    "ccc9d4d457bd"
+   ],
+   "year": 2027,
+   "name": "UP Board प्रधानाचार्य / केन्द्र व्यवस्थापक, परीक्षा वर्ष 2027 मे बनाए गए परीक्षा",
+   "slug": "up-board-2027-bb7b3",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-11"
+  },
   {
    "key": "upprpb-0-0-2026",
    "source": "upprpb",
@@ -214,31 +308,6 @@
     "admit"
    ],
    "latest": "2026-12-08"
-  },
-  {
-   "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "bc761dde702f",
-    "e624da6b4e79",
-    "a2a9b3e5ee89",
-    "06e02c5b8f3f",
-    "7c28caa8daf3",
-    "4def4d5e25af",
-    "4ab55bf9394b",
-    "b051a3b1430d",
-    "1c6486deaa44"
-   ],
-   "year": 2026,
-   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. , Assistant",
-   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-assistant-9eb6b",
-   "types": [
-    "result"
-   ],
-   "latest": "2026-12-07"
   },
   {
    "key": "bpsc-advt-27-2026",
@@ -3631,23 +3700,6 @@
    "types": [
     "job",
     "result"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "nta-all-india-sainik-schools-entrance-2027",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "5aa8ce55709a"
-   ],
-   "year": 2027,
-   "name": "NTA Inviting Online Application for All India Sainik Schools Entrance Examination 2027",
-   "slug": "nta-inviting-online-application-for-all-india-sainik-schools-entrance-8255a",
-   "types": [
-    "job"
    ],
    "latest": "2026-11-04"
   },
