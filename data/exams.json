@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:24:49+00:00",
+ "updated": "2026-12-13T02:00:00+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
@@ -23,6 +23,25 @@
    "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-assistant-9eb6b",
    "types": [
     "result"
+   ],
+   "latest": "2026-12-13"
+  },
+  {
+   "key": "uppsc-a-e-combined-state-upper-subordinate-services-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "dab1b071e8f8",
+    "704df73a4c49"
+   ],
+   "year": 2026,
+   "name": "UPPSC Advt. NO:A-1/E-1/2026, Combined State / Upper Subordinate Services EXAM.-2026",
+   "slug": "uppsc-advt-no-a-1-e-1-2026-combined-state-upper-subordinate-services-exam-2026-373da",
+   "types": [
+    "answer",
+    "job"
    ],
    "latest": "2026-12-13"
   },
@@ -571,23 +590,6 @@
    "slug": "uppsc-district-information-slip-admit-card-for-advt-no-a-1-e-1-2026-combined-8a70c",
    "types": [
     "admit"
-   ],
-   "latest": "2026-12-06"
-  },
-  {
-   "key": "uppsc-a-e-combined-state-upper-subordinate-services-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "dab1b071e8f8"
-   ],
-   "year": 2026,
-   "name": "UPPSC Advt. NO:A-1/E-1/2026, Combined State / Upper Subordinate Services EXAM.-2026",
-   "slug": "uppsc-advt-no-a-1-e-1-2026-combined-state-upper-subordinate-services-exam-2026-373da",
-   "types": [
-    "job"
    ],
    "latest": "2026-12-06"
   },
