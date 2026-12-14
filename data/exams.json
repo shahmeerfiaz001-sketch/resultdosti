@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-13T02:00:00+00:00",
+ "updated": "2026-12-14T06:22:06+00:00",
  "exams": [
+  {
+   "key": "upmsp-notice-2027",
+   "source": "upmsp",
+   "short": "UP Board",
+   "org": "UP Madhyamik Shiksha Parishad",
+   "scope": "up",
+   "items": [
+    "8898e51de67a",
+    "746c81dfd2d4",
+    "9b151ea41463",
+    "93b2d1a66e9d"
+   ],
+   "year": 2027,
+   "name": "UP Board उत्तर प्रदेश में जनगणना 2027 के द्वितीय एवं अंतिम चरण के कार्यक्रम से सम्बन्धित",
+   "slug": "up-board-2027-d7264",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-14"
+  },
+  {
+   "key": "patnahc-promotion-civil-judge-2026",
+   "source": "patnahc",
+   "short": "Patna HC",
+   "org": "Patna High Court",
+   "scope": "bihar",
+   "items": [
+    "a6b0bcfbb415"
+   ],
+   "year": 2026,
+   "name": "Patna HC Link to call letter for written test regarding promotion to the post of Civil 2026",
+   "slug": "patna-hc-link-to-call-letter-for-written-test-regarding-promotion-to-the-post-d6bbf",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-14"
+  },
   {
    "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
    "source": "uppsc",
@@ -1473,25 +1510,6 @@
    "year": 2025,
    "name": "UPPSC Reagarding Document Verification for Advt. No. A-5/E-1/2025, Assistant Teacher",
    "slug": "uppsc-reagarding-document-verification-for-advt-no-a-5-e-1-2025-assistant-817f7",
-   "types": [
-    "notice"
-   ],
-   "latest": "2026-11-26"
-  },
-  {
-   "key": "upmsp-notice-2027",
-   "source": "upmsp",
-   "short": "UP Board",
-   "org": "UP Madhyamik Shiksha Parishad",
-   "scope": "up",
-   "items": [
-    "8898e51de67a",
-    "746c81dfd2d4",
-    "9b151ea41463"
-   ],
-   "year": 2027,
-   "name": "UP Board उत्तर प्रदेश में जनगणना 2027 के द्वितीय एवं अंतिम चरण के कार्यक्रम से सम्बन्धित",
-   "slug": "up-board-2027-d7264",
    "types": [
     "notice"
    ],
@@ -15945,8 +15963,7 @@
     "1e17452c1730",
     "2cfa83f276ad",
     "b62057e7afd3",
-    "805275b8b4ee",
-    "88b76df62247"
+    "805275b8b4ee"
    ],
    "year": 2026,
    "name": "SHS Bihar Candidature Posting Order No. 7092 dated 12.01.2026 for Specialist Doctor",
@@ -16226,8 +16243,7 @@
    "org": "Central Board of Secondary Education",
    "scope": "central",
    "items": [
-    "b21507b545b7",
-    "258a097be456"
+    "b21507b545b7"
    ],
    "year": 2025,
    "name": "CBSE Cancellation Notification for the post of Junior Accountant 2025",
@@ -16858,40 +16874,6 @@
     "job"
    ],
    "latest": "2025-04-26"
-  },
-  {
-   "key": "cbse-cancellation-junior-engineer-junior-translation-2025",
-   "source": "cbse",
-   "short": "CBSE",
-   "org": "Central Board of Secondary Education",
-   "scope": "central",
-   "items": [
-    "21df3e0cc74b"
-   ],
-   "year": 2025,
-   "name": "CBSE Cancellation Notification for the post of Junior Engineer and Junior 2025",
-   "slug": "cbse-cancellation-notification-for-the-post-of-junior-engineer-and-junior-2025-b6a2d",
-   "types": [
-    "notice"
-   ],
-   "latest": "2025-04-22"
-  },
-  {
-   "key": "shsbihar-tor-all-specialist-doctor-2025",
-   "source": "shsbihar",
-   "short": "SHS Bihar",
-   "org": "State Health Society Bihar",
-   "scope": "bihar",
-   "items": [
-    "751c38e149ef"
-   ],
-   "year": 2025,
-   "name": "SHS Bihar ToR - All Specialist Doctor 2025",
-   "slug": "shs-bihar-tor-all-specialist-doctor-2025-0eb8e",
-   "types": [
-    "job"
-   ],
-   "latest": "2025-04-22"
   }
  ]
 }
