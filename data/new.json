@@ -1,22 +1,31 @@
 {
- "run": "2026-12-14T06:22:06+00:00",
+ "run": "2026-12-15T05:02:56+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "93b2d1a66e9d",
-   "type": "notice",
-   "title": "हाई स्कूल एवं इंटरमीडिएट परीक्षा वर्ष 2027 के प्रस्तावित केंद्र सूची से सम्बन्धित विज्ञप्ति ।",
-   "short": "UP Board",
-   "url": "https://resultdosti.in/notice/up-board-2027-93b2d1/",
+   "id": "e22f6beeaa7f",
+   "type": "result",
+   "title": "Combined Hindi Translators Examination, 2025: Declaration of Final Result",
+   "short": "SSC",
+   "url": "https://resultdosti.in/result/ssc-combined-hindi-translators-examination-2025-declaration-of-final-e22f6b/",
    "last_date": null,
    "jobposting": false
   },
   {
-   "id": "a6b0bcfbb415",
-   "type": "admit",
-   "title": "Link to call letter for written test regarding promotion to the post of Civil Judge(Senior Division)",
-   "short": "Patna HC",
-   "url": "https://resultdosti.in/admit-card/patna-hc-link-to-call-letter-for-written-test-regarding-promotion-to-a6b0bc/",
+   "id": "915488fe148a",
+   "type": "job",
+   "title": "Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category Certificate(EWS/SC/ST/OBC-NCL) before Filling of Online Application Form for CUET(PG) 2027-reg.",
+   "short": "NTA",
+   "url": "https://resultdosti.in/job/nta-advisory-and-instructions-on-updation-of-aadhar-card-udid-card-915488/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "61ab69542310",
+   "type": "notice",
+   "title": "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg.",
+   "short": "NTA",
+   "url": "https://resultdosti.in/notice/nta-re-opening-of-correction-window-of-niftee-2027-for-category-61ab69/",
    "last_date": null,
    "jobposting": false
   }
