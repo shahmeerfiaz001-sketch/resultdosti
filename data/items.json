@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:22:33+00:00",
+ "updated": "2026-12-16T23:06:08+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -27301,31 +27301,6 @@
    "tier": 1,
    "status": "info",
    "group": "shsbihar-advt-05-2025"
-  },
-  {
-   "id": "a8762151cc03",
-   "source": "shsbihar",
-   "org": "State Health Society Bihar",
-   "short": "SHS Bihar",
-   "scope": "bihar",
-   "title": "'walk-in-recruitment ' for Medical Officer Against Advt. No. - 04/2025",
-   "url": "https://shs.bihar.gov.in/shs/advertisement/1745585629.pdf",
-   "is_doc": true,
-   "type": "job",
-   "list_date": "2025-04-25",
-   "first_seen": "2026-11-04T17:38:00+00:00",
-   "last_seen": "2026-12-16T02:17:27+00:00",
-   "advt": "04/2025",
-   "link_policy": "deep",
-   "official_home": "https://shs.bihar.gov.in",
-   "slug": "shs-bihar-walk-in-recruitment-for-medical-officer-against-advt-no-04-a87621",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "shsbihar-advt-04-2025"
   },
   {
    "id": "1f60d5ea91da",

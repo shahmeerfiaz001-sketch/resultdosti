@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:22:33+00:00",
+ "updated": "2026-12-16T23:06:08+00:00",
  "exams": [
   {
    "key": "uppsc-provisionally-a-e-assistant-teacher-trained-2025",
@@ -9775,7 +9775,6 @@
    "org": "State Health Society Bihar",
    "scope": "bihar",
    "items": [
-    "a8762151cc03",
     "1f60d5ea91da",
     "776bbbdf6e7f",
     "0c979a3533ef",
@@ -9794,9 +9793,9 @@
     "0514e11e98b0",
     "39fd23d5c93d"
    ],
-   "year": 2025,
-   "name": "SHS Bihar 'walk-in-recruitment ' for Medical Officer Against Advt. No. - 04/2025",
-   "slug": "shs-bihar-walk-in-recruitment-for-medical-officer-against-advt-no-04-2025-f0ad1",
+   "year": 2026,
+   "name": "SHS Bihar Candidature Posting Order No. 7119 dated 13.01.2026 for Medical Officer against",
+   "slug": "shs-bihar-candidature-posting-order-no-7119-dated-13-01-2026-for-medical-f0ad1",
    "types": [
     "job",
     "notice"
