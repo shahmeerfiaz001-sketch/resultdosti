@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:17:38+00:00",
+ "updated": "2026-12-16T15:22:33+00:00",
  "exams": [
   {
    "key": "uppsc-provisionally-a-e-assistant-teacher-trained-2025",
@@ -90,6 +90,25 @@
    "latest": "2026-12-16"
   },
   {
+   "key": "rbi-attendant-reserve-bank-india-panel-year-display-2025",
+   "source": "rbi",
+   "short": "RBI",
+   "org": "Reserve Bank of India Opportunities",
+   "scope": "central",
+   "items": [
+    "74f1107439ff",
+    "50121d919e67",
+    "47b59252a21d"
+   ],
+   "year": 2025,
+   "name": "RBI Recruitment for the Post of Office Attendant in Reserve Bank of India - Panel 2025",
+   "slug": "rbi-recruitment-for-the-post-of-office-attendant-in-reserve-bank-of-india-panel-ca5da",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-16"
+  },
+  {
    "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
    "source": "uppsc",
    "short": "UPPSC",
@@ -133,6 +152,31 @@
    "latest": "2026-12-16"
   },
   {
+   "key": "ssc-senior-secretariat-assistant-upper-division-2025",
+   "source": "ssc",
+   "short": "SSC",
+   "org": "Staff Selection Commission",
+   "scope": "central",
+   "items": [
+    "30c32309360d",
+    "00957541cd3d",
+    "97720668e95b",
+    "f1def5fee672",
+    "c63dc76f11a1",
+    "db3bd1d583f5"
+   ],
+   "year": 2025,
+   "name": "SSC Tentative vacancies of Senior Secretariat Assistant/ Upper Division Clerk Grade 2025",
+   "slug": "ssc-tentative-vacancies-of-senior-secretariat-assistant-upper-division-clerk-8cd25",
+   "types": [
+    "answer",
+    "job",
+    "notice",
+    "result"
+   ],
+   "latest": "2026-12-16"
+  },
+  {
    "key": "uppsc-district-information-d-e-inspector-drugs-2025",
    "source": "uppsc",
    "short": "UPPSC",
@@ -156,7 +200,8 @@
    "org": "National Testing Agency",
    "scope": "central",
    "items": [
-    "915488fe148a"
+    "915488fe148a",
+    "e88e67aa9026"
    ],
    "year": 2027,
    "name": "NTA Advisory and Instructions on Updation of Aadhar Card/UDID Card/Category 2027",
@@ -164,7 +209,58 @@
    "types": [
     "job"
    ],
-   "latest": "2026-12-15"
+   "latest": "2026-12-16"
+  },
+  {
+   "key": "aiims-jipmer-maximum-permissible-duration-course-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "12dcdd8c8d5d"
+   ],
+   "year": 2026,
+   "name": "AIIMS Addendum No. 53/2026 JIPMER -Maximum permissible duration for course completion",
+   "slug": "aiims-addendum-no-53-2026-jipmer-maximum-permissible-duration-for-course-33b36",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-16"
+  },
+  {
+   "key": "patnahc-filling-up-cadre-civil-judge-10-quota-year-2024",
+   "source": "patnahc",
+   "short": "Patna HC",
+   "org": "Patna High Court",
+   "scope": "bihar",
+   "items": [
+    "8c892eae861d"
+   ],
+   "year": 2024,
+   "name": "Patna HC filling up of the vacancies in the cadre of Civil Judge , against 10% quota for 2024",
+   "slug": "patna-hc-filling-up-of-the-vacancies-in-the-cadre-of-civil-judge-against-10-d9d00",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-16"
+  },
+  {
+   "key": "patnahc-regard-filling-up-cadre-civil-judge-90-quota-2024",
+   "source": "patnahc",
+   "short": "Patna HC",
+   "org": "Patna High Court",
+   "scope": "bihar",
+   "items": [
+    "73686f2ac235"
+   ],
+   "year": 2024,
+   "name": "Patna HC with regard to filling up of the vacancies in the cadre of Civil Judge against 2024",
+   "slug": "patna-hc-with-regard-to-filling-up-of-the-vacancies-in-the-cadre-of-civil-judge-1e0ce",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-16"
   },
   {
    "key": "nta-re-window-niftee-category-eligible-scheduled-2027",
@@ -3092,24 +3188,6 @@
    "slug": "nta-inviting-online-application-form-for-study-webs-of-active-learning-for-90cc0",
    "types": [
     "job"
-   ],
-   "latest": "2026-11-06"
-  },
-  {
-   "key": "rbi-attendant-reserve-bank-india-panel-year-display-2025",
-   "source": "rbi",
-   "short": "RBI",
-   "org": "Reserve Bank of India Opportunities",
-   "scope": "central",
-   "items": [
-    "74f1107439ff",
-    "50121d919e67"
-   ],
-   "year": 2025,
-   "name": "RBI Recruitment for the Post of Office Attendant in Reserve Bank of India - Panel 2025",
-   "slug": "rbi-recruitment-for-the-post-of-office-attendant-in-reserve-bank-of-india-panel-ca5da",
-   "types": [
-    "result"
    ],
    "latest": "2026-11-06"
   },
@@ -13378,28 +13456,6 @@
    "types": [
     "answer",
     "job"
-   ],
-   "latest": "2026-09-09"
-  },
-  {
-   "key": "ssc-senior-secretariat-assistant-upper-division-2025",
-   "source": "ssc",
-   "short": "SSC",
-   "org": "Staff Selection Commission",
-   "scope": "central",
-   "items": [
-    "30c32309360d",
-    "00957541cd3d",
-    "97720668e95b",
-    "f1def5fee672"
-   ],
-   "year": 2025,
-   "name": "SSC Tentative vacancies of Senior Secretariat Assistant/ Upper Division Clerk Grade 2025",
-   "slug": "ssc-tentative-vacancies-of-senior-secretariat-assistant-upper-division-clerk-8cd25",
-   "types": [
-    "answer",
-    "job",
-    "notice"
    ],
    "latest": "2026-09-09"
   },
