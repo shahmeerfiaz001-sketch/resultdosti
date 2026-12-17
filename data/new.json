@@ -1,13 +1,31 @@
 {
- "run": "2026-12-17T05:44:18+00:00",
+ "run": "2026-12-17T12:57:06+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "9890aa8e2b4a",
+   "id": "8bf6c5479a8d",
    "type": "job",
-   "title": "Online Registration for the recruitment of Junior Residents for Jan 2027 has been started",
-   "short": "AIIMS",
-   "url": "https://resultdosti.in/job/aiims-online-registration-for-the-recruitment-of-junior-residents-for-9890aa/",
+   "title": "Online Application for various post on Deputation basis 2026 | Detailed Advertisement | Annexure - 1 | for",
+   "short": "CBSE",
+   "url": "https://resultdosti.in/job/cbse-online-application-for-various-post-on-deputation-basis-2026-8bf6c5/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "636b56bde161",
+   "type": "job",
+   "title": "उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं पुलिस सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
+   "short": "UPPRPB",
+   "url": "https://resultdosti.in/job/upprpb-2026-636b56/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "3645d2704060",
+   "type": "notice",
+   "title": "Important Notice-Ref.:Advt. No.-05/2025: Regarding Rebuttal of Fake News Related to Cancellation of Preliminary Written Examination for the Post of Police Sub-Inspector in Home (Police) Dept., Govt. of Bihar",
+   "short": "BPSSC",
+   "url": "https://resultdosti.in/notice/bpssc-important-notice-ref-advt-no-05-2025-regarding-rebuttal-of-fake-3645d2/",
    "last_date": null,
    "jobposting": false
   }

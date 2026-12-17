@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:44:18+00:00",
+ "updated": "2026-12-17T12:57:06+00:00",
  "exams": [
   {
    "key": "uppsc-provisionally-a-e-assistant-teacher-trained-2025",
@@ -73,6 +73,69 @@
    "latest": "2026-12-17"
   },
   {
+   "key": "upprpb-notice-2026",
+   "source": "upprpb",
+   "short": "UPPRPB",
+   "org": "UP Police Recruitment and Promotion Board",
+   "scope": "up",
+   "items": [
+    "e7aab83aa245",
+    "f03a4b87b7e2",
+    "12d24eb309d0",
+    "636b56bde161"
+   ],
+   "year": 2026,
+   "name": "UPPRPB उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का",
+   "slug": "upprpb-2026-5bdc6",
+   "types": [
+    "admit",
+    "job",
+    "notice"
+   ],
+   "latest": "2026-12-17"
+  },
+  {
+   "key": "bpssc-advt-05-2025",
+   "source": "bpssc",
+   "short": "BPSSC",
+   "org": "Bihar Police Subordinate Services Commission",
+   "scope": "bihar",
+   "items": [
+    "88b5e5c5a8de",
+    "63db1a3750bb",
+    "ff6a449064df",
+    "c3f539758a41",
+    "029f93945429",
+    "f011ff66bb75",
+    "6144de6ca0a1",
+    "8eda54b72f56",
+    "652e7a6b81f5",
+    "1b31283faafa",
+    "8d87a495bbb1",
+    "c79899967eb3",
+    "d3fbe6c5ba84",
+    "3238981ceb4c",
+    "9fb0465813af",
+    "db1fd7d5a42d",
+    "9de4298b2e49",
+    "4f6ce3d0b240",
+    "f5089cafdeff",
+    "19fbf3b57034",
+    "aab8debffbf4",
+    "3645d2704060"
+   ],
+   "year": 2025,
+   "name": "BPSSC Ref.:Advt. No.-05/2025: to re-upload your photo/signature",
+   "slug": "bpssc-ref-advt-no-05-2025-to-re-upload-your-photo-signature-11023",
+   "types": [
+    "admit",
+    "job",
+    "notice",
+    "result"
+   ],
+   "latest": "2026-12-17"
+  },
+  {
    "key": "uppsc-district-information-d-e-assistant-architect-2024",
    "source": "uppsc",
    "short": "UPPSC",
@@ -101,6 +164,23 @@
    "year": 2027,
    "name": "AIIMS Online Registration for the recruitment of Junior Residents for Jan 2027 has",
    "slug": "aiims-online-registration-for-the-recruitment-of-junior-residents-for-jan-2027-b1699",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-17"
+  },
+  {
+   "key": "cbse-post-deputation-basis-detailed-annexure-2026",
+   "source": "cbse",
+   "short": "CBSE",
+   "org": "Central Board of Secondary Education",
+   "scope": "central",
+   "items": [
+    "8bf6c5479a8d"
+   ],
+   "year": 2026,
+   "name": "CBSE Online Application for various post on Deputation basis 2026 | Detailed",
+   "slug": "cbse-online-application-for-various-post-on-deputation-basis-2026-detailed-ca120",
    "types": [
     "job"
    ],
@@ -1182,27 +1262,6 @@
    "types": [
     "notice",
     "result"
-   ],
-   "latest": "2026-12-04"
-  },
-  {
-   "key": "upprpb-notice-2026",
-   "source": "upprpb",
-   "short": "UPPRPB",
-   "org": "UP Police Recruitment and Promotion Board",
-   "scope": "up",
-   "items": [
-    "e7aab83aa245",
-    "f03a4b87b7e2",
-    "12d24eb309d0"
-   ],
-   "year": 2026,
-   "name": "UPPRPB उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का",
-   "slug": "upprpb-2026-5bdc6",
-   "types": [
-    "admit",
-    "job",
-    "notice"
    ],
    "latest": "2026-12-04"
   },
@@ -3344,46 +3403,6 @@
     "job"
    ],
    "latest": "2026-11-06"
-  },
-  {
-   "key": "bpssc-advt-05-2025",
-   "source": "bpssc",
-   "short": "BPSSC",
-   "org": "Bihar Police Subordinate Services Commission",
-   "scope": "bihar",
-   "items": [
-    "88b5e5c5a8de",
-    "63db1a3750bb",
-    "ff6a449064df",
-    "c3f539758a41",
-    "029f93945429",
-    "f011ff66bb75",
-    "6144de6ca0a1",
-    "8eda54b72f56",
-    "652e7a6b81f5",
-    "1b31283faafa",
-    "8d87a495bbb1",
-    "c79899967eb3",
-    "d3fbe6c5ba84",
-    "3238981ceb4c",
-    "9fb0465813af",
-    "db1fd7d5a42d",
-    "9de4298b2e49",
-    "4f6ce3d0b240",
-    "f5089cafdeff",
-    "19fbf3b57034",
-    "aab8debffbf4"
-   ],
-   "year": 2025,
-   "name": "BPSSC Ref.:Advt. No.-05/2025: to re-upload your photo/signature",
-   "slug": "bpssc-ref-advt-no-05-2025-to-re-upload-your-photo-signature-11023",
-   "types": [
-    "admit",
-    "job",
-    "notice",
-    "result"
-   ],
-   "latest": "2026-11-05"
   },
   {
    "key": "ssc-combined-hindi-translators-declaration-first-2025",

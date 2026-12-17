@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:44:18+00:00",
+ "updated": "2026-12-17T12:57:06+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -50589,6 +50589,105 @@
    "tier": 1,
    "status": "info",
    "group": "aiims-registration-junior-residents-jan-has-been-2027"
+  },
+  {
+   "id": "8bf6c5479a8d",
+   "source": "cbse",
+   "org": "Central Board of Secondary Education",
+   "short": "CBSE",
+   "scope": "central",
+   "title": "Online Application for various post on Deputation basis 2026 | Detailed Advertisement | Annexure - 1 | for",
+   "url": "https://www.cbse.gov.in/cbsenew/documents/Detailed_Notification_17122026.pdf",
+   "is_doc": true,
+   "type": "job",
+   "list_date": null,
+   "first_seen": "2026-12-17T12:55:11+00:00",
+   "last_seen": "2026-12-17T12:55:11+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://cbse.gov.in",
+   "slug": "cbse-online-application-for-various-post-on-deputation-basis-2026-8bf6c5",
+   "details": {
+    "fields": {
+     "posts": {
+      "value": 9,
+      "confidence": "valid"
+     }
+    },
+    "pdf_quality": {
+     "chars": 11589,
+     "latin": 0.773,
+     "devanagari": 0.0,
+     "legacy_suspect": false,
+     "scanned_suspect": false
+    },
+    "parsed_at": "2026-12-17T12:57:06+00:00",
+    "pdf_error": null,
+    "attempts": 1
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "cbse-post-deputation-basis-detailed-annexure-2026"
+  },
+  {
+   "id": "636b56bde161",
+   "source": "upprpb",
+   "org": "UP Police Recruitment and Promotion Board",
+   "short": "UPPRPB",
+   "scope": "up",
+   "title": "उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं पुलिस सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
+   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
+   "is_doc": true,
+   "type": "job",
+   "list_date": "2026-12-17",
+   "first_seen": "2026-12-17T12:55:57+00:00",
+   "last_seen": "2026-12-17T12:55:57+00:00",
+   "advt": null,
+   "link_policy": "home_only",
+   "official_home": "https://uppbpb.gov.in",
+   "slug": "upprpb-2026-636b56",
+   "details": {
+    "fields": {},
+    "pdf_quality": {
+     "chars": 0,
+     "latin": 0.0,
+     "devanagari": 0.0,
+     "legacy_suspect": false,
+     "scanned_suspect": true,
+     "ocr": true
+    },
+    "parsed_at": "2026-12-17T12:57:05+00:00",
+    "pdf_error": null,
+    "attempts": 1
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "upprpb-notice-2026"
+  },
+  {
+   "id": "3645d2704060",
+   "source": "bpssc",
+   "org": "Bihar Police Subordinate Services Commission",
+   "short": "BPSSC",
+   "scope": "bihar",
+   "title": "Important Notice-Ref.:Advt. No.-05/2025: Regarding Rebuttal of Fake News Related to Cancellation of Preliminary Written Examination for the Post of Police Sub-Inspector in Home (Police) Dept., Govt. of Bihar",
+   "url": "https://bpssc.bihar.gov.in/Notices/Notice regarding fake news.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": "2026-12-17",
+   "first_seen": "2026-12-17T12:56:27+00:00",
+   "last_seen": "2026-12-17T12:56:27+00:00",
+   "advt": "05/2025",
+   "link_policy": "deep",
+   "official_home": "https://bpssc.bihar.gov.in",
+   "slug": "bpssc-important-notice-ref-advt-no-05-2025-regarding-rebuttal-of-fake-3645d2",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "bpssc-advt-05-2025"
   }
  ]
 }
