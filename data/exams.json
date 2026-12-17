@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:06:08+00:00",
+ "updated": "2026-12-17T05:44:18+00:00",
  "exams": [
   {
    "key": "uppsc-provisionally-a-e-assistant-teacher-trained-2025",
@@ -18,7 +18,42 @@
    "types": [
     "result"
    ],
-   "latest": "2026-12-17"
+   "latest": "2026-12-18"
+  },
+  {
+   "key": "uppsc-d-e-directorate-unani-uttar-pradesh-chikitsa-2025",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "04510ac2340d",
+    "bd671da3ba60"
+   ],
+   "year": 2025,
+   "name": "UPPSC Corrigendum Notice Regarding Advt.no.d-6/E-1/2025, Directorate of Unani Uttar",
+   "slug": "uppsc-corrigendum-notice-regarding-advt-no-d-6-e-1-2025-directorate-of-unani-01cf2",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-18"
+  },
+  {
+   "key": "uppsc-district-information-d-e-chikitsa-adhikari-2025",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "e7ed9f0eabe6"
+   ],
+   "year": 2025,
+   "name": "UPPSC District Information Slip / Admit Card for Advt. NO:D-6/E-1/2025,CHIKITSA",
+   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2025-chikitsa-c8fef",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-18"
   },
   {
    "key": "uppsc-d-e-assistant-architect-s-2024",
@@ -51,6 +86,23 @@
    "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-2-e-1-2024-assistant-c2901",
    "types": [
     "admit"
+   ],
+   "latest": "2026-12-17"
+  },
+  {
+   "key": "aiims-registration-junior-residents-jan-has-been-2027",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "9890aa8e2b4a"
+   ],
+   "year": 2027,
+   "name": "AIIMS Online Registration for the recruitment of Junior Residents for Jan 2027 has",
+   "slug": "aiims-online-registration-for-the-recruitment-of-junior-residents-for-jan-2027-b1699",
+   "types": [
+    "job"
    ],
    "latest": "2026-12-17"
   },
@@ -836,23 +888,6 @@
    "year": 2026,
    "name": "NTA Release of Admit Cards for Rashtriya Military Schools Common Entrance Test -2026",
    "slug": "nta-release-of-admit-cards-for-rashtriya-military-schools-common-entrance-test-d91b6",
-   "types": [
-    "admit"
-   ],
-   "latest": "2026-12-08"
-  },
-  {
-   "key": "uppsc-district-information-d-e-chikitsa-adhikari-2025",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "e7ed9f0eabe6"
-   ],
-   "year": 2025,
-   "name": "UPPSC District Information Slip / Admit Card for Advt. NO:D-6/E-1/2025,CHIKITSA",
-   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2025-chikitsa-c8fef",
    "types": [
     "admit"
    ],
@@ -8905,24 +8940,6 @@
    "slug": "uppsc-advt-no-d-6-e-1-2025-directorate-of-ayurveda-uttar-pradesh-chikitsa-485fc",
    "types": [
     "job"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "uppsc-d-e-directorate-unani-uttar-pradesh-chikitsa-2025",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "04510ac2340d",
-    "bd671da3ba60"
-   ],
-   "year": 2025,
-   "name": "UPPSC Corrigendum Notice Regarding Advt.no.d-6/E-1/2025, Directorate of Unani Uttar",
-   "slug": "uppsc-corrigendum-notice-regarding-advt-no-d-6-e-1-2025-directorate-of-unani-01cf2",
-   "types": [
-    "notice"
    ],
    "latest": "2026-11-04"
   },

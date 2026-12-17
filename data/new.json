@@ -1,6 +1,16 @@
 {
- "run": "2026-12-16T23:06:08+00:00",
+ "run": "2026-12-17T05:44:18+00:00",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "id": "9890aa8e2b4a",
+   "type": "job",
+   "title": "Online Registration for the recruitment of Junior Residents for Jan 2027 has been started",
+   "short": "AIIMS",
+   "url": "https://resultdosti.in/job/aiims-online-registration-for-the-recruitment-of-junior-residents-for-9890aa/",
+   "last_date": null,
+   "jobposting": false
+  }
+ ],
  "closed": []
 }
