@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:03:43+00:00",
+ "updated": "2026-12-18T18:48:41+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-directorate-ayurveda-uttar-pradesh-medical-2025",
@@ -140,6 +140,41 @@
    "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2025-chikitsa-c8fef",
    "types": [
     "admit"
+   ],
+   "latest": "2026-12-18"
+  },
+  {
+   "key": "patnahc-filling-up-cadre-civil-judge-10-quota-year-2024",
+   "source": "patnahc",
+   "short": "Patna HC",
+   "org": "Patna High Court",
+   "scope": "bihar",
+   "items": [
+    "8c892eae861d",
+    "e671369479c1"
+   ],
+   "year": 2024,
+   "name": "Patna HC filling up of the vacancies in the cadre of Civil Judge , against 10% quota for 2024",
+   "slug": "patna-hc-filling-up-of-the-vacancies-in-the-cadre-of-civil-judge-against-10-d9d00",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-18"
+  },
+  {
+   "key": "nta-ugc-net-december-be-21-december-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "c8a995c44044"
+   ],
+   "year": 2026,
+   "name": "NTA Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026",
+   "slug": "nta-schedule-of-ugc-net-december-2026-examination-to-be-held-on-21-december-2026-f35ca",
+   "types": [
+    "notice"
    ],
    "latest": "2026-12-18"
   },
@@ -531,23 +566,6 @@
    "slug": "aiims-addendum-no-53-2026-jipmer-maximum-permissible-duration-for-course-33b36",
    "types": [
     "notice"
-   ],
-   "latest": "2026-12-16"
-  },
-  {
-   "key": "patnahc-filling-up-cadre-civil-judge-10-quota-year-2024",
-   "source": "patnahc",
-   "short": "Patna HC",
-   "org": "Patna High Court",
-   "scope": "bihar",
-   "items": [
-    "8c892eae861d"
-   ],
-   "year": 2024,
-   "name": "Patna HC filling up of the vacancies in the cadre of Civil Judge , against 10% quota for 2024",
-   "slug": "patna-hc-filling-up-of-the-vacancies-in-the-cadre-of-civil-judge-against-10-d9d00",
-   "types": [
-    "job"
    ],
    "latest": "2026-12-16"
   },

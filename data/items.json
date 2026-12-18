@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:03:43+00:00",
+ "updated": "2026-12-18T18:48:41+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -50763,6 +50763,57 @@
    "tier": 1,
    "status": "info",
    "group": "upprpb-0-0-2025"
+  },
+  {
+   "id": "c8a995c44044",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261218185711.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-18T18:46:26+00:00",
+   "last_seen": "2026-12-18T18:46:26+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-schedule-of-ugc-net-december-2026-examination-to-be-held-on-21-c8a995",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-ugc-net-december-be-21-december-2026"
+  },
+  {
+   "id": "e671369479c1",
+   "source": "patnahc",
+   "org": "Patna High Court",
+   "short": "Patna HC",
+   "scope": "bihar",
+   "title": "Notice regarding filling up of the vacancies in the cadre of Civil Judge(Senior Division), against 10% quota for the year 2024-25.",
+   "url": "https://patnahighcourt.gov.in/getfile/MTEzNzg=-IgfQh8pdf4I=",
+   "is_doc": false,
+   "type": "job",
+   "list_date": null,
+   "first_seen": "2026-12-18T18:48:40+00:00",
+   "last_seen": "2026-12-18T18:48:40+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://patnahighcourt.gov.in",
+   "slug": "patna-hc-notice-regarding-filling-up-of-the-vacancies-in-the-cadre-of-e67136",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "archive": true,
+   "status": "info",
+   "group": "patnahc-filling-up-cadre-civil-judge-10-quota-year-2024"
   }
  ]
 }
