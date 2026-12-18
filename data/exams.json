@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-17T18:58:42+00:00",
+ "updated": "2026-12-18T05:03:43+00:00",
  "exams": [
+  {
+   "key": "uppsc-d-e-directorate-ayurveda-uttar-pradesh-medical-2025",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "cb1abd4adc10",
+    "da355b4a572c"
+   ],
+   "year": 2025,
+   "name": "UPPSC Advt. No. D-6/E-1/2025, Directorate of Ayurveda Uttar Pradesh, Medical Officer",
+   "slug": "uppsc-advt-no-d-6-e-1-2025-directorate-of-ayurveda-uttar-pradesh-medical-officer-d5e3d",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-19"
+  },
+  {
+   "key": "uppsc-presently-there-is-news-please-visit-website-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "7fbf0390dca3"
+   ],
+   "year": 2026,
+   "name": "UPPSC Presently there is no important news.Please visit the website regularly for the 2026",
+   "slug": "uppsc-presently-there-is-no-important-news-please-visit-the-website-regularly-f96d6",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-19"
+  },
+  {
+   "key": "uppsc-a-e-combined-state-upper-subordinate-services-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "dab1b071e8f8",
+    "704df73a4c49"
+   ],
+   "year": 2026,
+   "name": "UPPSC Advt. NO:A-1/E-1/2026, Combined State / Upper Subordinate Services EXAM.-2026",
+   "slug": "uppsc-advt-no-a-1-e-1-2026-combined-state-upper-subordinate-services-exam-2026-373da",
+   "types": [
+    "answer",
+    "job"
+   ],
+   "latest": "2026-12-19"
+  },
+  {
+   "key": "uppsc-district-information-d-e-medical-officer-2025",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "bcd53d57e31a"
+   ],
+   "year": 2025,
+   "name": "UPPSC District Information SLIP/ADMIT Card for Advt. No: D-6/E-1/2025,MEDICAL Officer",
+   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2025-medical-3026e",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-19"
+  },
+  {
+   "key": "uppsc-district-information-d-e-medical-officer-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "5a3bdafa5952"
+   ],
+   "year": 2026,
+   "name": "UPPSC District Information SLIP/ADMIT Card for Advt. NO:-D-6/E-1/2026, Medical",
+   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2026-medical-3c9cd",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-19"
+  },
   {
    "key": "uppsc-provisionally-a-e-assistant-teacher-trained-2025",
    "source": "uppsc",
@@ -657,25 +745,6 @@
    "latest": "2026-12-14"
   },
   {
-   "key": "uppsc-a-e-combined-state-upper-subordinate-services-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "dab1b071e8f8",
-    "704df73a4c49"
-   ],
-   "year": 2026,
-   "name": "UPPSC Advt. NO:A-1/E-1/2026, Combined State / Upper Subordinate Services EXAM.-2026",
-   "slug": "uppsc-advt-no-a-1-e-1-2026-combined-state-upper-subordinate-services-exam-2026-373da",
-   "types": [
-    "answer",
-    "job"
-   ],
-   "latest": "2026-12-13"
-  },
-  {
    "key": "ibps-crnssbl-junior-officers-registration-12-dec-2026",
    "source": "ibps",
    "short": "IBPS",
@@ -828,23 +897,6 @@
    "latest": "2026-12-11"
   },
   {
-   "key": "uppsc-district-information-d-e-medical-officer-2025",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "bcd53d57e31a"
-   ],
-   "year": 2025,
-   "name": "UPPSC District Information SLIP/ADMIT Card for Advt. No: D-6/E-1/2025,MEDICAL Officer",
-   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2025-medical-3026e",
-   "types": [
-    "admit"
-   ],
-   "latest": "2026-12-11"
-  },
-  {
    "key": "upmsp-cctv-dvr-2027",
    "source": "upmsp",
    "short": "UP Board",
@@ -891,23 +943,6 @@
    "year": 2026,
    "name": "UPPSC District Information SLIP/ADMIT Card for Advt. NO:-D-6/E-1/2026, Chikitsa",
    "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2026-chikitsa-028e5",
-   "types": [
-    "admit"
-   ],
-   "latest": "2026-12-11"
-  },
-  {
-   "key": "uppsc-district-information-d-e-medical-officer-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "5a3bdafa5952"
-   ],
-   "year": 2026,
-   "name": "UPPSC District Information SLIP/ADMIT Card for Advt. NO:-D-6/E-1/2026, Medical",
-   "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2026-medical-3c9cd",
    "types": [
     "admit"
    ],
@@ -8998,24 +9033,6 @@
    "latest": "2026-11-04"
   },
   {
-   "key": "uppsc-d-e-directorate-ayurveda-uttar-pradesh-medical-2025",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "cb1abd4adc10",
-    "da355b4a572c"
-   ],
-   "year": 2025,
-   "name": "UPPSC Advt. No. D-6/E-1/2025, Directorate of Ayurveda Uttar Pradesh, Medical Officer",
-   "slug": "uppsc-advt-no-d-6-e-1-2025-directorate-of-ayurveda-uttar-pradesh-medical-officer-d5e3d",
-   "types": [
-    "job"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
    "key": "uppsc-d-e-directorate-ayurveda-uttar-pradesh-chikitsa-2025",
    "source": "uppsc",
    "short": "UPPSC",
@@ -9062,23 +9079,6 @@
    "year": 2023,
    "name": "UPPSC To Exam District Slip for Advt. No.- D-3/E-1/2023, Lecturers Under Uttar",
    "slug": "uppsc-to-exam-district-slip-for-advt-no-d-3-e-1-2023-lecturers-under-uttar-c1a5a",
-   "types": [
-    "notice"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "uppsc-presently-there-is-news-please-visit-website-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "7fbf0390dca3"
-   ],
-   "year": 2026,
-   "name": "UPPSC Presently there is no important news.Please visit the website regularly for the 2026",
-   "slug": "uppsc-presently-there-is-no-important-news-please-visit-the-website-regularly-f96d6",
    "types": [
     "notice"
    ],
