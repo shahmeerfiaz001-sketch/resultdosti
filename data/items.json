@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:53:59+00:00",
+ "updated": "2026-12-19T21:12:12+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -48842,9 +48842,9 @@
    "url": "https://uppsc.up.nic.in/FooterPages/Press-Release",
    "is_doc": false,
    "type": "job",
-   "list_date": null,
+   "list_date": "2026-12-20",
    "first_seen": "2026-12-06T21:46:46+00:00",
-   "last_seen": "2026-12-08T04:57:16+00:00",
+   "last_seen": "2026-12-19T21:10:57+00:00",
    "advt": null,
    "link_policy": "deep",
    "official_home": "https://uppsc.up.nic.in",
@@ -50864,6 +50864,31 @@
    "tier": 1,
    "status": "info",
    "group": "aiims-advt-188-2026"
+  },
+  {
+   "id": "ae1bf4478f3b",
+   "source": "ibps",
+   "org": "Institute of Banking Personnel Selection",
+   "short": "IBPS",
+   "scope": "central",
+   "title": "Online Main Exam Call Letter for CRP-CSA-XVI",
+   "url": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+   "is_doc": false,
+   "type": "admit",
+   "list_date": "2026-12-19",
+   "first_seen": "2026-12-19T21:09:44+00:00",
+   "last_seen": "2026-12-19T21:09:44+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://www.ibps.in",
+   "slug": "ibps-online-main-exam-call-letter-for-crp-csa-xvi-ae1bf4",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ibps-crp-csa-xvi-2026"
   }
  ]
 }

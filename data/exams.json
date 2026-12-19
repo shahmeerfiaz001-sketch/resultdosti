@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:53:59+00:00",
+ "updated": "2026-12-19T21:12:12+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
@@ -41,6 +41,23 @@
    "year": 2025,
    "name": "UPPSC Advt. No. D-6/E-1/2025, Directorate of Ayurveda Uttar Pradesh, Chikitsa",
    "slug": "uppsc-advt-no-d-6-e-1-2025-directorate-of-ayurveda-uttar-pradesh-chikitsa-485fc",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-20"
+  },
+  {
+   "key": "uppsc-d-e-assistant-architect-s-16-dec-d-e-food-2024",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "ac0b72da2661"
+   ],
+   "year": 2024,
+   "name": "UPPSC Advt. No. D-2/E-1/2024, Assistant Architect, S-06/01 EXAM-2024 16 Dec 2026",
+   "slug": "uppsc-advt-no-d-2-e-1-2024-assistant-architect-s-06-01-exam-2024-16-dec-2026-7ecd5",
    "types": [
     "job"
    ],
@@ -149,6 +166,25 @@
    "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2026-medical-3c9cd",
    "types": [
     "admit"
+   ],
+   "latest": "2026-12-19"
+  },
+  {
+   "key": "ibps-crp-csa-xvi-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "d8c2cbc7f8b4",
+    "ae1bf4478f3b"
+   ],
+   "year": 2026,
+   "name": "IBPS Result Status of Online Preliminary Examination for CRP-CSA-XVI 2026",
+   "slug": "ibps-result-status-of-online-preliminary-examination-for-crp-csa-xvi-2026-cb7e1",
+   "types": [
+    "admit",
+    "result"
    ],
    "latest": "2026-12-19"
   },
@@ -456,23 +492,6 @@
    "slug": "cbse-online-application-for-various-post-on-deputation-basis-2026-detailed-ca120",
    "types": [
     "job"
-   ],
-   "latest": "2026-12-17"
-  },
-  {
-   "key": "ibps-crp-csa-xvi-2026",
-   "source": "ibps",
-   "short": "IBPS",
-   "org": "Institute of Banking Personnel Selection",
-   "scope": "central",
-   "items": [
-    "d8c2cbc7f8b4"
-   ],
-   "year": 2026,
-   "name": "IBPS Result Status of Online Preliminary Examination for CRP-CSA-XVI 2026",
-   "slug": "ibps-result-status-of-online-preliminary-examination-for-crp-csa-xvi-2026-cb7e1",
-   "types": [
-    "result"
    ],
    "latest": "2026-12-17"
   },
@@ -1292,23 +1311,6 @@
    "slug": "uppsc-district-information-slip-admit-card-for-advt-no-a-1-e-1-2026-combined-8a70c",
    "types": [
     "admit"
-   ],
-   "latest": "2026-12-06"
-  },
-  {
-   "key": "uppsc-d-e-assistant-architect-s-16-dec-d-e-food-2024",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "ac0b72da2661"
-   ],
-   "year": 2024,
-   "name": "UPPSC Advt. No. D-2/E-1/2024, Assistant Architect, S-06/01 EXAM-2024 16 Dec 2026",
-   "slug": "uppsc-advt-no-d-2-e-1-2024-assistant-architect-s-06-01-exam-2024-16-dec-2026-7ecd5",
-   "types": [
-    "job"
    ],
    "latest": "2026-12-06"
   },
