@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:57:36+00:00",
+ "updated": "2026-12-19T11:53:59+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
@@ -153,6 +153,41 @@
    "latest": "2026-12-19"
   },
   {
+   "key": "nta-ugc-net-december-be-21-december-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "c8a995c44044",
+    "f60293396962"
+   ],
+   "year": 2026,
+   "name": "NTA Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026",
+   "slug": "nta-schedule-of-ugc-net-december-2026-examination-to-be-held-on-21-december-2026-f35ca",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-19"
+  },
+  {
+   "key": "aiims-advt-188-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "2130aa1cbd42"
+   ],
+   "year": 2026,
+   "name": "AIIMS No. 188/2026 regarding Date, Time & Venue for Departmental Assessment for",
+   "slug": "aiims-no-188-2026-regarding-date-time-and-venue-for-departmental-assessment-for-cfe32",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-19"
+  },
+  {
    "key": "uppsc-provisionally-a-e-assistant-teacher-trained-2025",
    "source": "uppsc",
    "short": "UPPSC",
@@ -221,23 +256,6 @@
    "slug": "patna-hc-filling-up-of-the-vacancies-in-the-cadre-of-civil-judge-against-10-d9d00",
    "types": [
     "job"
-   ],
-   "latest": "2026-12-18"
-  },
-  {
-   "key": "nta-ugc-net-december-be-21-december-2026",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "c8a995c44044"
-   ],
-   "year": 2026,
-   "name": "NTA Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026",
-   "slug": "nta-schedule-of-ugc-net-december-2026-examination-to-be-held-on-21-december-2026-f35ca",
-   "types": [
-    "notice"
    ],
    "latest": "2026-12-18"
   },

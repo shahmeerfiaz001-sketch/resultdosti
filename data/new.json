@@ -1,6 +1,25 @@
 {
- "run": "2026-12-19T04:57:36+00:00",
+ "run": "2026-12-19T11:53:59+00:00",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "id": "f60293396962",
+   "type": "notice",
+   "title": "Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026-reg.",
+   "short": "NTA",
+   "url": "https://resultdosti.in/notice/nta-schedule-of-ugc-net-december-2026-examination-to-be-held-on-21-f60293/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "2130aa1cbd42",
+   "type": "notice",
+   "title": "Notice No. 188/2026 regarding Date, Time & Venue for Departmental Assessment (Stage-II) for Fellowship Programme-Jan 2027 session",
+   "short": "AIIMS",
+   "url": "https://resultdosti.in/notice/aiims-notice-no-188-2026-regarding-date-time-and-venue-for-2130aa/",
+   "last_date": null,
+   "jobposting": false
+  }
+ ],
  "closed": []
 }
