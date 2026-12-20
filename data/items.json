@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:23:13+00:00",
+ "updated": "2026-12-20T19:58:00+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -16186,56 +16186,6 @@
    "tier": 1,
    "status": "info",
    "group": "cbse-post-deputation-basis-public-detailed-annexure-2025"
-  },
-  {
-   "id": "1528170fd522",
-   "source": "cbse",
-   "org": "Central Board of Secondary Education",
-   "short": "CBSE",
-   "scope": "central",
-   "title": "Cancellation Notification for the post of Assisstant Secretary (Academics), Assisstant Secretary (Skill Education) and Assisstant Secretary (Training)",
-   "url": "https://www.cbse.gov.in/cbsenew/documents/Notice_Cancellation_recruitment_AS_ACAD_SKILL_TR_08052025.pdf",
-   "is_doc": true,
-   "type": "notice",
-   "list_date": "2025-04-29",
-   "first_seen": "2026-11-04T17:29:04+00:00",
-   "last_seen": "2026-12-20T00:43:59+00:00",
-   "advt": null,
-   "link_policy": "deep",
-   "official_home": "https://cbse.gov.in",
-   "slug": "cbse-cancellation-notification-for-the-post-of-assisstant-secretary-152817",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "cbse-cancellation-assisstant-secretary-assisstant-2025"
-  },
-  {
-   "id": "b203dd8762b1",
-   "source": "cbse",
-   "org": "Central Board of Secondary Education",
-   "short": "CBSE",
-   "scope": "central",
-   "title": "Public Notice - CBSE Recruitment Exam April - 2025 (Key Challenge)",
-   "url": "https://www.cbse.gov.in/cbsenew/documents/REC_2025_NOTICE_KEY_CHALLENGE_29042025.pdf",
-   "is_doc": true,
-   "type": "job",
-   "list_date": "2025-04-29",
-   "first_seen": "2026-11-04T17:29:04+00:00",
-   "last_seen": "2026-12-20T00:43:59+00:00",
-   "advt": null,
-   "link_policy": "deep",
-   "official_home": "https://cbse.gov.in",
-   "slug": "public-notice-cbse-recruitment-exam-april-2025-key-challenge-b203dd",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "cbse-public-cbse-april-2025"
   },
   {
    "id": "5d6808ef382b",
@@ -50939,6 +50889,31 @@
    "tier": 1,
    "status": "info",
    "group": "nta-common-management-admission-2027"
+  },
+  {
+   "id": "d90032891afc",
+   "source": "uppsc",
+   "org": "Uttar Pradesh Public Service Commission",
+   "short": "UPPSC",
+   "scope": "up",
+   "title": "Notice Regarding Advt. No. D-6/E-1/2025, Medical Health and Family Welfare Department Uttar Pradesh, Dental Surgeon S-8/02 31 Dec 2026 UPPSC Exam Calendar 2026 More >>",
+   "url": "https://uppsc.up.nic.in/FooterPages/Upcoming-Exams",
+   "is_doc": false,
+   "type": "job",
+   "list_date": null,
+   "first_seen": "2026-12-20T19:56:55+00:00",
+   "last_seen": "2026-12-20T19:56:55+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://uppsc.up.nic.in",
+   "slug": "notice-regarding-advt-no-d-6-e-1-2025-medical-health-and-family-d90032",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "uppsc-d-e-medical-health-family-welfare-department-2025"
   }
  ]
 }

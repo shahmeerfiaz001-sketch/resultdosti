@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:23:13+00:00",
+ "updated": "2026-12-20T19:58:00+00:00",
  "exams": [
   {
    "key": "nta-ugc-net-december-be-21-december-2026",
@@ -18,6 +18,25 @@
     "notice"
    ],
    "latest": "2026-12-21"
+  },
+  {
+   "key": "uppsc-d-e-medical-health-family-welfare-department-2025",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "2412dc79be06",
+    "538693e9c0bb",
+    "d90032891afc"
+   ],
+   "year": 2025,
+   "name": "UPPSC Advt. No. D-6/E-1/2025, Medical Health and Family Welfare Department Uttar",
+   "slug": "uppsc-advt-no-d-6-e-1-2025-medical-health-and-family-welfare-department-uttar-6045b",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-20"
   },
   {
    "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
@@ -9089,24 +9108,6 @@
    "latest": "2026-11-04"
   },
   {
-   "key": "uppsc-d-e-medical-health-family-welfare-department-2025",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "2412dc79be06",
-    "538693e9c0bb"
-   ],
-   "year": 2025,
-   "name": "UPPSC Advt. No. D-6/E-1/2025, Medical Health and Family Welfare Department Uttar",
-   "slug": "uppsc-advt-no-d-6-e-1-2025-medical-health-and-family-welfare-department-uttar-6045b",
-   "types": [
-    "job"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
    "key": "uppsc-allnoticeadvert-hm-translate-2026",
    "source": "uppsc",
    "short": "UPPSC",
@@ -17171,8 +17172,7 @@
    "scope": "central",
    "items": [
     "ba8fb5f03a08",
-    "4eb749e620c7",
-    "b203dd8762b1"
+    "4eb749e620c7"
    ],
    "year": 2025,
    "name": "– CBSE Recruitment Examination April, 2025",
@@ -17198,23 +17198,6 @@
     "job"
    ],
    "latest": "2025-05-11"
-  },
-  {
-   "key": "cbse-cancellation-assisstant-secretary-assisstant-2025",
-   "source": "cbse",
-   "short": "CBSE",
-   "org": "Central Board of Secondary Education",
-   "scope": "central",
-   "items": [
-    "1528170fd522"
-   ],
-   "year": 2025,
-   "name": "CBSE Cancellation Notification for the post of Assisstant Secretary , Assisstant 2025",
-   "slug": "cbse-cancellation-notification-for-the-post-of-assisstant-secretary-assisstant-6119e",
-   "types": [
-    "notice"
-   ],
-   "latest": "2025-04-29"
   }
  ]
 }
