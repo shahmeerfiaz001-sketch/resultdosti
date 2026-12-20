@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:46:24+00:00",
+ "updated": "2026-12-20T07:58:44+00:00",
  "exams": [
   {
    "key": "nta-ugc-net-december-be-21-december-2026",
@@ -96,6 +96,23 @@
    "slug": "uppsc-district-information-slip-admit-card-for-advt-no-d-6-e-1-2026-chikitsa-028e5",
    "types": [
     "admit"
+   ],
+   "latest": "2026-12-20"
+  },
+  {
+   "key": "aiims-advt-186-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "8a2c2f0803fa"
+   ],
+   "year": 2026,
+   "name": "AIIMS No: 186/2026 Conduct of the Departmental Assessment for the Ph.D. Programme",
+   "slug": "aiims-no-186-2026-conduct-of-the-departmental-assessment-for-the-ph-d-programme-51864",
+   "types": [
+    "notice"
    ],
    "latest": "2026-12-20"
   },

@@ -1,6 +1,16 @@
 {
- "run": "2026-12-20T00:46:24+00:00",
+ "run": "2026-12-20T07:58:44+00:00",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "id": "8a2c2f0803fa",
+   "type": "notice",
+   "title": "Notice No: 186/2026 Conduct of the Departmental Assessment (Stage-III) for the Ph.D. Programme January 2027 Session in Offline Mode (Physical Mode)",
+   "short": "AIIMS",
+   "url": "https://resultdosti.in/notice/aiims-notice-no-186-2026-conduct-of-the-departmental-assessment-stage-8a2c2f/",
+   "last_date": null,
+   "jobposting": false
+  }
+ ],
  "closed": []
 }

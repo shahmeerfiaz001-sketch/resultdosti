@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:46:24+00:00",
+ "updated": "2026-12-20T07:58:44+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -50889,6 +50889,31 @@
    "tier": 1,
    "status": "info",
    "group": "ibps-crp-csa-xvi-2026"
+  },
+  {
+   "id": "8a2c2f0803fa",
+   "source": "aiims",
+   "org": "AIIMS Examinations",
+   "short": "AIIMS",
+   "scope": "central",
+   "title": "Notice No: 186/2026 Conduct of the Departmental Assessment (Stage-III) for the Ph.D. Programme January 2027 Session in Offline Mode (Physical Mode)",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1797748466587-667320779.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261220%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261220T075501Z&X-Amz-Expires=604800&X-Amz-Signature=d9b9b5896c6dc27de60aaf2338af3260766d9308fde7fce9ddc3726267bf1239&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-20T07:56:30+00:00",
+   "last_seen": "2026-12-20T07:56:30+00:00",
+   "advt": "186/2026",
+   "link_policy": "home_only",
+   "official_home": "https://aiimsexams.ac.in/landingpage/notice",
+   "slug": "aiims-notice-no-186-2026-conduct-of-the-departmental-assessment-stage-8a2c2f",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "aiims-advt-186-2026"
   }
  ]
 }
