@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-19T21:12:12+00:00",
+ "updated": "2026-12-20T00:46:24+00:00",
  "exams": [
+  {
+   "key": "nta-ugc-net-december-be-21-december-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "c8a995c44044",
+    "f60293396962"
+   ],
+   "year": 2026,
+   "name": "NTA Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026",
+   "slug": "nta-schedule-of-ugc-net-december-2026-examination-to-be-held-on-21-december-2026-f35ca",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-21"
+  },
   {
    "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
    "source": "uppsc",
@@ -185,24 +203,6 @@
    "types": [
     "admit",
     "result"
-   ],
-   "latest": "2026-12-19"
-  },
-  {
-   "key": "nta-ugc-net-december-be-21-december-2026",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "c8a995c44044",
-    "f60293396962"
-   ],
-   "year": 2026,
-   "name": "NTA Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026",
-   "slug": "nta-schedule-of-ugc-net-december-2026-examination-to-be-held-on-21-december-2026-f35ca",
-   "types": [
-    "notice"
    ],
    "latest": "2026-12-19"
   },
