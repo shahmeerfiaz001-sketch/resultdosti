@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:58:44+00:00",
+ "updated": "2026-12-20T14:23:13+00:00",
  "exams": [
   {
    "key": "nta-ugc-net-december-be-21-december-2026",
@@ -61,6 +61,24 @@
    "slug": "uppsc-advt-no-d-6-e-1-2025-directorate-of-ayurveda-uttar-pradesh-chikitsa-485fc",
    "types": [
     "job"
+   ],
+   "latest": "2026-12-20"
+  },
+  {
+   "key": "nta-common-management-admission-2027",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "95ce18be4691",
+    "ffe56207c949"
+   ],
+   "year": 2027,
+   "name": "NTA Inviting Online Applications for Common Management Admission Test -2027",
+   "slug": "nta-inviting-online-applications-for-common-management-admission-test-2027-18ac5",
+   "types": [
+    "admission"
    ],
    "latest": "2026-12-20"
   },
@@ -2526,23 +2544,6 @@
    "slug": "btsc-advt-no-20-2025-6793e",
    "types": [
     "notice"
-   ],
-   "latest": "2026-11-23"
-  },
-  {
-   "key": "nta-common-management-admission-2027",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "95ce18be4691"
-   ],
-   "year": 2027,
-   "name": "NTA Inviting Online Applications for Common Management Admission Test -2027",
-   "slug": "nta-inviting-online-applications-for-common-management-admission-test-2027-18ac5",
-   "types": [
-    "admission"
    ],
    "latest": "2026-11-23"
   },

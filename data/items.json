@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:58:44+00:00",
+ "updated": "2026-12-20T14:23:13+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -50475,7 +50475,7 @@
    "type": "job",
    "list_date": null,
    "first_seen": "2026-12-16T15:22:26+00:00",
-   "last_seen": "2026-12-18T05:03:41+00:00",
+   "last_seen": "2026-12-20T14:23:12+00:00",
    "advt": null,
    "link_policy": "deep",
    "official_home": "https://patnahighcourt.gov.in",
@@ -50914,6 +50914,31 @@
    "tier": 1,
    "status": "info",
    "group": "aiims-advt-186-2026"
+  },
+  {
+   "id": "ffe56207c949",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Extension of last date for submission of Online Applications for Common Management Admission Test (CMAT)-2027-reg.",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf",
+   "is_doc": true,
+   "type": "admission",
+   "list_date": null,
+   "first_seen": "2026-12-20T14:21:18+00:00",
+   "last_seen": "2026-12-20T14:21:18+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-extension-of-last-date-for-submission-of-online-applications-for-ffe562",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-common-management-admission-2027"
   }
  ]
 }
