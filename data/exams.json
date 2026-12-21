@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:58:00+00:00",
+ "updated": "2026-12-21T14:57:06+00:00",
  "exams": [
   {
    "key": "nta-ugc-net-december-be-21-december-2026",
@@ -14,6 +14,23 @@
    "year": 2026,
    "name": "NTA Schedule of UGC-NET December 2026 Examination to be held on 21 December 2026",
    "slug": "nta-schedule-of-ugc-net-december-2026-examination-to-be-held-on-21-december-2026-f35ca",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-21"
+  },
+  {
+   "key": "bceceb-doucment-verification-b-v-sc-b-f-sc-course-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "3306c2fe2e87"
+   ],
+   "year": 2026,
+   "name": "BCECEB Extension of Doucment Verification date for B.V.Sc & B.F.Sc Course for Special 2026",
+   "slug": "bceceb-extension-of-doucment-verification-date-for-b-v-sc-and-b-f-sc-course-for-572e5",
    "types": [
     "notice"
    ],
