@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:57:06+00:00",
+ "updated": "2026-12-21T22:58:41+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -50939,6 +50939,31 @@
    "tier": 1,
    "status": "info",
    "group": "bceceb-doucment-verification-b-v-sc-b-f-sc-course-2026"
+  },
+  {
+   "id": "b4bc692d51cf",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other Participating Universities / Institutions / Organizations / Autonomous Colleges – reg.",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+   "is_doc": true,
+   "type": "admission",
+   "list_date": null,
+   "first_seen": "2026-12-21T22:56:33+00:00",
+   "last_seen": "2026-12-21T22:56:33+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-inviting-online-application-forms-for-the-common-university-b4bc69",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-common-university-entrance-cuet-admission-2027"
   }
  ]
 }
