@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:34:12+00:00",
+ "updated": "2026-12-22T15:48:30+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -51003,6 +51003,79 @@
    "tier": 1,
    "status": "info",
    "group": "aiims-descriptive-scientists-at-aiims-delhi-2026"
+  },
+  {
+   "id": "46e7b1ec3f33",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "(Apply Online from 22.12.2026 TO 11.01.2027) - ADVERTISEMENT English",
+   "url": "https://sbi.bank.in/documents/77530/57941334/22122026_DRAFT+ADVT+_SCO+_37.pdf/56b7f3dc-3371-9845-cd5b-1315ed4ba13b?t=1797933817281",
+   "is_doc": false,
+   "type": "job",
+   "list_date": "2026-12-22",
+   "first_seen": "2026-12-22T15:46:20+00:00",
+   "last_seen": "2026-12-22T15:46:20+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-apply-online-from-22-12-2026-to-11-01-2027-advertisement-english-46e7b1",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info"
+  },
+  {
+   "id": "b710a739c654",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "(Apply Online from 22.12.2026 TO 11.01.2027) - APPLY ONLINE (22.12.2026 TO",
+   "url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-37/apply",
+   "is_doc": false,
+   "type": "job",
+   "list_date": "2026-12-22",
+   "first_seen": "2026-12-22T15:46:20+00:00",
+   "last_seen": "2026-12-22T15:46:20+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-apply-online-from-22-12-2026-to-11-01-2027-apply-online-22-12-b710a7",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info"
+  },
+  {
+   "id": "e851d1dd2b23",
+   "source": "aiims",
+   "org": "AIIMS Examinations",
+   "short": "AIIMS",
+   "scope": "central",
+   "title": "Notice: Limited Departmental Competitive Examination / Screening Test for various posts at AIIMS, Delhi – Schedule of Examination – reg.",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1797486439423-219871944.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261222%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T154229Z&X-Amz-Expires=604800&X-Amz-Signature=7de07a5bf0a23edd5c7f892e266b8fb8ad7091b7a58c824a0abce7f931dad557&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-22T15:47:14+00:00",
+   "last_seen": "2026-12-22T15:47:14+00:00",
+   "advt": null,
+   "link_policy": "home_only",
+   "official_home": "https://aiimsexams.ac.in/landingpage/notice",
+   "slug": "notice-limited-departmental-competitive-examination-screening-test-e851d1",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "aiims-limited-departmental-competitive-screening-2026"
   }
  ]
 }

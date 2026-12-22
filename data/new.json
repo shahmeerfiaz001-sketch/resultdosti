@@ -1,13 +1,31 @@
 {
- "run": "2026-12-22T06:34:12+00:00",
+ "run": "2026-12-22T15:48:30+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "3c16c0879128",
+   "id": "46e7b1ec3f33",
    "type": "job",
-   "title": "Schedule of Descriptive Written Test (DWT) (Stage-III) Recruitment Examination for Scientists at AIIMS, Delhi (RESA) 2026.",
+   "title": "(Apply Online from 22.12.2026 TO 11.01.2027) - ADVERTISEMENT English",
+   "short": "SBI",
+   "url": "https://resultdosti.in/job/sbi-apply-online-from-22-12-2026-to-11-01-2027-advertisement-english-46e7b1/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "b710a739c654",
+   "type": "job",
+   "title": "(Apply Online from 22.12.2026 TO 11.01.2027) - APPLY ONLINE (22.12.2026 TO",
+   "short": "SBI",
+   "url": "https://resultdosti.in/job/sbi-apply-online-from-22-12-2026-to-11-01-2027-apply-online-22-12-b710a7/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "e851d1dd2b23",
+   "type": "notice",
+   "title": "Notice: Limited Departmental Competitive Examination / Screening Test for various posts at AIIMS, Delhi – Schedule of Examination – reg.",
    "short": "AIIMS",
-   "url": "https://resultdosti.in/job/schedule-of-descriptive-written-test-dwt-stage-iii-recruitment-3c16c0/",
+   "url": "https://resultdosti.in/notice/notice-limited-departmental-competitive-examination-screening-test-e851d1/",
    "last_date": null,
    "jobposting": false
   }

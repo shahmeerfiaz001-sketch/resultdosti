@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:34:12+00:00",
+ "updated": "2026-12-22T15:48:30+00:00",
  "exams": [
   {
    "key": "aiims-descriptive-scientists-at-aiims-delhi-2026",
@@ -15,6 +15,23 @@
    "slug": "aiims-schedule-of-descriptive-written-test-recruitment-examination-for-12978",
    "types": [
     "job"
+   ],
+   "latest": "2026-12-22"
+  },
+  {
+   "key": "aiims-limited-departmental-competitive-screening-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "e851d1dd2b23"
+   ],
+   "year": 2026,
+   "name": "AIIMS Limited Departmental Competitive Examination / Screening Test for various posts 2026",
+   "slug": "aiims-limited-departmental-competitive-examination-screening-test-for-various-be3c9",
+   "types": [
+    "notice"
    ],
    "latest": "2026-12-22"
   },
