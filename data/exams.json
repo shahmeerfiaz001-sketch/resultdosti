@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-21T22:58:41+00:00",
+ "updated": "2026-12-22T06:34:12+00:00",
  "exams": [
+  {
+   "key": "aiims-descriptive-scientists-at-aiims-delhi-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "3c16c0879128"
+   ],
+   "year": 2026,
+   "name": "AIIMS Schedule of Descriptive Written Test Recruitment Examination for Scientists at 2026",
+   "slug": "aiims-schedule-of-descriptive-written-test-recruitment-examination-for-12978",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-22"
+  },
   {
    "key": "nta-ugc-net-december-be-21-december-2026",
    "source": "nta",
