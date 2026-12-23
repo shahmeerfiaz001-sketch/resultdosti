@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-22T15:48:30+00:00",
+ "updated": "2026-12-23T08:45:42+00:00",
  "exams": [
+  {
+   "key": "ibps-rcf-operator-trainee-registration-23-dec-26-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "87fe2b28245e"
+   ],
+   "year": 2026,
+   "name": "IBPS RCF Recruitment of Operator Trainee Registration From 23-Dec-26 2026",
+   "slug": "ibps-rcf-recruitment-of-operator-trainee-registration-from-23-dec-26-2026-f7fec",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "key": "ibps-nabard-assistant-manager-registration-23-dec-26-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "6a9bd6e24115"
+   ],
+   "year": 2026,
+   "name": "IBPS NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26 2026",
+   "slug": "ibps-nabard-recruitment-to-the-post-of-assistant-manager-registration-from-23-dbb78",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "key": "ibps-ippbl-junior-associate-assistant-manager-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "fa6084a37e09"
+   ],
+   "year": 2026,
+   "name": "IBPS IPPBL Recruitment of Junior Associate and Assistant Manager Registration From 2026",
+   "slug": "ibps-ippbl-recruitment-of-junior-associate-and-assistant-manager-registration-20c77",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "key": "ibps-rcf-posts-registration-19-dec-26-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "045fc2a7fe02"
+   ],
+   "year": 2026,
+   "name": "IBPS RCF Recruitment of Various Posts Registration From 19-Dec-26 2026",
+   "slug": "ibps-rcf-recruitment-of-various-posts-registration-from-19-dec-26-2026-646a0",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "key": "ibps-bom-generalist-officers-scale-registration-16-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "50b0c02b5f5f"
+   ],
+   "year": 2026,
+   "name": "IBPS BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26 2026",
+   "slug": "ibps-bom-recruitment-of-generalist-officers-in-scale-ii-registration-from-16-b0202",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "key": "bpsc-integrated-72nd-combined-competitive-2026",
+   "source": "bpsc",
+   "short": "BPSC",
+   "org": "Bihar Public Service Commission",
+   "scope": "bihar",
+   "items": [
+    "2726114005e2"
+   ],
+   "year": 2026,
+   "name": "BPSC Integrated 72nd Combined Competitive Examination. 2026",
+   "slug": "bpsc-integrated-72nd-combined-competitive-examination-2026-b4b3c",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-23"
+  },
   {
    "key": "aiims-descriptive-scientists-at-aiims-delhi-2026",
    "source": "aiims",
