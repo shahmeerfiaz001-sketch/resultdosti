@@ -1,67 +1,31 @@
 {
- "run": "2026-12-23T08:45:42+00:00",
+ "run": "2026-12-23T17:13:35+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "87fe2b28245e",
-   "type": "job",
-   "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
-   "short": "IBPS",
-   "url": "https://resultdosti.in/job/ibps-rcf-recruitment-of-operator-chemical-trainee-registration-from-87fe2b/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "6a9bd6e24115",
-   "type": "job",
-   "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
-   "short": "IBPS",
-   "url": "https://resultdosti.in/job/ibps-nabard-recruitment-to-the-post-of-assistant-manager-registration-6a9bd6/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "fa6084a37e09",
-   "type": "job",
-   "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
-   "short": "IBPS",
-   "url": "https://resultdosti.in/job/ibps-ippbl-recruitment-of-junior-associate-no-scale-and-assistant-fa6084/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "045fc2a7fe02",
-   "type": "job",
-   "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
-   "short": "IBPS",
-   "url": "https://resultdosti.in/job/ibps-rcf-recruitment-of-various-posts-registration-from-19-dec-26-045fc2/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "50b0c02b5f5f",
-   "type": "job",
-   "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
-   "short": "IBPS",
-   "url": "https://resultdosti.in/job/ibps-bom-recruitment-of-generalist-officers-in-scale-ii-registration-50b0c0/",
-   "last_date": null,
-   "jobposting": false
-  },
-  {
-   "id": "22d27b967f23",
+   "id": "8aa556d75285",
    "type": "notice",
-   "title": "(Online Registration Extended till 30.12.2026) - CORRIGENDUM",
-   "short": "SBI",
-   "url": "https://resultdosti.in/notice/sbi-online-registration-extended-till-30-12-2026-corrigendum-22d27b/",
+   "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+   "short": "IBPS",
+   "url": "https://resultdosti.in/notice/ibps-corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi-8aa556/",
    "last_date": null,
    "jobposting": false
   },
   {
-   "id": "2726114005e2",
+   "id": "b6ca070ad0b1",
+   "type": "job",
+   "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+   "short": "IBPS",
+   "url": "https://resultdosti.in/job/ibps-updated-vacancies-as-on-23-12-2026-for-common-recruitment-b6ca07/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "09c0af0955cf",
    "type": "notice",
-   "title": "Important Notice: Integrated 72nd Combined (Preliminary) Competitive Examination.",
-   "short": "BPSC",
-   "url": "https://resultdosti.in/notice/bpsc-important-notice-integrated-72nd-combined-preliminary-272611/",
+   "title": "Notice Regarding Extension of the Last Date for Advt. No. A-6/E-1/2026: U.p. Judicial Service Civil Judge (Junior Division) EXAMINATION-2026",
+   "short": "UPPSC",
+   "url": "https://resultdosti.in/notice/uppsc-notice-regarding-extension-of-the-last-date-for-advt-no-a-6-e-1-09c0af/",
    "last_date": null,
    "jobposting": false
   }

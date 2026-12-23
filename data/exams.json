@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:45:42+00:00",
+ "updated": "2026-12-23T17:13:35+00:00",
  "exams": [
   {
    "key": "ibps-rcf-operator-trainee-registration-23-dec-26-2026",
@@ -98,6 +98,57 @@
    "year": 2026,
    "name": "BPSC Integrated 72nd Combined Competitive Examination. 2026",
    "slug": "bpsc-integrated-72nd-combined-competitive-examination-2026-b4b3c",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "key": "ibps-connection-crp-csa-xvi-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "8aa556d75285"
+   ],
+   "year": 2026,
+   "name": "IBPS Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+   "slug": "ibps-corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi-2ed83",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "key": "ibps-updated-as-common-process-crp-csa-xvi-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "b6ca070ad0b1"
+   ],
+   "year": 2026,
+   "name": "IBPS Updated Vacancies as on 23.12.2026 for Common Recruitment Process for",
+   "slug": "ibps-updated-vacancies-as-on-23-12-2026-for-common-recruitment-process-for-6850d",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-23"
+  },
+  {
+   "key": "uppsc-a-e-u-p-judicial-service-civil-judge-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "09c0af0955cf"
+   ],
+   "year": 2026,
+   "name": "UPPSC Extension of the Last Date for Advt. No. A-6/E-1/2026: U.p. Judicial Service",
+   "slug": "uppsc-extension-of-the-last-date-for-advt-no-a-6-e-1-2026-u-p-judicial-service-feef7",
    "types": [
     "notice"
    ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:45:42+00:00",
+ "updated": "2026-12-23T17:13:35+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -51250,6 +51250,90 @@
    "tier": 1,
    "status": "info",
    "group": "bpsc-integrated-72nd-combined-competitive-2026"
+  },
+  {
+   "id": "8aa556d75285",
+   "source": "ibps",
+   "org": "Institute of Banking Personnel Selection",
+   "short": "IBPS",
+   "scope": "central",
+   "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+   "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": "2026-12-23",
+   "first_seen": "2026-12-23T17:11:17+00:00",
+   "last_seen": "2026-12-23T17:11:17+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://www.ibps.in",
+   "slug": "ibps-corrigendum-dated-23-12-2026-in-connection-with-crp-csa-xvi-8aa556",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ibps-connection-crp-csa-xvi-2026"
+  },
+  {
+   "id": "b6ca070ad0b1",
+   "source": "ibps",
+   "org": "Institute of Banking Personnel Selection",
+   "short": "IBPS",
+   "scope": "central",
+   "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+   "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+   "is_doc": true,
+   "type": "job",
+   "list_date": "2026-12-23",
+   "first_seen": "2026-12-23T17:11:17+00:00",
+   "last_seen": "2026-12-23T17:11:17+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://www.ibps.in",
+   "slug": "ibps-updated-vacancies-as-on-23-12-2026-for-common-recruitment-b6ca07",
+   "details": {
+    "fields": {},
+    "pdf_quality": {
+     "chars": 13807,
+     "latin": 0.377,
+     "devanagari": 0.0,
+     "legacy_suspect": false,
+     "scanned_suspect": false
+    },
+    "parsed_at": "2026-12-23T17:13:35+00:00",
+    "pdf_error": null,
+    "attempts": 1
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ibps-updated-as-common-process-crp-csa-xvi-2026"
+  },
+  {
+   "id": "09c0af0955cf",
+   "source": "uppsc",
+   "org": "Uttar Pradesh Public Service Commission",
+   "short": "UPPSC",
+   "scope": "up",
+   "title": "Notice Regarding Extension of the Last Date for Advt. No. A-6/E-1/2026: U.p. Judicial Service Civil Judge (Junior Division) EXAMINATION-2026",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-23T17:12:30+00:00",
+   "last_seen": "2026-12-23T17:12:30+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://uppsc.up.nic.in",
+   "slug": "uppsc-notice-regarding-extension-of-the-last-date-for-advt-no-a-6-e-1-09c0af",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "uppsc-a-e-u-p-judicial-service-civil-judge-2026"
   }
  ]
 }
