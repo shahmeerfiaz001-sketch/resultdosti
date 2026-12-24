@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:42:57+00:00",
+ "updated": "2026-12-24T19:56:38+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
@@ -186,6 +186,40 @@
    "slug": "patna-hc-sri-aditya-pandey-district-and-additional-sessions-judge-sheohar-1ba97",
    "types": [
     "notice"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "ibps-canara-bank-engagement-internal-ombudsman-chief-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "f9ee4c9e7e98"
+   ],
+   "year": 2026,
+   "name": "IBPS Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital 2026",
+   "slug": "ibps-canara-bank-engagement-to-the-posts-of-internal-ombudsman-and-chief-bb9c9",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "ibps-rcf-officer-e1-grade-registration-24-dec-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "265e5ba5c630"
+   ],
+   "year": 2026,
+   "name": "IBPS RCF Recruitment for the post of Officer E1 Grade Registration From 24-Dec-2026",
+   "slug": "ibps-rcf-recruitment-for-the-post-of-officer-e1-grade-registration-from-24-dec-8d40b",
+   "types": [
+    "job"
    ],
    "latest": "2026-12-24"
   },

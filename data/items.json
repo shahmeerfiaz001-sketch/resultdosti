@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:42:57+00:00",
+ "updated": "2026-12-24T19:56:38+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -51685,6 +51685,56 @@
    "archive": true,
    "status": "info",
    "group": "patnahc-sri-aditya-pandey-district-additional-sessions-2026"
+  },
+  {
+   "id": "f9ee4c9e7e98",
+   "source": "ibps",
+   "org": "Institute of Banking Personnel Selection",
+   "short": "IBPS",
+   "scope": "central",
+   "title": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/cabocdonov26/",
+   "is_doc": false,
+   "type": "job",
+   "list_date": "2026-12-24",
+   "first_seen": "2026-12-24T19:54:27+00:00",
+   "last_seen": "2026-12-24T19:54:27+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://www.ibps.in",
+   "slug": "ibps-canara-bank-engagement-to-the-posts-of-internal-ombudsman-and-f9ee4c",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ibps-canara-bank-engagement-internal-ombudsman-chief-2026"
+  },
+  {
+   "id": "265e5ba5c630",
+   "source": "ibps",
+   "org": "Institute of Banking Personnel Selection",
+   "short": "IBPS",
+   "scope": "central",
+   "title": "RCF Recruitment for the post of Officer (Finance) E1 Grade Registration From 24-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/rcffodec26/",
+   "is_doc": false,
+   "type": "job",
+   "list_date": "2026-12-24",
+   "first_seen": "2026-12-24T19:54:27+00:00",
+   "last_seen": "2026-12-24T19:54:27+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://www.ibps.in",
+   "slug": "ibps-rcf-recruitment-for-the-post-of-officer-finance-e1-grade-265e5b",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "ibps-rcf-officer-e1-grade-registration-24-dec-2026"
   }
  ]
 }
