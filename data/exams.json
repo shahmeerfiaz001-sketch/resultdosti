@@ -1,6 +1,194 @@
 {
- "updated": "2026-12-23T17:13:35+00:00",
+ "updated": "2026-12-24T13:42:57+00:00",
  "exams": [
+  {
+   "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "bc761dde702f",
+    "e624da6b4e79",
+    "a2a9b3e5ee89",
+    "06e02c5b8f3f",
+    "7c28caa8daf3",
+    "4def4d5e25af",
+    "4ab55bf9394b",
+    "b051a3b1430d",
+    "1c6486deaa44",
+    "f69c80383f2c"
+   ],
+   "year": 2026,
+   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. , Assistant",
+   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-assistant-9eb6b",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "bceceb-stray-round-counselling-pgmac-unani-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "2ec0a1a4587e",
+    "430d655372c5",
+    "8f30cc14dd1f",
+    "1a8b45ce31b5"
+   ],
+   "year": 2026,
+   "name": "BCECEB Schedule of Stray Vacancy Round-I Counselling of PGMAC[UNANI]-2026 -2026/21",
+   "slug": "bceceb-schedule-of-stray-vacancy-round-i-counselling-of-pgmac-unani-2026-2026-21-8bc9e",
+   "types": [
+    "admission"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "bceceb-stray-round-counselling-pgmac-ayurveda-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "2f7c8b7287a3",
+    "3debad774e39",
+    "82cd180497d7",
+    "dfe886fcec9c"
+   ],
+   "year": 2026,
+   "name": "BCECEB Schedule of Stray Vacancy Round-I Counselling of PGMAC[AYURVEDA]-2026 -2026/19",
+   "slug": "bceceb-schedule-of-stray-vacancy-round-i-counselling-of-pgmac-ayurveda-2026-fdcc2",
+   "types": [
+    "admission"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "bceceb-stray-round-counselling-pgmac-homeopath-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "017f435212a7",
+    "a6bbcfc11f9c",
+    "6ef543385362",
+    "f8c67aedc570"
+   ],
+   "year": 2026,
+   "name": "BCECEB Schedule of Stray Vacancy Round-I Counselling of PGMAC[HOMEOPATH]-2026 -2026/17",
+   "slug": "bceceb-schedule-of-stray-vacancy-round-i-counselling-of-pgmac-homeopath-2026-6b8de",
+   "types": [
+    "admission"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "ibps-connection-crp-po-mts-xvi-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "b5f8e3039486"
+   ],
+   "year": 2026,
+   "name": "IBPS Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+   "slug": "ibps-corrigendum-dated-24-12-2026-in-connection-with-crp-po-mts-xvi-b1eca",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "ibps-connection-crp-spl-xvi-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "4aed214f94ea"
+   ],
+   "year": 2026,
+   "name": "IBPS Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
+   "slug": "ibps-corrigendum-dated-24-12-2026-in-connection-with-crp-spl-xvi-d00b2",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "rbi-assistant-reserve-bank-india-panel-year-display-2025",
+   "source": "rbi",
+   "short": "RBI",
+   "org": "Reserve Bank of India Opportunities",
+   "scope": "central",
+   "items": [
+    "653c70d3a310"
+   ],
+   "year": 2025,
+   "name": "RBI Recruitment for the Post of Assistant in Reserve Bank of India – Panel Year 2025",
+   "slug": "rbi-recruitment-for-the-post-of-assistant-in-reserve-bank-of-india-panel-year-31de8",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "aiims-advt-191-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "193b3614a2af"
+   ],
+   "year": 2026,
+   "name": "AIIMS No-191/2026: Regarding time, date & Venue for the Departmental Assessment in",
+   "slug": "aiims-no-191-2026-regarding-time-date-and-venue-for-the-departmental-assessment-8c72c",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "bceceb-regaring-assistant-manager-assistant-account-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "de7c36728f79"
+   ],
+   "year": 2026,
+   "name": "BCECEB Corrigendum Regaring Examination for the post of Assistant Manager/Assistant 2026",
+   "slug": "bceceb-corrigendum-regaring-examination-for-the-post-of-assistant-manager-c5616",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-24"
+  },
+  {
+   "key": "patnahc-sri-aditya-pandey-district-additional-sessions-2026",
+   "source": "patnahc",
+   "short": "Patna HC",
+   "org": "Patna High Court",
+   "scope": "bihar",
+   "items": [
+    "70437fedc8bc"
+   ],
+   "year": 2026,
+   "name": "Patna HC Sri Aditya Pandey, District & Additional Sessions Judge, Sheohar regarding 2026",
+   "slug": "patna-hc-sri-aditya-pandey-district-and-additional-sessions-judge-sheohar-1ba97",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-24"
+  },
   {
    "key": "ibps-rcf-operator-trainee-registration-23-dec-26-2026",
    "source": "ibps",
@@ -825,31 +1013,6 @@
    "latest": "2026-12-16"
   },
   {
-   "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "bc761dde702f",
-    "e624da6b4e79",
-    "a2a9b3e5ee89",
-    "06e02c5b8f3f",
-    "7c28caa8daf3",
-    "4def4d5e25af",
-    "4ab55bf9394b",
-    "b051a3b1430d",
-    "1c6486deaa44"
-   ],
-   "year": 2026,
-   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. , Assistant",
-   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-assistant-9eb6b",
-   "types": [
-    "result"
-   ],
-   "latest": "2026-12-16"
-  },
-  {
    "key": "uppsc-d-e-department-medical-education-department-u-p-2026",
    "source": "uppsc",
    "short": "UPPSC",
@@ -1009,60 +1172,6 @@
    "slug": "ssc-annual-departmental-typing-and-amp-stenographer-skill-test-examination-2026-4a253",
    "types": [
     "notice"
-   ],
-   "latest": "2026-12-15"
-  },
-  {
-   "key": "bceceb-stray-round-counselling-pgmac-unani-2026",
-   "source": "bceceb",
-   "short": "BCECEB",
-   "org": "Bihar Combined Entrance Competitive Examination Board",
-   "scope": "bihar",
-   "items": [
-    "2ec0a1a4587e",
-    "430d655372c5"
-   ],
-   "year": 2026,
-   "name": "BCECEB Schedule of Stray Vacancy Round-I Counselling of PGMAC[UNANI]-2026 -2026/21",
-   "slug": "bceceb-schedule-of-stray-vacancy-round-i-counselling-of-pgmac-unani-2026-2026-21-8bc9e",
-   "types": [
-    "admission"
-   ],
-   "latest": "2026-12-15"
-  },
-  {
-   "key": "bceceb-stray-round-counselling-pgmac-ayurveda-2026",
-   "source": "bceceb",
-   "short": "BCECEB",
-   "org": "Bihar Combined Entrance Competitive Examination Board",
-   "scope": "bihar",
-   "items": [
-    "2f7c8b7287a3",
-    "3debad774e39"
-   ],
-   "year": 2026,
-   "name": "BCECEB Schedule of Stray Vacancy Round-I Counselling of PGMAC[AYURVEDA]-2026 -2026/19",
-   "slug": "bceceb-schedule-of-stray-vacancy-round-i-counselling-of-pgmac-ayurveda-2026-fdcc2",
-   "types": [
-    "admission"
-   ],
-   "latest": "2026-12-15"
-  },
-  {
-   "key": "bceceb-stray-round-counselling-pgmac-homeopath-2026",
-   "source": "bceceb",
-   "short": "BCECEB",
-   "org": "Bihar Combined Entrance Competitive Examination Board",
-   "scope": "bihar",
-   "items": [
-    "017f435212a7",
-    "a6bbcfc11f9c"
-   ],
-   "year": 2026,
-   "name": "BCECEB Schedule of Stray Vacancy Round-I Counselling of PGMAC[HOMEOPATH]-2026 -2026/17",
-   "slug": "bceceb-schedule-of-stray-vacancy-round-i-counselling-of-pgmac-homeopath-2026-6b8de",
-   "types": [
-    "admission"
    ],
    "latest": "2026-12-15"
   },
@@ -1322,6 +1431,31 @@
     "notice"
    ],
    "latest": "2026-12-11"
+  },
+  {
+   "key": "sbi-hindi-english-2026",
+   "source": "sbi",
+   "short": "SBI",
+   "org": "State Bank of India Careers",
+   "scope": "central",
+   "items": [
+    "8dc365da69d9",
+    "69dc9e7a8538",
+    "b0e873c2a7d6",
+    "c447ae3d8478",
+    "8a78ad70d911",
+    "62ee61def58a",
+    "10260ba720f0",
+    "02283683fdc7"
+   ],
+   "year": 2026,
+   "name": "SBI ADVERTISEMENT Hindi/ English 2026",
+   "slug": "sbi-advertisement-hindi-english-2026-ca904",
+   "types": [
+    "job",
+    "notice"
+   ],
+   "latest": "2026-12-10"
   },
   {
    "key": "upprpb-0-0-2026",
@@ -2877,30 +3011,6 @@
    "slug": "nta-advance-city-intimation-slip-for-the-candidates-of-study-webs-of-active-2026-db1e4",
    "types": [
     "admit"
-   ],
-   "latest": "2026-11-20"
-  },
-  {
-   "key": "sbi-hindi-english-2026",
-   "source": "sbi",
-   "short": "SBI",
-   "org": "State Bank of India Careers",
-   "scope": "central",
-   "items": [
-    "8dc365da69d9",
-    "69dc9e7a8538",
-    "b0e873c2a7d6",
-    "c447ae3d8478",
-    "8a78ad70d911",
-    "62ee61def58a",
-    "10260ba720f0"
-   ],
-   "year": 2026,
-   "name": "SBI ADVERTISEMENT Hindi/ English 2026",
-   "slug": "sbi-advertisement-hindi-english-2026-ca904",
-   "types": [
-    "job",
-    "notice"
    ],
    "latest": "2026-11-20"
   },
