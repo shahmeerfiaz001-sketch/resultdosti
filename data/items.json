@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:05:21+00:00",
+ "updated": "2026-12-25T13:33:15+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -51735,6 +51735,30 @@
    "tier": 1,
    "status": "info",
    "group": "ibps-rcf-officer-e1-grade-registration-24-dec-2026"
+  },
+  {
+   "id": "740c6b5a41b9",
+   "source": "uppsc",
+   "org": "Uttar Pradesh Public Service Commission",
+   "short": "UPPSC",
+   "scope": "up",
+   "title": "General Notice - Corrigendum",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdU1rAfXJ9TC9",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-25T13:32:20+00:00",
+   "last_seen": "2026-12-25T13:32:20+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://uppsc.up.nic.in",
+   "slug": "uppsc-general-notice-corrigendum-740c6b",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info"
   }
  ]
 }
