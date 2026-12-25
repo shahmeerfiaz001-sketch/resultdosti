@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-24T19:56:38+00:00",
+ "updated": "2026-12-25T00:05:21+00:00",
  "exams": [
+  {
+   "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "b4f944a6a189",
+    "7e00cef99008",
+    "ff0b8d11cfce",
+    "bc07c667f32f",
+    "25bcb7190a00",
+    "74283e66a0e1",
+    "74e15a870aae",
+    "b2efe3e74b6f",
+    "c7b2efc4c0e2",
+    "300da65d66b8",
+    "7d001f983ca7"
+   ],
+   "year": 2026,
+   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. /professor",
+   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-professor-c7b96",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-26"
+  },
   {
    "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
    "source": "uppsc",
@@ -25,7 +52,24 @@
    "types": [
     "result"
    ],
-   "latest": "2026-12-24"
+   "latest": "2026-12-26"
+  },
+  {
+   "key": "uppsc-d-e-planning-department-uttar-pradesh-joint-2025",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "89821a25ad7e"
+   ],
+   "year": 2025,
+   "name": "UPPSC Result of Advt. NO:-D-5/E-1/2025, Planning Department Uttar Pradesh / Joint",
+   "slug": "uppsc-result-of-advt-no-d-5-e-1-2025-planning-department-uttar-pradesh-joint-9f996",
+   "types": [
+    "result"
+   ],
+   "latest": "2026-12-26"
   },
   {
    "key": "bceceb-stray-round-counselling-pgmac-unani-2026",
@@ -478,33 +522,6 @@
    "slug": "uppsc-advt-no-d-6-e-1-2025-medical-health-and-family-welfare-department-uttar-6045b",
    "types": [
     "job"
-   ],
-   "latest": "2026-12-20"
-  },
-  {
-   "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "b4f944a6a189",
-    "7e00cef99008",
-    "ff0b8d11cfce",
-    "bc07c667f32f",
-    "25bcb7190a00",
-    "74283e66a0e1",
-    "74e15a870aae",
-    "b2efe3e74b6f",
-    "c7b2efc4c0e2",
-    "300da65d66b8",
-    "7d001f983ca7"
-   ],
-   "year": 2026,
-   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. /professor",
-   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-professor-c7b96",
-   "types": [
-    "result"
    ],
    "latest": "2026-12-20"
   },
@@ -2675,23 +2692,6 @@
    "slug": "patna-hc-with-regard-to-filling-up-of-the-vacancies-in-the-cadre-of-district-b48d2",
    "types": [
     "job"
-   ],
-   "latest": "2026-11-26"
-  },
-  {
-   "key": "uppsc-d-e-planning-department-uttar-pradesh-joint-2025",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "89821a25ad7e"
-   ],
-   "year": 2025,
-   "name": "UPPSC Result of Advt. NO:-D-5/E-1/2025, Planning Department Uttar Pradesh / Joint",
-   "slug": "uppsc-result-of-advt-no-d-5-e-1-2025-planning-department-uttar-pradesh-joint-9f996",
-   "types": [
-    "result"
    ],
    "latest": "2026-11-26"
   },
