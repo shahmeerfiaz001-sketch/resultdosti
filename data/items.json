@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:41:18+00:00",
+ "updated": "2026-12-26T12:53:08+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -51759,6 +51759,31 @@
    },
    "tier": 1,
    "status": "info"
+  },
+  {
+   "id": "0b05799daf6c",
+   "source": "cisf",
+   "org": "CISF Recruitment",
+   "short": "CISF",
+   "scope": "central",
+   "title": "एनएसजी कमांडो रूपांतरण पाठ्यक्रम",
+   "url": "https://cisf.mha.gov.in/cisf_dbim_hindi/assets/pdfs/2026/12/nsg_depu.pdf",
+   "is_doc": true,
+   "type": "syllabus",
+   "list_date": "2026-12-01",
+   "first_seen": "2026-12-26T12:51:10+00:00",
+   "last_seen": "2026-12-26T12:51:10+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://cisf.mha.gov.in",
+   "slug": "cisf-0b0579",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "cisf-notice-2026"
   }
  ]
 }
