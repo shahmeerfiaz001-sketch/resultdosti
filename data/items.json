@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:53:08+00:00",
+ "updated": "2026-12-26T18:48:56+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -28454,31 +28454,6 @@
    "link_policy": "deep",
    "official_home": "https://shs.bihar.gov.in",
    "slug": "shs-bihar-important-notice-related-to-cbt-against-advt-no-02-2025-318d5c",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "shsbihar-advt-02-2025"
-  },
-  {
-   "id": "4656ed8c77a4",
-   "source": "shsbihar",
-   "org": "State Health Society Bihar",
-   "short": "SHS Bihar",
-   "scope": "bihar",
-   "title": "Applications invited for the post of recruitment of Community Health Oflicer (on contractual basis) at Health & Wellness Centre (Health Sub Centre) under National Health Mission against Advt. No. 02/2025 - Syllabus",
-   "url": "https://shs.bihar.gov.in/shs/advertisement/1746432537.pdf",
-   "is_doc": true,
-   "type": "syllabus",
-   "list_date": "2025-05-05",
-   "first_seen": "2026-11-04T17:38:00+00:00",
-   "last_seen": "2026-12-26T05:41:06+00:00",
-   "advt": "02/2025",
-   "link_policy": "deep",
-   "official_home": "https://shs.bihar.gov.in",
-   "slug": "shs-bihar-applications-invited-for-the-post-of-recruitment-of-4656ed",
    "details": {
     "fields": {},
     "parsed_at": null

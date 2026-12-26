@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:53:08+00:00",
+ "updated": "2026-12-26T18:48:56+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
@@ -10362,7 +10362,6 @@
     "fc0f806152b2",
     "3bf7457af067",
     "318d5ca01f49",
-    "4656ed8c77a4",
     "e5eb97c89ce1"
    ],
    "year": 2025,
@@ -10371,8 +10370,7 @@
    "types": [
     "answer",
     "job",
-    "notice",
-    "syllabus"
+    "notice"
    ],
    "latest": "2026-11-04"
   },
