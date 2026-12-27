@@ -1,13 +1,22 @@
 {
- "run": "2026-12-27T13:03:07+00:00",
+ "run": "2026-12-27T18:50:45+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "416c5a0fe8b4",
-   "type": "answer",
-   "title": "Display of Provisional Answer Key(s) and question Paper with recorded Responses for inviting challenges to the Provisional Answer Key(s) of UGC-NET December 2026 Exam",
+   "id": "7b079583b5f1",
+   "type": "admit",
+   "title": "Advance City Intimation Slip for the Candidates of Course Code IMB26_MG250 – SWAYAM July 2026 Semester Examination – reg",
    "short": "NTA",
-   "url": "https://resultdosti.in/answer-key/nta-display-of-provisional-answer-key-s-and-question-paper-with-416c5a/",
+   "url": "https://resultdosti.in/admit-card/nta-advance-city-intimation-slip-for-the-candidates-of-course-code-7b0795/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "14152180ed8f",
+   "type": "result",
+   "title": "Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. (Allopathy), Assistant Professor Anesthesiology, S-08/45 13 Dec 2027 Result of Advt. No. D-1/E-1/2026,MEDICAL Education Department U.p. (ALLOPATHY)/ASSISTANT Professor Emergency Medicine, S-08",
+   "short": "UPPSC",
+   "url": "https://resultdosti.in/result/uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-141521/",
    "last_date": null,
    "jobposting": false
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:03:07+00:00",
+ "updated": "2026-12-27T18:50:45+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -51784,6 +51784,56 @@
    "tier": 1,
    "status": "info",
    "group": "nta-display-question-recorded-responses-challenges-2026"
+  },
+  {
+   "id": "7b079583b5f1",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Advance City Intimation Slip for the Candidates of Course Code IMB26_MG250 – SWAYAM July 2026 Semester Examination – reg",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261227220512.pdf",
+   "is_doc": true,
+   "type": "admit",
+   "list_date": null,
+   "first_seen": "2026-12-27T18:48:26+00:00",
+   "last_seen": "2026-12-27T18:48:26+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-advance-city-intimation-slip-for-the-candidates-of-course-code-7b0795",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-advance-course-code-imb26-mg250-swayam-july-2026"
+  },
+  {
+   "id": "14152180ed8f",
+   "source": "uppsc",
+   "org": "Uttar Pradesh Public Service Commission",
+   "short": "UPPSC",
+   "scope": "up",
+   "title": "Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. (Allopathy), Assistant Professor Anesthesiology, S-08/45 13 Dec 2027 Result of Advt. No. D-1/E-1/2026,MEDICAL Education Department U.p. (ALLOPATHY)/ASSISTANT Professor Emergency Medicine, S-08",
+   "url": "https://uppsc.up.nic.in/FooterPages/Results",
+   "is_doc": false,
+   "type": "result",
+   "list_date": null,
+   "first_seen": "2026-12-27T18:49:16+00:00",
+   "last_seen": "2026-12-27T18:49:16+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://uppsc.up.nic.in",
+   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-141521",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "uppsc-d-e-medical-education-department-u-p-assistant-2026"
   }
  ]
 }

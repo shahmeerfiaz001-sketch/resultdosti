@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:03:07+00:00",
+ "updated": "2026-12-27T18:50:45+00:00",
  "exams": [
   {
    "key": "nta-display-question-recorded-responses-challenges-2026",
@@ -62,7 +62,8 @@
     "4ab55bf9394b",
     "b051a3b1430d",
     "1c6486deaa44",
-    "f69c80383f2c"
+    "f69c80383f2c",
+    "14152180ed8f"
    ],
    "year": 2026,
    "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. , Assistant",
@@ -70,7 +71,24 @@
    "types": [
     "result"
    ],
-   "latest": "2026-12-26"
+   "latest": "2026-12-27"
+  },
+  {
+   "key": "nta-advance-course-code-imb26-mg250-swayam-july-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "7b079583b5f1"
+   ],
+   "year": 2026,
+   "name": "NTA Advance City Intimation Slip for the Candidates of Course Code IMB26_MG250 – 2026",
+   "slug": "nta-advance-city-intimation-slip-for-the-candidates-of-course-code-imb26-mg250-c50e5",
+   "types": [
+    "admit"
+   ],
+   "latest": "2026-12-27"
   },
   {
    "key": "uppsc-d-e-planning-department-uttar-pradesh-joint-2025",
