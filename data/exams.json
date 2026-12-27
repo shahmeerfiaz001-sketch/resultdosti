@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-26T18:48:56+00:00",
+ "updated": "2026-12-27T13:03:07+00:00",
  "exams": [
+  {
+   "key": "nta-display-question-recorded-responses-challenges-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "0e22372e0b34",
+    "416c5a0fe8b4"
+   ],
+   "year": 2026,
+   "name": "NTA Display of provisional answer key and question paper with recorded responses 2026",
+   "slug": "nta-display-of-provisional-answer-key-and-question-paper-with-recorded-fb67e",
+   "types": [
+    "answer"
+   ],
+   "latest": "2026-12-27"
+  },
   {
    "key": "uppsc-d-e-medical-education-department-u-p-professor-2026",
    "source": "uppsc",
@@ -6195,23 +6213,6 @@
    "year": 2026,
    "name": "NTA Advisory on provisional answer key and challenges process for CUET 2026",
    "slug": "nta-advisory-on-provisional-answer-key-and-challenges-process-for-cuet-2026-a4f12",
-   "types": [
-    "answer"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "nta-display-question-recorded-responses-challenges-2026",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "0e22372e0b34"
-   ],
-   "year": 2026,
-   "name": "NTA Display of provisional answer key and question paper with recorded responses 2026",
-   "slug": "nta-display-of-provisional-answer-key-and-question-paper-with-recorded-fb67e",
    "types": [
     "answer"
    ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:48:56+00:00",
+ "updated": "2026-12-27T13:03:07+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -51759,6 +51759,31 @@
    "tier": 1,
    "status": "info",
    "group": "cisf-notice-2026"
+  },
+  {
+   "id": "416c5a0fe8b4",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Display of Provisional Answer Key(s) and question Paper with recorded Responses for inviting challenges to the Provisional Answer Key(s) of UGC-NET December 2026 Exam",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261227162701.pdf",
+   "is_doc": true,
+   "type": "answer",
+   "list_date": null,
+   "first_seen": "2026-12-27T13:00:42+00:00",
+   "last_seen": "2026-12-27T13:00:42+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-display-of-provisional-answer-key-s-and-question-paper-with-416c5a",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-display-question-recorded-responses-challenges-2026"
   }
  ]
 }

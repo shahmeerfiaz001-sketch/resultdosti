@@ -1,6 +1,16 @@
 {
- "run": "2026-12-26T18:48:56+00:00",
+ "run": "2026-12-27T13:03:07+00:00",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "id": "416c5a0fe8b4",
+   "type": "answer",
+   "title": "Display of Provisional Answer Key(s) and question Paper with recorded Responses for inviting challenges to the Provisional Answer Key(s) of UGC-NET December 2026 Exam",
+   "short": "NTA",
+   "url": "https://resultdosti.in/answer-key/nta-display-of-provisional-answer-key-s-and-question-paper-with-416c5a/",
+   "last_date": null,
+   "jobposting": false
+  }
+ ],
  "closed": []
 }
