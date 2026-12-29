@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:27:07+00:00",
+ "updated": "2026-12-29T17:55:13+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -51984,6 +51984,55 @@
    "tier": 1,
    "status": "info",
    "group": "bceceb-stray-round-counselling-pgmac-ayush-2026"
+  },
+  {
+   "id": "535323938cda",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "(Final Result Announced)",
+   "url": "https://sbi.bank.in/webfiles/uploads/files_2627/12/SBIPO-RESULT-2026-27-15-COL-FORMAT.pdf",
+   "is_doc": true,
+   "type": "result",
+   "list_date": null,
+   "first_seen": "2026-12-29T17:52:28+00:00",
+   "last_seen": "2026-12-29T17:52:28+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-final-result-announced-535323",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info"
+  },
+  {
+   "id": "b6f69185b33c",
+   "source": "bpsc",
+   "org": "Bihar Public Service Commission",
+   "short": "BPSC",
+   "scope": "bihar",
+   "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
+   "url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": "2025-06-01",
+   "first_seen": "2026-12-29T17:54:36+00:00",
+   "last_seen": "2026-12-29T17:54:36+00:00",
+   "advt": "15/2026",
+   "link_policy": "deep",
+   "official_home": "https://bpsc.bihar.gov.in",
+   "slug": "bpsc-important-notices-updated-examination-dates-for-advt-no-15-2026-b6f691",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "bpsc-advt-15-2026"
   }
  ]
 }

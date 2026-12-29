@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:27:07+00:00",
+ "updated": "2026-12-29T17:55:13+00:00",
  "exams": [
   {
    "key": "upprpb-0-0-2026",
@@ -17530,6 +17530,23 @@
     "admit"
    ],
    "latest": "2025-06-03"
+  },
+  {
+   "key": "bpsc-advt-15-2026",
+   "source": "bpsc",
+   "short": "BPSC",
+   "org": "Bihar Public Service Commission",
+   "scope": "bihar",
+   "items": [
+    "b6f69185b33c"
+   ],
+   "year": 2026,
+   "name": "BPSC s: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No.",
+   "slug": "bpsc-s-updated-examination-dates-for-advt-no-15-2026-tre-4-0-and-advt-no-6ce60",
+   "types": [
+    "notice"
+   ],
+   "latest": "2025-06-01"
   },
   {
    "key": "nta-cuet-scheduled-19th-may-24th-may-2025",
