@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-29T01:48:08+00:00",
+ "updated": "2026-12-29T09:27:07+00:00",
  "exams": [
+  {
+   "key": "upprpb-0-0-2026",
+   "source": "upprpb",
+   "short": "UPPRPB",
+   "org": "UP Police Recruitment and Promotion Board",
+   "scope": "up",
+   "items": [
+    "3985ccb07a68",
+    "e9ddf8a7f708",
+    "2c418cc26035"
+   ],
+   "year": 2026,
+   "name": "UPPRPB उ0प्र0 पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के",
+   "slug": "upprpb-0-0-2026-29bff",
+   "types": [
+    "job",
+    "notice"
+   ],
+   "latest": "2026-12-29"
+  },
+  {
+   "key": "sbi-dgm-dgm-2026",
+   "source": "sbi",
+   "short": "SBI",
+   "org": "State Bank of India Careers",
+   "scope": "central",
+   "items": [
+    "c08c411f8257"
+   ],
+   "year": 2026,
+   "name": "SBI DGM / DGM – Interview Schedule 2026",
+   "slug": "sbi-dgm-dgm-interview-schedule-2026-06f02",
+   "types": [
+    "notice"
+   ],
+   "latest": "2026-12-29"
+  },
+  {
+   "key": "bceceb-stray-round-counselling-pgmac-ayush-2026",
+   "source": "bceceb",
+   "short": "BCECEB",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "scope": "bihar",
+   "items": [
+    "fd79e971624d"
+   ],
+   "year": 2026,
+   "name": "BCECEB Stray Vacancy Round-II Counselling of PGMAC[Ayush]-2026 -2026/28",
+   "slug": "bceceb-stray-vacancy-round-ii-counselling-of-pgmac-ayush-2026-2026-28-bc679",
+   "types": [
+    "admission"
+   ],
+   "latest": "2026-12-29"
+  },
   {
    "key": "nta-common-management-admission-2027",
    "source": "nta",
@@ -1573,25 +1627,6 @@
    "year": 2026,
    "name": "SBI ADVERTISEMENT Hindi/ English 2026",
    "slug": "sbi-advertisement-hindi-english-2026-ca904",
-   "types": [
-    "job",
-    "notice"
-   ],
-   "latest": "2026-12-10"
-  },
-  {
-   "key": "upprpb-0-0-2026",
-   "source": "upprpb",
-   "short": "UPPRPB",
-   "org": "UP Police Recruitment and Promotion Board",
-   "scope": "up",
-   "items": [
-    "3985ccb07a68",
-    "e9ddf8a7f708"
-   ],
-   "year": 2026,
-   "name": "UPPRPB उ0प्र0 पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के",
-   "slug": "upprpb-0-0-2026-29bff",
    "types": [
     "job",
     "notice"

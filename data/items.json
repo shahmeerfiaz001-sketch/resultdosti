@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:48:08+00:00",
+ "updated": "2026-12-29T09:27:07+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -51909,6 +51909,81 @@
    "tier": 1,
    "status": "info",
    "group": "nta-common-management-admission-2027"
+  },
+  {
+   "id": "c08c411f8257",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "DGM (Risk and Operational ANALYTICS)/ DGM (Data Engineering Model Application Development and Ai Ops) – Interview Schedule",
+   "url": "https://sbi.bank.in/documents/77530/57941334/SCO_30_INT_SCH_DGM.pdf/55ee1710-c506-821e-85e7-8ae24934b0a6?t=1798532825218",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2026-12-29T09:24:35+00:00",
+   "last_seen": "2026-12-29T09:24:35+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-dgm-risk-and-operational-analytics-dgm-data-engineering-model-c08c41",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "sbi-dgm-dgm-2026"
+  },
+  {
+   "id": "2c418cc26035",
+   "source": "upprpb",
+   "org": "UP Police Recruitment and Promotion Board",
+   "short": "UPPRPB",
+   "scope": "up",
+   "title": "उ0प्र0 सेवाकाल में दिवंगत पुलिस कर्मियों के आश्रितों को मृतक आश्रित के रूप में विभिन्न पदों (उपनिरीक्षक ना0पु0, प्लाटून कमाण्डर, आरक्षी ना0पु0/आरक्षी पी0ए0सी0 आदि) पर सेवायोजन प्रदान करने हेतु अर्हकारी प्रकृति की शारीरिक दक्षता परीक्षा आदि के आयोजन के सम्बन्ध",
+   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/20261229144451055ff155cc2-f390-4990-b4d8-2365cea39fc2.pdf",
+   "is_doc": true,
+   "type": "notice",
+   "list_date": "2026-12-29",
+   "first_seen": "2026-12-29T09:25:41+00:00",
+   "last_seen": "2026-12-29T09:25:41+00:00",
+   "advt": null,
+   "link_policy": "home_only",
+   "official_home": "https://uppbpb.gov.in",
+   "slug": "upprpb-0-0-0-0-0-0-0-0-0-2c418c",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "upprpb-0-0-2026"
+  },
+  {
+   "id": "fd79e971624d",
+   "source": "bceceb",
+   "org": "Bihar Combined Entrance Competitive Examination Board",
+   "short": "BCECEB",
+   "scope": "bihar",
+   "title": "Important Notice for Stray Vacancy Round-II Counselling of PGMAC[Ayush]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/28",
+   "url": "https://bceceboard.bihar.gov.in/pdf_Adv/ADV_PGAAC26_28.pdf",
+   "is_doc": true,
+   "type": "admission",
+   "list_date": "2026-12-29",
+   "first_seen": "2026-12-29T09:27:00+00:00",
+   "last_seen": "2026-12-29T09:27:00+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://bceceboard.bihar.gov.in",
+   "slug": "important-notice-for-stray-vacancy-round-ii-counselling-of-pgmac-fd79e9",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "bceceb-stray-round-counselling-pgmac-ayush-2026"
   }
  ]
 }

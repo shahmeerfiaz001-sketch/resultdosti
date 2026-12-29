@@ -1,6 +1,34 @@
 {
- "run": "2026-12-29T01:48:08+00:00",
+ "run": "2026-12-29T09:27:07+00:00",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "id": "c08c411f8257",
+   "type": "notice",
+   "title": "DGM (Risk and Operational ANALYTICS)/ DGM (Data Engineering Model Application Development and Ai Ops) – Interview Schedule",
+   "short": "SBI",
+   "url": "https://resultdosti.in/notice/sbi-dgm-risk-and-operational-analytics-dgm-data-engineering-model-c08c41/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "2c418cc26035",
+   "type": "notice",
+   "title": "उ0प्र0 सेवाकाल में दिवंगत पुलिस कर्मियों के आश्रितों को मृतक आश्रित के रूप में विभिन्न पदों (उपनिरीक्षक ना0पु0, प्लाटून कमाण्डर, आरक्षी ना0पु0/आरक्षी पी0ए0सी0 आदि) पर सेवायोजन प्रदान करने हेतु अर्हकारी प्रकृति की शारीरिक दक्षता परीक्षा आदि के आयोजन के सम्बन्ध",
+   "short": "UPPRPB",
+   "url": "https://resultdosti.in/notice/upprpb-0-0-0-0-0-0-0-0-0-2c418c/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "fd79e971624d",
+   "type": "admission",
+   "title": "Important Notice for Stray Vacancy Round-II Counselling of PGMAC[Ayush]-2026 (Adv. No. BCECEB(PGMAC[AYUSH])-2026/28",
+   "short": "BCECEB",
+   "url": "https://resultdosti.in/admission/important-notice-for-stray-vacancy-round-ii-counselling-of-pgmac-fd79e9/",
+   "last_date": null,
+   "jobposting": false
+  }
+ ],
  "closed": []
 }
