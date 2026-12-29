@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:55:13+00:00",
+ "updated": "2026-12-29T23:28:43+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -28094,81 +28094,6 @@
    "link_policy": "deep",
    "official_home": "https://shs.bihar.gov.in",
    "slug": "shs-bihar-candidature-cancellation-order-no-2454-dated-01-07-2025-for-1e1745",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "shsbihar-advt-03-2025"
-  },
-  {
-   "id": "2cfa83f276ad",
-   "source": "shsbihar",
-   "org": "State Health Society Bihar",
-   "short": "SHS Bihar",
-   "scope": "bihar",
-   "title": "List of Candidates Shortlisted for Document Verification against Advt. No. 03/2025",
-   "url": "https://shs.bihar.gov.in/shs/advertisement/1746682440.pdf",
-   "is_doc": true,
-   "type": "notice",
-   "list_date": "2025-05-08",
-   "first_seen": "2026-11-04T17:38:00+00:00",
-   "last_seen": "2026-12-29T01:47:57+00:00",
-   "advt": "03/2025",
-   "link_policy": "deep",
-   "official_home": "https://shs.bihar.gov.in",
-   "slug": "shs-bihar-list-of-candidates-shortlisted-for-document-verification-2cfa83",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "shsbihar-advt-03-2025"
-  },
-  {
-   "id": "b62057e7afd3",
-   "source": "shsbihar",
-   "org": "State Health Society Bihar",
-   "short": "SHS Bihar",
-   "scope": "bihar",
-   "title": "Short Notice of Document Verification against Advt. No. 03/2025",
-   "url": "https://shs.bihar.gov.in/shs/advertisement/1746682423.pdf",
-   "is_doc": true,
-   "type": "notice",
-   "list_date": "2025-05-08",
-   "first_seen": "2026-11-04T17:38:00+00:00",
-   "last_seen": "2026-12-29T01:47:57+00:00",
-   "advt": "03/2025",
-   "link_policy": "deep",
-   "official_home": "https://shs.bihar.gov.in",
-   "slug": "shs-bihar-short-notice-of-document-verification-against-advt-no-03-b62057",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "shsbihar-advt-03-2025"
-  },
-  {
-   "id": "805275b8b4ee",
-   "source": "shsbihar",
-   "org": "State Health Society Bihar",
-   "short": "SHS Bihar",
-   "scope": "bihar",
-   "title": "Important Notice of Document Verification against Advt. No. 03/2025",
-   "url": "https://shs.bihar.gov.in/shs/advertisement/1746682403.pdf",
-   "is_doc": true,
-   "type": "notice",
-   "list_date": "2025-05-08",
-   "first_seen": "2026-11-04T17:38:00+00:00",
-   "last_seen": "2026-12-29T01:47:57+00:00",
-   "advt": "03/2025",
-   "link_policy": "deep",
-   "official_home": "https://shs.bihar.gov.in",
-   "slug": "shs-bihar-important-notice-of-document-verification-against-advt-no-805275",
    "details": {
     "fields": {},
     "parsed_at": null
