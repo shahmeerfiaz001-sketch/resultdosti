@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:01:59+00:00",
+ "updated": "2026-12-30T14:03:58+00:00",
  "exams": [
   {
    "key": "uppsc-d-e-medical-health-family-welfare-department-2025",
@@ -19,6 +19,23 @@
     "job"
    ],
    "latest": "2026-12-31"
+  },
+  {
+   "key": "dsssb-advt-07-2026",
+   "source": "dsssb",
+   "short": "DSSSB",
+   "org": "Delhi Subordinate Services Selection Board",
+   "scope": "delhi",
+   "items": [
+    "c240110a00b1"
+   ],
+   "year": 2026,
+   "name": "DSSSB Vacancy NOTICE/ADVERTISEMENT No. 07/2026",
+   "slug": "dsssb-vacancy-notice-advertisement-no-07-2026-26a64",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-30"
   },
   {
    "key": "upprpb-0-0-2026",

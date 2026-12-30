@@ -1,6 +1,16 @@
 {
- "run": "2026-12-30T06:01:59+00:00",
+ "run": "2026-12-30T14:03:58+00:00",
  "first_run": false,
- "new": [],
+ "new": [
+  {
+   "id": "c240110a00b1",
+   "type": "job",
+   "title": "Vacancy NOTICE/ADVERTISEMENT No. 07/2026",
+   "short": "DSSSB",
+   "url": "https://resultdosti.in/job/dsssb-vacancy-notice-advertisement-no-07-2026-c24011/",
+   "last_date": null,
+   "jobposting": false
+  }
+ ],
  "closed": []
 }

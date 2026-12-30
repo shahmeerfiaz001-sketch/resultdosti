@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:01:59+00:00",
+ "updated": "2026-12-30T14:03:58+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -51958,6 +51958,45 @@
    "tier": 1,
    "status": "info",
    "group": "bpsc-advt-15-2026"
+  },
+  {
+   "id": "c240110a00b1",
+   "source": "dsssb",
+   "org": "Delhi Subordinate Services Selection Board",
+   "short": "DSSSB",
+   "scope": "delhi",
+   "title": "Vacancy NOTICE/ADVERTISEMENT No. 07/2026",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026.pdf",
+   "is_doc": true,
+   "type": "job",
+   "list_date": "2026-12-30",
+   "first_seen": "2026-12-30T14:02:20+00:00",
+   "last_seen": "2026-12-30T14:02:20+00:00",
+   "advt": "07/2026",
+   "link_policy": "deep",
+   "official_home": "https://dsssb.delhi.gov.in",
+   "slug": "dsssb-vacancy-notice-advertisement-no-07-2026-c24011",
+   "details": {
+    "fields": {
+     "start_date": {
+      "value": "2027-01-07",
+      "confidence": "valid"
+     }
+    },
+    "pdf_quality": {
+     "chars": 17106,
+     "latin": 0.7,
+     "devanagari": 0.0,
+     "legacy_suspect": false,
+     "scanned_suspect": false
+    },
+    "parsed_at": "2026-12-30T14:03:58+00:00",
+    "pdf_error": null,
+    "attempts": 1
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "dsssb-advt-07-2026"
   }
  ]
 }
