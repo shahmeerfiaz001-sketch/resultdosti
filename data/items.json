@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:03:58+00:00",
+ "updated": "2026-12-30T20:44:13+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -21869,31 +21869,6 @@
    "group": "bpssc-advt-01-2024"
   },
   {
-   "id": "84ea1fdedb17",
-   "source": "bpssc",
-   "org": "Bihar Police Subordinate Services Commission",
-   "short": "BPSSC",
-   "scope": "bihar",
-   "title": "Result: Result of Eligibility Test for the post of Steno Assistant Sub-Inspector in Home (Police) Dept., Govt. of Bihar",
-   "url": "https://bpssc.bihar.gov.in/Notices/Eligibility Test Result pdf.pdf",
-   "is_doc": true,
-   "type": "result",
-   "list_date": "2025-05-09",
-   "first_seen": "2026-11-04T17:37:13+00:00",
-   "last_seen": "2026-12-30T06:01:34+00:00",
-   "advt": "01/2024",
-   "link_policy": "deep",
-   "official_home": "https://bpssc.bihar.gov.in",
-   "slug": "bpssc-result-result-of-eligibility-test-for-the-post-of-steno-84ea1f",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "bpssc-advt-01-2024"
-  },
-  {
    "id": "f4897e337bde",
    "source": "bpssc",
    "org": "Bihar Police Subordinate Services Commission",
@@ -38657,7 +38632,7 @@
    "type": "job",
    "list_date": "2026-07-01",
    "first_seen": "2026-11-04T18:57:26+00:00",
-   "last_seen": "2026-12-02T01:57:57+00:00",
+   "last_seen": "2026-12-30T20:40:09+00:00",
    "advt": null,
    "link_policy": "deep",
    "official_home": "https://www.ibps.in",
