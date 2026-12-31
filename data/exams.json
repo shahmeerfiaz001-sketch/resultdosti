@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-30T20:44:13+00:00",
+ "updated": "2026-12-31T12:11:29+00:00",
  "exams": [
+  {
+   "key": "nta-joint-entrance-2027",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "8865054e4723",
+    "481166d19764",
+    "f128ccd6f94a"
+   ],
+   "year": 2027,
+   "name": "NTA Inviting Online Application form for the Joint Entrance Examination -2027 –",
+   "slug": "nta-inviting-online-application-form-for-the-joint-entrance-examination-2027-7de29",
+   "types": [
+    "job",
+    "notice"
+   ],
+   "latest": "2026-12-31"
+  },
+  {
+   "key": "nta-display-omr-answer-sheets-recorded-responses-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "34fb034f7ee8",
+    "fdc7b74f4408"
+   ],
+   "year": 2026,
+   "name": "NTA Display of OMR Answer Sheets, Recorded Responses and Provisional Answer Keys of 2026",
+   "slug": "nta-display-of-omr-answer-sheets-recorded-responses-and-provisional-answer-keys-d4edf",
+   "types": [
+    "answer"
+   ],
+   "latest": "2026-12-31"
+  },
   {
    "key": "uppsc-d-e-medical-health-family-welfare-department-2025",
    "source": "uppsc",
@@ -15,6 +53,108 @@
    "year": 2025,
    "name": "UPPSC Advt. No. D-6/E-1/2025, Medical Health and Family Welfare Department Uttar",
    "slug": "uppsc-advt-no-d-6-e-1-2025-medical-health-and-family-welfare-department-uttar-6045b",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-31"
+  },
+  {
+   "key": "ibps-nabfid-officers-full-term-registration-31-dec-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "40501adf4244"
+   ],
+   "year": 2026,
+   "name": "IBPS NABFID Recruitment of Officers On Full Term Registration From 31-Dec-2026",
+   "slug": "ibps-nabfid-recruitment-of-officers-on-full-term-registration-from-31-dec-2026-c2463",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-31"
+  },
+  {
+   "key": "ibps-nabfid-officers-fixed-term-basis-registration-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "481dce6e0875"
+   ],
+   "year": 2026,
+   "name": "IBPS NABFID Recruitment of Officers on Fixed Term Basis Registration From 31-Dec-2026",
+   "slug": "ibps-nabfid-recruitment-of-officers-on-fixed-term-basis-registration-from-31-0ca61",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-31"
+  },
+  {
+   "key": "aiims-eligible-appear-departmental-medical-record-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "5bd72f097545"
+   ],
+   "year": 2026,
+   "name": "AIIMS List of eligible candidates to appear in the Departmental Examination for the 2026",
+   "slug": "aiims-list-of-eligible-candidates-to-appear-in-the-departmental-examination-for-5faea",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-31"
+  },
+  {
+   "key": "aiims-eligible-appear-screening-qualifying-junior-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "83cd3ca4cec6"
+   ],
+   "year": 2026,
+   "name": "AIIMS List of eligible candidates to appear in the screening / qualifying test for 2026",
+   "slug": "aiims-list-of-eligible-candidates-to-appear-in-the-screening-qualifying-test-6d3b0",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-31"
+  },
+  {
+   "key": "aiims-eligible-appear-departmental-junior-2026",
+   "source": "aiims",
+   "short": "AIIMS",
+   "org": "AIIMS Examinations",
+   "scope": "central",
+   "items": [
+    "71c962f14022"
+   ],
+   "year": 2026,
+   "name": "AIIMS List of eligible candidates to appear in the Departmental Examination for the 2026",
+   "slug": "aiims-list-of-eligible-candidates-to-appear-in-the-departmental-examination-for-3ef1e",
+   "types": [
+    "job"
+   ],
+   "latest": "2026-12-31"
+  },
+  {
+   "key": "allahabadhc-private-secretary-grade-2026",
+   "source": "allahabadhc",
+   "short": "Allahabad HC",
+   "org": "Allahabad High Court",
+   "scope": "up",
+   "items": [
+    "423a6ce088c9"
+   ],
+   "year": 2026,
+   "name": "Allahabad HC Stage-II Examination for the Private Secretary Grade-I Recruitment Examination 2026",
+   "slug": "allahabad-hc-stage-ii-examination-for-the-private-secretary-grade-i-recruitment-2c7bf",
    "types": [
     "job"
    ],
@@ -88,6 +228,23 @@
    "slug": "bceceb-stray-vacancy-round-ii-counselling-of-pgmac-ayush-2026-2026-28-bc679",
    "types": [
     "admission"
+   ],
+   "latest": "2026-12-29"
+  },
+  {
+   "key": "ibps-oicl-596-administrative-officers-registration-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "77012a7d0d26"
+   ],
+   "year": 2026,
+   "name": "IBPS OICL Recruitment of 596 Administrative Officers Registration From 29-Dec-2026",
+   "slug": "ibps-oicl-recruitment-of-596-administrative-officers-registration-from-29-dec-ec70c",
+   "types": [
+    "job"
    ],
    "latest": "2026-12-29"
   },
@@ -247,6 +404,23 @@
    "slug": "uppsc-result-of-advt-no-d-5-e-1-2025-planning-department-uttar-pradesh-joint-9f996",
    "types": [
     "result"
+   ],
+   "latest": "2026-12-26"
+  },
+  {
+   "key": "ibps-uiicl-assistant-registration-26-dec-2026",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "434aad88bb64"
+   ],
+   "year": 2026,
+   "name": "IBPS UIICL Recruitment of Assistant Registration From 26-Dec-2026",
+   "slug": "ibps-uiicl-recruitment-of-assistant-registration-from-26-dec-2026-fc246",
+   "types": [
+    "job"
    ],
    "latest": "2026-12-26"
   },
@@ -2663,24 +2837,6 @@
     "job"
    ],
    "latest": "2026-11-28"
-  },
-  {
-   "key": "nta-joint-entrance-2027",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "8865054e4723",
-    "481166d19764"
-   ],
-   "year": 2027,
-   "name": "NTA Inviting Online Application form for the Joint Entrance Examination -2027 –",
-   "slug": "nta-inviting-online-application-form-for-the-joint-entrance-examination-2027-7de29",
-   "types": [
-    "job"
-   ],
-   "latest": "2026-11-27"
   },
   {
    "key": "patnahc-regard-filling-up-cadre-civil-judge-10-quota-2024",
@@ -6614,23 +6770,6 @@
    "slug": "nta-release-of-admit-card-for-national-institute-of-fashion-technology-entrance-9ba68",
    "types": [
     "admit"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "nta-display-omr-answer-sheets-recorded-responses-2026",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "34fb034f7ee8"
-   ],
-   "year": 2026,
-   "name": "NTA Display of OMR Answer Sheets, Recorded Responses and Provisional Answer Keys of 2026",
-   "slug": "nta-display-of-omr-answer-sheets-recorded-responses-and-provisional-answer-keys-d4edf",
-   "types": [
-    "answer"
    ],
    "latest": "2026-11-04"
   },
