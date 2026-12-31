@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:11:29+00:00",
+ "updated": "2026-12-31T20:55:21+00:00",
  "exams": [
   {
    "key": "nta-joint-entrance-2027",
@@ -18,6 +18,27 @@
    "types": [
     "job",
     "notice"
+   ],
+   "latest": "2026-12-31"
+  },
+  {
+   "key": "nta-display-question-papers-recorded-responses-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "fa63dcd247c5",
+    "7793baf57f63",
+    "8742abcd145c",
+    "3db06c679a91",
+    "899f7ed4e500"
+   ],
+   "year": 2026,
+   "name": "NTA Display of Provisional Answer Keys and Question Papers with recorded responses 2026",
+   "slug": "nta-display-of-provisional-answer-keys-and-question-papers-with-recorded-ff835",
+   "types": [
+    "answer"
    ],
    "latest": "2026-12-31"
   },
@@ -5491,26 +5512,6 @@
    "slug": "nta-re-conduct-of-the-english-commerce-and-sociology-papers-2026-2c371",
    "types": [
     "notice"
-   ],
-   "latest": "2026-11-04"
-  },
-  {
-   "key": "nta-display-question-papers-recorded-responses-2026",
-   "source": "nta",
-   "short": "NTA",
-   "org": "National Testing Agency",
-   "scope": "central",
-   "items": [
-    "fa63dcd247c5",
-    "7793baf57f63",
-    "8742abcd145c",
-    "3db06c679a91"
-   ],
-   "year": 2026,
-   "name": "NTA Display of Provisional Answer Keys and Question Papers with recorded responses 2026",
-   "slug": "nta-display-of-provisional-answer-keys-and-question-papers-with-recorded-ff835",
-   "types": [
-    "answer"
    ],
    "latest": "2026-11-04"
   },
@@ -17793,8 +17794,7 @@
    "org": "Central Board of Secondary Education",
    "scope": "central",
    "items": [
-    "ba8fb5f03a08",
-    "4eb749e620c7"
+    "ba8fb5f03a08"
    ],
    "year": 2025,
    "name": "– CBSE Recruitment Examination April, 2025",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:11:29+00:00",
+ "updated": "2026-12-31T20:55:21+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -16136,31 +16136,6 @@
    "tier": 1,
    "status": "info",
    "group": "cbse-junior-assistant-2025"
-  },
-  {
-   "id": "4eb749e620c7",
-   "source": "cbse",
-   "org": "Central Board of Secondary Education",
-   "short": "CBSE",
-   "scope": "central",
-   "title": "Public Notice - CBSE Recruitment Examination April, 2025",
-   "url": "https://www.cbse.gov.in/cbsenew/documents/Public_Notice_10052025.pdf",
-   "is_doc": true,
-   "type": "job",
-   "list_date": "2025-05-10",
-   "first_seen": "2026-11-04T17:29:04+00:00",
-   "last_seen": "2026-12-31T02:25:53+00:00",
-   "advt": null,
-   "link_policy": "deep",
-   "official_home": "https://cbse.gov.in",
-   "slug": "public-notice-cbse-recruitment-examination-april-2025-4eb749",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "cbse-public-cbse-april-2025"
   },
   {
    "id": "fc6456cb04d3",
@@ -41423,7 +41398,7 @@
    "type": "job",
    "list_date": "2026-07-01",
    "first_seen": "2026-11-05T18:52:23+00:00",
-   "last_seen": "2026-11-26T01:09:05+00:00",
+   "last_seen": "2026-12-31T20:52:06+00:00",
    "advt": null,
    "link_policy": "deep",
    "official_home": "https://www.ibps.in",
@@ -52258,6 +52233,31 @@
    "tier": 1,
    "status": "info",
    "group": "allahabadhc-private-secretary-grade-2026"
+  },
+  {
+   "id": "899f7ed4e500",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Display of Provisional Answer Keys and Question Papers with recorded Responses for Answer Key Challenge of Joint CSIR-UGC NET December 2026.",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261231174821.pdf",
+   "is_doc": true,
+   "type": "answer",
+   "list_date": null,
+   "first_seen": "2026-12-31T20:52:26+00:00",
+   "last_seen": "2026-12-31T20:52:26+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-display-of-provisional-answer-keys-and-question-papers-with-899f7e",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-display-question-papers-recorded-responses-2026"
   }
  ]
 }
