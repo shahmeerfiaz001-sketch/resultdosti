@@ -8,8 +8,8 @@
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='upsc.gov.in', port=443): Max retries exceeded with url: /whats-new (Caused by ConnectTimeoutError(<HTTPSConnection(host='upsc.gov.in',"
  },
  "ssc": {
-  "last_run": "2027-01-01T02:37:30+00:00",
-  "fails": 55,
+  "last_run": "2027-01-01T12:32:26+00:00",
+  "fails": 56,
   "last_ok": "2026-12-17T05:38:01+00:00",
   "last_count": 10,
   "zero_runs": 0,
@@ -32,49 +32,49 @@
   "last_error": "HTTP 404"
  },
  "ibps": {
-  "last_run": "2027-01-01T02:37:34+00:00",
+  "last_run": "2027-01-01T12:32:30+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:37:34+00:00",
+  "last_ok": "2027-01-01T12:32:30+00:00",
   "last_count": 15,
   "zero_runs": 0,
   "last_error": null
  },
  "sbi": {
-  "last_run": "2027-01-01T02:37:46+00:00",
+  "last_run": "2027-01-01T12:32:42+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:37:46+00:00",
-  "last_count": 200,
+  "last_ok": "2027-01-01T12:32:42+00:00",
+  "last_count": 203,
   "zero_runs": 0,
   "last_error": null
  },
  "rbi": {
-  "last_run": "2027-01-01T02:37:52+00:00",
+  "last_run": "2027-01-01T12:32:48+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:37:52+00:00",
-  "last_count": 28,
+  "last_ok": "2027-01-01T12:32:48+00:00",
+  "last_count": 30,
   "zero_runs": 0,
   "last_error": null
  },
  "nta": {
-  "last_run": "2027-01-01T02:38:02+00:00",
+  "last_run": "2027-01-01T12:32:59+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:02+00:00",
+  "last_ok": "2027-01-01T12:32:59+00:00",
   "last_count": 398,
   "zero_runs": 0,
   "last_error": null
  },
  "cbse": {
-  "last_run": "2027-01-01T02:38:06+00:00",
+  "last_run": "2027-01-01T12:33:05+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:06+00:00",
-  "last_count": 134,
+  "last_ok": "2027-01-01T12:33:05+00:00",
+  "last_count": 135,
   "zero_runs": 0,
   "last_error": null
  },
  "indiapost": {
-  "last_run": "2027-01-01T02:38:09+00:00",
+  "last_run": "2027-01-01T12:33:08+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:09+00:00",
+  "last_ok": "2027-01-01T12:33:08+00:00",
   "last_count": 1,
   "zero_runs": 0,
   "last_error": null
@@ -104,9 +104,9 @@
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='agnipathvayu.cdac.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='agnipathvayu."
  },
  "ssb": {
-  "last_run": "2027-01-01T02:38:15+00:00",
+  "last_run": "2027-01-01T12:33:13+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:15+00:00",
+  "last_ok": "2027-01-01T12:33:13+00:00",
   "last_count": 4,
   "zero_runs": 0,
   "last_error": null
@@ -128,25 +128,25 @@
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='recruitment.itbpolice.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='recru"
  },
  "cisf": {
-  "last_run": "2027-01-01T02:38:23+00:00",
+  "last_run": "2027-01-01T12:33:20+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:23+00:00",
+  "last_ok": "2027-01-01T12:33:20+00:00",
   "last_count": 11,
   "zero_runs": 0,
   "last_error": null
  },
  "crpf": {
-  "last_run": "2027-01-01T02:38:28+00:00",
+  "last_run": "2027-01-01T12:33:27+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:28+00:00",
+  "last_ok": "2027-01-01T12:33:27+00:00",
   "last_count": 1,
   "zero_runs": 0,
   "last_error": null
  },
  "aiims": {
-  "last_run": "2027-01-01T02:38:34+00:00",
+  "last_run": "2027-01-01T12:33:33+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:34+00:00",
+  "last_ok": "2027-01-01T12:33:33+00:00",
   "last_count": 4,
   "zero_runs": 0,
   "last_error": null
@@ -160,9 +160,9 @@
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='esic.gov.in', port=443): Max retries exceeded with url: /recruitments (Caused by ConnectTimeoutError(<HTTPSConnection(host='esic.gov.i"
  },
  "lic": {
-  "last_run": "2027-01-01T02:38:36+00:00",
+  "last_run": "2027-01-01T12:33:34+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:36+00:00",
+  "last_ok": "2027-01-01T12:33:34+00:00",
   "last_count": 2,
   "zero_runs": 0,
   "last_error": null
@@ -176,25 +176,25 @@
   "last_error": "HTTP 403"
  },
  "fci": {
-  "last_run": "2027-01-01T02:38:41+00:00",
+  "last_run": "2027-01-01T12:33:39+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:41+00:00",
+  "last_ok": "2027-01-01T12:33:39+00:00",
   "last_count": 0,
-  "zero_runs": 416,
+  "zero_runs": 417,
   "last_error": null
  },
  "dsssb": {
-  "last_run": "2027-01-01T02:38:44+00:00",
+  "last_run": "2027-01-01T12:33:42+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:44+00:00",
+  "last_ok": "2027-01-01T12:33:42+00:00",
   "last_count": 19,
   "zero_runs": 0,
   "last_error": null
  },
  "uppsc": {
-  "last_run": "2027-01-01T02:38:47+00:00",
+  "last_run": "2027-01-01T12:33:46+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:47+00:00",
+  "last_ok": "2027-01-01T12:33:46+00:00",
   "last_count": 12,
   "zero_runs": 0,
   "last_error": null
@@ -208,16 +208,16 @@
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='upsssc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='upsssc.gov.in', port"
  },
  "upprpb": {
-  "last_run": "2027-01-01T02:38:51+00:00",
+  "last_run": "2027-01-01T12:33:49+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:38:51+00:00",
-  "last_count": 23,
+  "last_ok": "2027-01-01T12:33:49+00:00",
+  "last_count": 24,
   "zero_runs": 0,
   "last_error": null
  },
  "upmsp": {
-  "last_run": "2027-01-01T02:38:53+00:00",
-  "fails": 48,
+  "last_run": "2027-01-01T12:33:51+00:00",
+  "fails": 49,
   "last_ok": "2026-12-18T23:33:56+00:00",
   "last_count": 6,
   "zero_runs": 0,
@@ -232,25 +232,25 @@
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='upresults.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='upresults.nic.in'"
  },
  "updeled": {
-  "last_run": "2027-01-01T02:39:31+00:00",
-  "fails": 23,
+  "last_run": "2027-01-01T12:34:29+00:00",
+  "fails": 24,
   "last_ok": "2026-12-25T13:32:29+00:00",
   "last_count": 3,
   "zero_runs": 0,
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='updeled.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='updeled.gov.in', po"
  },
  "upnhm": {
-  "last_run": "2027-01-01T02:39:35+00:00",
+  "last_run": "2027-01-01T12:34:32+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:39:35+00:00",
+  "last_ok": "2027-01-01T12:34:32+00:00",
   "last_count": 1,
   "zero_runs": 0,
   "last_error": null
  },
  "allahabadhc": {
-  "last_run": "2027-01-01T02:39:38+00:00",
+  "last_run": "2027-01-01T12:34:35+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:39:38+00:00",
+  "last_ok": "2027-01-01T12:34:35+00:00",
   "last_count": 3,
   "zero_runs": 0,
   "last_error": null
@@ -264,76 +264,76 @@
   "last_error": "HTTP 403"
  },
  "bpsc": {
-  "last_run": "2027-01-01T02:39:41+00:00",
+  "last_run": "2027-01-01T12:34:38+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:39:41+00:00",
+  "last_ok": "2027-01-01T12:34:38+00:00",
   "last_count": 12,
   "zero_runs": 0,
   "last_error": null
  },
  "bssc": {
-  "last_run": "2027-01-01T02:39:45+00:00",
+  "last_run": "2027-01-01T12:34:43+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:39:45+00:00",
+  "last_ok": "2027-01-01T12:34:43+00:00",
   "last_count": 0,
-  "zero_runs": 405,
+  "zero_runs": 406,
   "last_error": null
  },
  "csbc": {
-  "last_run": "2027-01-01T02:39:50+00:00",
+  "last_run": "2027-01-01T12:34:48+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:39:50+00:00",
+  "last_ok": "2027-01-01T12:34:48+00:00",
   "last_count": 18,
   "zero_runs": 0,
   "last_error": null
  },
  "bpssc": {
-  "last_run": "2027-01-01T02:39:54+00:00",
+  "last_run": "2027-01-01T12:34:52+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:39:54+00:00",
+  "last_ok": "2027-01-01T12:34:52+00:00",
   "last_count": 152,
   "zero_runs": 0,
   "last_error": null
  },
  "btsc": {
-  "last_run": "2027-01-01T02:40:04+00:00",
+  "last_run": "2027-01-01T12:34:56+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:40:04+00:00",
+  "last_ok": "2027-01-01T12:34:56+00:00",
   "last_count": 30,
   "zero_runs": 0,
   "last_error": null
  },
  "bseb": {
-  "last_run": "2027-01-01T02:40:06+00:00",
+  "last_run": "2027-01-01T12:34:59+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:40:06+00:00",
+  "last_ok": "2027-01-01T12:34:59+00:00",
   "last_count": 6,
   "zero_runs": 0,
   "last_error": null
  },
  "shsbihar": {
-  "last_run": "2027-01-01T02:40:12+00:00",
+  "last_run": "2027-01-01T12:35:05+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:40:12+00:00",
+  "last_ok": "2027-01-01T12:35:05+00:00",
   "last_count": 368,
   "zero_runs": 0,
   "last_error": null
  },
  "bceceb": {
-  "last_run": "2027-01-01T02:40:16+00:00",
+  "last_run": "2027-01-01T12:35:09+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:40:16+00:00",
+  "last_ok": "2027-01-01T12:35:09+00:00",
   "last_count": 220,
   "zero_runs": 0,
   "last_error": null
  },
  "patnahc": {
-  "last_run": "2027-01-01T02:40:23+00:00",
+  "last_run": "2027-01-01T12:35:15+00:00",
   "fails": 0,
-  "last_ok": "2027-01-01T02:40:23+00:00",
+  "last_ok": "2027-01-01T12:35:15+00:00",
   "last_count": 5,
   "zero_runs": 0,
   "last_error": null
  },
- "_fingerprint": "223411fb45c6e2fc05dda4b4e2e1a7be60a6f630"
+ "_fingerprint": "34550d1c8459c86cf10e0a055596ed0109307255"
 }

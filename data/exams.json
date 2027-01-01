@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:40:34+00:00",
+ "updated": "2027-01-01T12:35:16+00:00",
  "exams": [
   {
    "key": "ibps-crp-specialist-officers-2027",
@@ -32,6 +32,91 @@
    "slug": "ibps-advertisement-for-direct-recruitment-of-professor-and-deputy-manager-ai-c5f74",
    "types": [
     "job"
+   ],
+   "latest": "2027-01-01"
+  },
+  {
+   "key": "sbi-enterprise-ai-architect-ai-solution-architect-2027",
+   "source": "sbi",
+   "short": "SBI",
+   "org": "State Bank of India Careers",
+   "scope": "central",
+   "items": [
+    "6d8b3ad7e91d"
+   ],
+   "year": 2027,
+   "name": "SBI Enterprise AI Architect AND AI Solution Architect -INTERVIEW SCHEDULE 2027",
+   "slug": "sbi-enterprise-ai-architect-and-ai-solution-architect-interview-schedule-2027-dd4b8",
+   "types": [
+    "notice"
+   ],
+   "latest": "2027-01-01"
+  },
+  {
+   "key": "rbi-lateral-chief-technology-officer-chief-2027",
+   "source": "rbi",
+   "short": "RBI",
+   "org": "Reserve Bank of India Opportunities",
+   "scope": "central",
+   "items": [
+    "b796f1d6b3e2"
+   ],
+   "year": 2027,
+   "name": "RBI Lateral Recruitment of Chief Technology Officer , Chief Artificial Intelligence 2027",
+   "slug": "rbi-lateral-recruitment-of-chief-technology-officer-chief-artificial-df102",
+   "types": [
+    "job"
+   ],
+   "latest": "2027-01-01"
+  },
+  {
+   "key": "rbi-lateral-liaison-officers-full-time-contract-2027",
+   "source": "rbi",
+   "short": "RBI",
+   "org": "Reserve Bank of India Opportunities",
+   "scope": "central",
+   "items": [
+    "e552edb9e3b3"
+   ],
+   "year": 2027,
+   "name": "RBI Lateral Recruitment of Liaison Officers on Full-Time Contract Basis in Reserve 2027",
+   "slug": "rbi-lateral-recruitment-of-liaison-officers-on-full-time-contract-basis-in-586a8",
+   "types": [
+    "job"
+   ],
+   "latest": "2027-01-01"
+  },
+  {
+   "key": "nta-display-course-code-imb26-mg250-swayam-july-2026",
+   "source": "nta",
+   "short": "NTA",
+   "org": "National Testing Agency",
+   "scope": "central",
+   "items": [
+    "6c29bef10386"
+   ],
+   "year": 2026,
+   "name": "NTA Display of Admit Cards for the Candidates of Course Code IMB26_MG250 – SWAYAM 2026",
+   "slug": "nta-display-of-admit-cards-for-the-candidates-of-course-code-imb26-mg250-swayam-a3b43",
+   "types": [
+    "admit"
+   ],
+   "latest": "2027-01-01"
+  },
+  {
+   "key": "upprpb-0-0-2027",
+   "source": "upprpb",
+   "short": "UPPRPB",
+   "org": "UP Police Recruitment and Promotion Board",
+   "scope": "up",
+   "items": [
+    "92ec40420433"
+   ],
+   "year": 2027,
+   "name": "UPPRPB उ0प्र0 सेवाकाल में दिवंगत पुलिस कर्मियों के आश्रितों को मृतक आश्रित के रूप में 2027",
+   "slug": "upprpb-0-0-2027-0a447",
+   "types": [
+    "admit"
    ],
    "latest": "2027-01-01"
   },

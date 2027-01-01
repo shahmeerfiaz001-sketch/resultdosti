@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:40:34+00:00",
+ "updated": "2027-01-01T12:35:16+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -50352,7 +50352,7 @@
    "type": "job",
    "list_date": null,
    "first_seen": "2026-12-17T12:55:11+00:00",
-   "last_seen": "2026-12-31T02:25:53+00:00",
+   "last_seen": "2027-01-01T12:33:04+00:00",
    "advt": null,
    "link_policy": "deep",
    "official_home": "https://cbse.gov.in",
@@ -52362,6 +52362,155 @@
    },
    "tier": 1,
    "status": "info"
+  },
+  {
+   "id": "eda877931b85",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "DGM (AI Governance and Compliance)- INTERVIEW SCHEDULE",
+   "url": "https://sbi.bank.in/documents/77530/57941334/SCO_30_INT_SCH_DGM+%281%29.pdf/72489a5a-5397-02fe-b021-39a9c2d669ac?t=1798804196171",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2027-01-01T12:32:36+00:00",
+   "last_seen": "2027-01-01T12:32:36+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-dgm-ai-governance-and-compliance-interview-schedule-eda877",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info"
+  },
+  {
+   "id": "6d8b3ad7e91d",
+   "source": "sbi",
+   "org": "State Bank of India Careers",
+   "short": "SBI",
+   "scope": "central",
+   "title": "Enterprise AI Architect AND AI Solution Architect -INTERVIEW SCHEDULE",
+   "url": "https://sbi.bank.in/documents/77530/57941334/SCO_30_INT_SCH_AI_SOL.pdf/0fad90ed-621f-e798-d1fe-857f50b18948?t=1798804215493",
+   "is_doc": false,
+   "type": "notice",
+   "list_date": null,
+   "first_seen": "2027-01-01T12:32:36+00:00",
+   "last_seen": "2027-01-01T12:32:36+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://sbi.bank.in",
+   "slug": "sbi-enterprise-ai-architect-and-ai-solution-architect-interview-6d8b3a",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "sbi-enterprise-ai-architect-ai-solution-architect-2027"
+  },
+  {
+   "id": "b796f1d6b3e2",
+   "source": "rbi",
+   "org": "Reserve Bank of India Opportunities",
+   "short": "RBI",
+   "scope": "central",
+   "title": "Lateral Recruitment of Chief Technology Officer (CTO), Chief Artificial Intelligence Officer (CAIO), Chief FinTech Officer (CFTO) and Chief Information Security Officer (CISO) on a Full-time Contract Basis",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5275",
+   "is_doc": false,
+   "type": "job",
+   "list_date": null,
+   "first_seen": "2027-01-01T12:32:45+00:00",
+   "last_seen": "2027-01-01T12:32:45+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://opportunities.rbi.org.in",
+   "slug": "rbi-lateral-recruitment-of-chief-technology-officer-cto-chief-b796f1",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "rbi-lateral-chief-technology-officer-chief-2027"
+  },
+  {
+   "id": "e552edb9e3b3",
+   "source": "rbi",
+   "org": "Reserve Bank of India Opportunities",
+   "short": "RBI",
+   "scope": "central",
+   "title": "Lateral Recruitment of Liaison Officers on Full-Time Contract Basis in Reserve Bank of India",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5273",
+   "is_doc": false,
+   "type": "job",
+   "list_date": null,
+   "first_seen": "2027-01-01T12:32:45+00:00",
+   "last_seen": "2027-01-01T12:32:45+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://opportunities.rbi.org.in",
+   "slug": "rbi-lateral-recruitment-of-liaison-officers-on-full-time-contract-e552ed",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "rbi-lateral-liaison-officers-full-time-contract-2027"
+  },
+  {
+   "id": "6c29bef10386",
+   "source": "nta",
+   "org": "National Testing Agency",
+   "short": "NTA",
+   "scope": "central",
+   "title": "Display of Admit Cards for the Candidates of Course Code IMB26_MG250 – SWAYAM July 2026 Semester Examination – reg.",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20270101154558.pdf",
+   "is_doc": true,
+   "type": "admit",
+   "list_date": null,
+   "first_seen": "2027-01-01T12:32:50+00:00",
+   "last_seen": "2027-01-01T12:32:50+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://nta.ac.in",
+   "slug": "nta-display-of-admit-cards-for-the-candidates-of-course-code-imb26-6c29be",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "nta-display-course-code-imb26-mg250-swayam-july-2026"
+  },
+  {
+   "id": "92ec40420433",
+   "source": "upprpb",
+   "org": "UP Police Recruitment and Promotion Board",
+   "short": "UPPRPB",
+   "scope": "up",
+   "title": "उ0प्र0 सेवाकाल में दिवंगत पुलिस कर्मियों के आश्रितों को मृतक आश्रित के रूप में विभिन्न पदों (उपनिरीक्षक ना0पु0, प्लाटून कमाण्डर, आरक्षी ना0पु0/आरक्षी पी0ए0सी0 आदि) पर सेवायोजन प्रदान करने हेतु अर्हकारी प्रकृति की शारीरिक दक्षता परीक्षा हेतु प्रवेश पत्र डाउनलोड",
+   "url": "https://admitcards.iroams.com/AdmitCards/upprpbpeteventadmitcards1920jan2027/",
+   "is_doc": false,
+   "type": "admit",
+   "list_date": "2027-01-01",
+   "first_seen": "2027-01-01T12:33:48+00:00",
+   "last_seen": "2027-01-01T12:33:48+00:00",
+   "advt": null,
+   "link_policy": "home_only",
+   "official_home": "https://uppbpb.gov.in",
+   "slug": "upprpb-0-0-0-0-0-0-0-0-0-92ec40",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "upprpb-0-0-2027"
   }
  ]
 }

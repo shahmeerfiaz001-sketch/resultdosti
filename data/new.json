@@ -1,31 +1,58 @@
 {
- "run": "2027-01-01T02:40:34+00:00",
+ "run": "2027-01-01T12:35:16+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "37163f30094e",
-   "type": "job",
-   "title": "CRP Specialist Officers - Advertisement",
-   "short": "IBPS",
-   "url": "https://resultdosti.in/job/ibps-crp-specialist-officers-advertisement-37163f/",
-   "last_date": "2027-01-14",
-   "jobposting": true
+   "id": "eda877931b85",
+   "type": "notice",
+   "title": "DGM (AI Governance and Compliance)- INTERVIEW SCHEDULE",
+   "short": "SBI",
+   "url": "https://resultdosti.in/notice/sbi-dgm-ai-governance-and-compliance-interview-schedule-eda877/",
+   "last_date": null,
+   "jobposting": false
   },
   {
-   "id": "71478206a57e",
-   "type": "job",
-   "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
-   "short": "IBPS",
-   "url": "https://resultdosti.in/job/advertisement-for-direct-recruitment-of-professor-and-deputy-manager-714782/",
-   "last_date": "2027-01-14",
-   "jobposting": true
+   "id": "6d8b3ad7e91d",
+   "type": "notice",
+   "title": "Enterprise AI Architect AND AI Solution Architect -INTERVIEW SCHEDULE",
+   "short": "SBI",
+   "url": "https://resultdosti.in/notice/sbi-enterprise-ai-architect-and-ai-solution-architect-interview-6d8b3a/",
+   "last_date": null,
+   "jobposting": false
   },
   {
-   "id": "cb7868d796f4",
+   "id": "b796f1d6b3e2",
    "type": "job",
-   "title": "Apply Online for Various Posts in IBPS",
-   "short": "IBPS",
-   "url": "https://resultdosti.in/job/apply-online-for-various-posts-in-ibps-cb7868/",
+   "title": "Lateral Recruitment of Chief Technology Officer (CTO), Chief Artificial Intelligence Officer (CAIO), Chief FinTech Officer (CFTO) and Chief Information Security Officer (CISO) on a Full-time Contract Basis",
+   "short": "RBI",
+   "url": "https://resultdosti.in/job/rbi-lateral-recruitment-of-chief-technology-officer-cto-chief-b796f1/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "e552edb9e3b3",
+   "type": "job",
+   "title": "Lateral Recruitment of Liaison Officers on Full-Time Contract Basis in Reserve Bank of India",
+   "short": "RBI",
+   "url": "https://resultdosti.in/job/rbi-lateral-recruitment-of-liaison-officers-on-full-time-contract-e552ed/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "6c29bef10386",
+   "type": "admit",
+   "title": "Display of Admit Cards for the Candidates of Course Code IMB26_MG250 – SWAYAM July 2026 Semester Examination – reg.",
+   "short": "NTA",
+   "url": "https://resultdosti.in/admit-card/nta-display-of-admit-cards-for-the-candidates-of-course-code-imb26-6c29be/",
+   "last_date": null,
+   "jobposting": false
+  },
+  {
+   "id": "92ec40420433",
+   "type": "admit",
+   "title": "उ0प्र0 सेवाकाल में दिवंगत पुलिस कर्मियों के आश्रितों को मृतक आश्रित के रूप में विभिन्न पदों (उपनिरीक्षक ना0पु0, प्लाटून कमाण्डर, आरक्षी ना0पु0/आरक्षी पी0ए0सी0 आदि) पर सेवायोजन प्रदान करने हेतु अर्हकारी प्रकृति की शारीरिक दक्षता परीक्षा हेतु प्रवेश पत्र डाउनलोड",
+   "short": "UPPRPB",
+   "url": "https://resultdosti.in/admit-card/upprpb-0-0-0-0-0-0-0-0-0-92ec40/",
    "last_date": null,
    "jobposting": false
   }
