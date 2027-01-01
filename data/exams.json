@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-31T20:55:21+00:00",
+ "updated": "2027-01-01T02:40:34+00:00",
  "exams": [
+  {
+   "key": "ibps-crp-specialist-officers-2027",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "37163f30094e"
+   ],
+   "year": 2027,
+   "name": "IBPS CRP Specialist Officers 2027",
+   "slug": "ibps-crp-specialist-officers-2027-4c070",
+   "types": [
+    "job"
+   ],
+   "latest": "2027-01-01"
+  },
+  {
+   "key": "ibps-direct-professor-deputy-manager-ai-developer-2027",
+   "source": "ibps",
+   "short": "IBPS",
+   "org": "Institute of Banking Personnel Selection",
+   "scope": "central",
+   "items": [
+    "71478206a57e"
+   ],
+   "year": 2027,
+   "name": "IBPS Advertisement for Direct Recruitment of Professor & Deputy Manager - AI 2027",
+   "slug": "ibps-advertisement-for-direct-recruitment-of-professor-and-deputy-manager-ai-c5f74",
+   "types": [
+    "job"
+   ],
+   "latest": "2027-01-01"
+  },
   {
    "key": "nta-joint-entrance-2027",
    "source": "nta",

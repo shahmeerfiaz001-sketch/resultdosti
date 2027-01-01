@@ -1,13 +1,31 @@
 {
- "run": "2026-12-31T20:55:21+00:00",
+ "run": "2027-01-01T02:40:34+00:00",
  "first_run": false,
  "new": [
   {
-   "id": "899f7ed4e500",
-   "type": "answer",
-   "title": "Display of Provisional Answer Keys and Question Papers with recorded Responses for Answer Key Challenge of Joint CSIR-UGC NET December 2026.",
-   "short": "NTA",
-   "url": "https://resultdosti.in/answer-key/nta-display-of-provisional-answer-keys-and-question-papers-with-899f7e/",
+   "id": "37163f30094e",
+   "type": "job",
+   "title": "CRP Specialist Officers - Advertisement",
+   "short": "IBPS",
+   "url": "https://resultdosti.in/job/ibps-crp-specialist-officers-advertisement-37163f/",
+   "last_date": "2027-01-14",
+   "jobposting": true
+  },
+  {
+   "id": "71478206a57e",
+   "type": "job",
+   "title": "Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
+   "short": "IBPS",
+   "url": "https://resultdosti.in/job/advertisement-for-direct-recruitment-of-professor-and-deputy-manager-714782/",
+   "last_date": "2027-01-14",
+   "jobposting": true
+  },
+  {
+   "id": "cb7868d796f4",
+   "type": "job",
+   "title": "Apply Online for Various Posts in IBPS",
+   "short": "IBPS",
+   "url": "https://resultdosti.in/job/apply-online-for-various-posts-in-ibps-cb7868/",
    "last_date": null,
    "jobposting": false
   }
