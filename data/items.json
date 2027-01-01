@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:35:16+00:00",
+ "updated": "2027-01-01T21:18:43+00:00",
  "items": [
   {
    "id": "eb5a27ddb770",
@@ -16136,31 +16136,6 @@
    "tier": 1,
    "status": "info",
    "group": "cbse-junior-assistant-2025"
-  },
-  {
-   "id": "fc6456cb04d3",
-   "source": "cbse",
-   "org": "Central Board of Secondary Education",
-   "short": "CBSE",
-   "scope": "central",
-   "title": "Online Application for post on Deputation basis | Public Notice | Detailed Advertisement | Annexure I",
-   "url": "https://www.cbse.gov.in/cbsenew/documents/Advertisement_dep_2025.pdf",
-   "is_doc": true,
-   "type": "job",
-   "list_date": "2025-05-11",
-   "first_seen": "2026-11-04T17:29:04+00:00",
-   "last_seen": "2027-01-01T02:38:05+00:00",
-   "advt": null,
-   "link_policy": "deep",
-   "official_home": "https://cbse.gov.in",
-   "slug": "cbse-online-application-for-post-on-deputation-basis-public-notice-fc6456",
-   "details": {
-    "fields": {},
-    "parsed_at": null
-   },
-   "tier": 1,
-   "status": "info",
-   "group": "cbse-post-deputation-basis-public-detailed-annexure-2025"
   },
   {
    "id": "5d6808ef382b",
@@ -52511,6 +52486,31 @@
    "tier": 1,
    "status": "info",
    "group": "upprpb-0-0-2027"
+  },
+  {
+   "id": "cb5288dfaa5f",
+   "source": "uppsc",
+   "org": "Uttar Pradesh Public Service Commission",
+   "short": "UPPSC",
+   "scope": "up",
+   "title": "Result of Advt. NO:-D-1/E-1/2026, Medical Education Department U.p. (Allopathy) / Assistant Professor General Surgery, S-08/56...",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagniDokPPNHWOFyIMVRiUUwS",
+   "is_doc": false,
+   "type": "result",
+   "list_date": null,
+   "first_seen": "2027-01-01T21:17:12+00:00",
+   "last_seen": "2027-01-01T21:17:12+00:00",
+   "advt": null,
+   "link_policy": "deep",
+   "official_home": "https://uppsc.up.nic.in",
+   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-cb5288",
+   "details": {
+    "fields": {},
+    "parsed_at": null
+   },
+   "tier": 1,
+   "status": "info",
+   "group": "uppsc-d-e-medical-education-department-u-p-assistant-2026"
   }
  ]
 }

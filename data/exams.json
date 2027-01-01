@@ -1,6 +1,34 @@
 {
- "updated": "2027-01-01T12:35:16+00:00",
+ "updated": "2027-01-01T21:18:43+00:00",
  "exams": [
+  {
+   "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
+   "source": "uppsc",
+   "short": "UPPSC",
+   "org": "Uttar Pradesh Public Service Commission",
+   "scope": "up",
+   "items": [
+    "bc761dde702f",
+    "e624da6b4e79",
+    "a2a9b3e5ee89",
+    "06e02c5b8f3f",
+    "7c28caa8daf3",
+    "4def4d5e25af",
+    "4ab55bf9394b",
+    "b051a3b1430d",
+    "1c6486deaa44",
+    "f69c80383f2c",
+    "14152180ed8f",
+    "cb5288dfaa5f"
+   ],
+   "year": 2026,
+   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. , Assistant",
+   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-assistant-9eb6b",
+   "types": [
+    "result"
+   ],
+   "latest": "2027-01-01"
+  },
   {
    "key": "ibps-crp-specialist-officers-2027",
    "source": "ibps",
@@ -481,33 +509,6 @@
    "year": 2026,
    "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. /professor",
    "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-professor-c7b96",
-   "types": [
-    "result"
-   ],
-   "latest": "2026-12-27"
-  },
-  {
-   "key": "uppsc-d-e-medical-education-department-u-p-assistant-2026",
-   "source": "uppsc",
-   "short": "UPPSC",
-   "org": "Uttar Pradesh Public Service Commission",
-   "scope": "up",
-   "items": [
-    "bc761dde702f",
-    "e624da6b4e79",
-    "a2a9b3e5ee89",
-    "06e02c5b8f3f",
-    "7c28caa8daf3",
-    "4def4d5e25af",
-    "4ab55bf9394b",
-    "b051a3b1430d",
-    "1c6486deaa44",
-    "f69c80383f2c",
-    "14152180ed8f"
-   ],
-   "year": 2026,
-   "name": "UPPSC Result of Advt. No. D-1/E-1/2026, Medical Education Department U.p. , Assistant",
-   "slug": "uppsc-result-of-advt-no-d-1-e-1-2026-medical-education-department-u-p-assistant-9eb6b",
    "types": [
     "result"
    ],
@@ -17922,23 +17923,6 @@
     "job"
    ],
    "latest": "2025-05-14"
-  },
-  {
-   "key": "cbse-post-deputation-basis-public-detailed-annexure-2025",
-   "source": "cbse",
-   "short": "CBSE",
-   "org": "Central Board of Secondary Education",
-   "scope": "central",
-   "items": [
-    "fc6456cb04d3"
-   ],
-   "year": 2025,
-   "name": "CBSE Online Application for post on Deputation basis | Public Notice | Detailed 2025",
-   "slug": "cbse-online-application-for-post-on-deputation-basis-public-notice-detailed-2025-4e154",
-   "types": [
-    "job"
-   ],
-   "latest": "2025-05-11"
   }
  ]
 }
